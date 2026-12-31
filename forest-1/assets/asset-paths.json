@@ -1,0 +1,198 @@
+{
+ "dragon": [
+  "models/dragon.glb"
+ ],
+ "emote-found": [
+  "ui/emote-found.png"
+ ],
+ "emote-happy": [
+  "ui/emote-happy.png"
+ ],
+ "emote-heart": [
+  "ui/emote-heart.png"
+ ],
+ "emote-huh": [
+  "ui/emote-huh.png"
+ ],
+ "emote-music": [
+  "ui/emote-music.png"
+ ],
+ "emote-star": [
+  "ui/emote-star.png"
+ ],
+ "fairy-fountain": [
+  "models/fairy-fountain.glb"
+ ],
+ "fairy-grass": [
+  "models/fairy-grass.glb"
+ ],
+ "fairy-house": [
+  "models/fairy-house.glb"
+ ],
+ "flower-bush": [
+  "models/flower-bush.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "gem": [
+  "models/gem.glb"
+ ],
+ "giggle-1": [
+  "audio/giggle-1.mp3"
+ ],
+ "giggle-2": [
+  "audio/giggle-2.mp3"
+ ],
+ "giggle-3": [
+  "audio/giggle-3.mp3"
+ ],
+ "glow": [
+  "effects/glow.png"
+ ],
+ "grass": [
+  "textures/grass/color.png",
+  "textures/grass/ao.png",
+  "textures/grass/height.png",
+  "textures/grass/metalness.png",
+  "textures/grass/normal.png",
+  "textures/grass/roughness.png"
+ ],
+ "heather": [
+  "models/heather.glb"
+ ],
+ "hedge": [
+  "models/hedge.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.svg"
+ ],
+ "icon-eye": [
+  "ui/icon-eye.svg"
+ ],
+ "icon-home": [
+  "ui/icon-home.svg"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.svg"
+ ],
+ "icon-play": [
+  "ui/icon-play.svg"
+ ],
+ "icon-seek": [
+  "ui/icon-seek.svg"
+ ],
+ "icon-sound": [
+  "ui/icon-sound.svg"
+ ],
+ "kid-astronaut": [
+  "models/kid-astronaut.glb"
+ ],
+ "kid-hero": [
+  "models/kid-hero.glb"
+ ],
+ "kid-knight": [
+  "models/kid-knight.glb"
+ ],
+ "kid-pirate": [
+  "models/kid-pirate.glb"
+ ],
+ "kid-princess": [
+  "models/kid-princess.glb"
+ ],
+ "kid-robot": [
+  "models/kid-robot.glb"
+ ],
+ "mirror-lake": [
+  "models/mirror-lake.glb"
+ ],
+ "moss-arch": [
+  "models/moss-arch.glb"
+ ],
+ "mushroom-circle": [
+  "models/mushroom-circle.glb"
+ ],
+ "mushroom-crystal": [
+  "models/mushroom-crystal.glb"
+ ],
+ "mushroom-glow": [
+  "models/mushroom-glow.glb"
+ ],
+ "mushroom-red": [
+  "models/mushroom-red.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "pegasus": [
+  "models/pegasus.glb"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-confetti": [
+  "audio/sfx-confetti.mp3"
+ ],
+ "sfx-found": [
+  "audio/sfx-found.mp3"
+ ],
+ "sfx-friend": [
+  "audio/sfx-friend.mp3"
+ ],
+ "sfx-gem": [
+  "audio/sfx-gem.mp3"
+ ],
+ "sfx-go": [
+  "audio/sfx-go.mp3"
+ ],
+ "sfx-hide": [
+  "audio/sfx-hide.mp3"
+ ],
+ "sfx-magic": [
+  "audio/sfx-magic.mp3"
+ ],
+ "sfx-spotted": [
+  "audio/sfx-spotted.mp3"
+ ],
+ "sfx-step": [
+  "audio/sfx-step.mp3"
+ ],
+ "sfx-tick": [
+  "audio/sfx-tick.mp3"
+ ],
+ "sfx-win": [
+  "audio/sfx-win.mp3"
+ ],
+ "sparkle": [
+  "effects/sparkle.png"
+ ],
+ "spirit-fox": [
+  "models/spirit-fox.glb"
+ ],
+ "tree-blocks": [
+  "models/tree-blocks.glb"
+ ],
+ "tree-blocks-dark": [
+  "models/tree-blocks-dark.glb"
+ ],
+ "tree-blocks-fall": [
+  "models/tree-blocks-fall.glb"
+ ],
+ "tree-pine": [
+  "models/tree-pine.glb"
+ ],
+ "unicorn": [
+  "models/unicorn.glb"
+ ],
+ "wizard": [
+  "models/wizard.glb"
+ ],
+ "path": [
+  "textures/path/color.png",
+  "textures/path/ao.png",
+  "textures/path/height.png",
+  "textures/path/metalness.png",
+  "textures/path/normal.png",
+  "textures/path/roughness.png"
+ ]
+}

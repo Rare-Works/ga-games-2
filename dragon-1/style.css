@@ -1,0 +1,69 @@
+@font-face { font-family: Cheese; src: url(public/assets/fonts/font.otf); }
+:root { --ink: #3a2a5c; --u: clamp(13px, min(2.1vw, 3.4vh), 24px); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #8fd6ff; font: var(--u)/1.35 Cheese, sans-serif; color: #fff;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; overscroll-behavior: none; }
+[hidden] { display: none !important; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+
+/* an icon takes the color of the text around it */
+i { display: inline-block; width: 1.1em; height: 1.1em; background: currentColor; -webkit-mask: var(--i) center/contain no-repeat; mask: var(--i) center/contain no-repeat; }
+
+h1, h2, p, .big, #toast { margin: 0; text-align: center; paint-order: stroke fill; -webkit-text-stroke: .22em var(--ink); }
+h1 { font-size: calc(var(--u) * 4.6); line-height: 1; color: #ffd83d; -webkit-text-stroke-width: .16em; }
+h2 { font-size: calc(var(--u) * 3.4); line-height: 1.05; color: #ffd83d; -webkit-text-stroke-width: .17em; }
+p, .big { font-size: calc(var(--u) * 1.35); }
+
+.screen { position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: calc(var(--u) * .8);
+  padding: max(5vh, env(safe-area-inset-top)) 5vw max(4vh, env(safe-area-inset-bottom)); }
+#s-load { justify-content: center; background: #8fd6ff; z-index: 9; }
+.dim { justify-content: center; background: rgb(40 28 80 / .55); gap: calc(var(--u) * 1.6); }
+#s-start h1 { margin-bottom: auto; }
+#s-cold h2 + p, #s-win p { margin-bottom: auto; }
+.row { display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 1.6); }
+
+button { border: 0; padding: 0; color: #fff; font: inherit; cursor: pointer; background: none center/100% 100% no-repeat; touch-action: manipulation; }
+button:active { transform: translateY(4px); }
+button:focus-visible { outline: 4px solid #fff; outline-offset: 4px; border-radius: 16px; }
+.wide { display: flex; align-items: center; justify-content: center; gap: .45em; font-size: calc(var(--u) * 2.3); height: 2.3em; min-width: 7.6em; padding: 0 .8em .22em;
+  border: solid transparent; border-width: 20px; border-image: url(public/assets/ui/btn-green.png) 24 fill / 20px; padding-block: 0 .15em; }
+.wide.yellow { border-image-source: url(public/assets/ui/btn-yellow.png); color: var(--ink); }
+.round { display: grid; place-items: center; width: calc(var(--u) * 4.4); height: calc(var(--u) * 4.4); min-width: 60px; min-height: 60px;
+  font-size: calc(var(--u) * 1.8); padding-bottom: .25em; background-image: url(public/assets/ui/btn-round-blue.png); }
+.small { font-size: 17px; padding: 12px 22px; paint-order: stroke fill; -webkit-text-stroke: 4px var(--ink); }
+
+#load-bar { width: min(60vw, 380px); height: 26px; border-radius: 13px; background: var(--ink); padding: 5px; }
+#load-bar div { height: 100%; width: 4%; border-radius: 8px; background: #ffb52e; transition: width .2s; }
+
+/* the bar that shows how hot the pizza is */
+#hud { position: fixed; inset: 0; z-index: 3; pointer-events: none; }
+#hud button { pointer-events: auto; position: absolute; top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); }
+#heat { position: absolute; top: max(22px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(46vw, 560px); height: calc(var(--u) * 2);
+  border-radius: 99px; background: var(--ink); padding: 6px; }
+#heat-fill { height: 100%; width: 100%; min-width: calc(var(--u) * 2 - 12px); border-radius: 99px; background: #ff5b2e; position: relative; }
+#heat i { position: absolute; top: 50%; font-size: calc(var(--u) * 1.15); transform: translateY(-50%); }
+#heat .cold { left: 14px; color: #8fc4ff; }
+#heat-fill i { right: 8px; }
+#heat.hurry { animation: wob .4s infinite alternate ease-in-out; }
+@keyframes wob { from { transform: translateX(-50%) rotate(-1.2deg) } to { transform: translateX(-50%) rotate(1.2deg) scale(1.04) } }
+#stars { position: absolute; left: max(14px, env(safe-area-inset-left)); top: max(18px, env(safe-area-inset-top)); display: flex; gap: 4px; font-size: calc(var(--u) * 1.75); }
+#stars i, #win-stars i { color: rgb(58 42 92 / .45); }
+#stars i.on, #win-stars i.on { color: #ffd83d; filter: drop-shadow(0 2px 0 var(--ink)); }
+#win-stars { font-size: calc(var(--u) * 3.6); display: flex; gap: .2em; }
+#win-stars i.on { animation: pop .5s backwards cubic-bezier(.3, 1.8, .5, 1); }
+@keyframes pop { from { transform: scale(0) rotate(-90deg) } }
+@media (max-width: 720px) {
+  #stars { top: calc(max(22px, env(safe-area-inset-top)) + var(--u) * 2 + 14px); }
+  #heat { left: max(14px, env(safe-area-inset-left)); transform: none; width: calc(100vw - 110px); }
+  #heat.hurry { animation: none; }
+}
+#guide { position: absolute; left: 0; top: 0; width: calc(var(--u) * 4); height: calc(var(--u) * 4); margin: calc(var(--u) * -2) 0 0 calc(var(--u) * -2);
+  display: grid; place-items: center; font-size: calc(var(--u) * 3.4); color: #ffd83d; filter: drop-shadow(0 0 1px var(--ink)) drop-shadow(0 3px 0 var(--ink)); }
+#touch { position: absolute; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; border: 6px solid #fff; background: rgb(255 255 255 / .25); opacity: 0; transition: opacity .15s; }
+#toast { position: fixed; z-index: 4; left: 0; right: 0; top: 20vh; pointer-events: none; font-size: calc(var(--u) * 2.8); color: #ffd83d; opacity: 0; }
+#toast.on { animation: toast 1.7s; }
+@keyframes toast { 0% { opacity: 0; transform: scale(.4) } 12% { opacity: 1; transform: scale(1.1) } 20%, 80% { opacity: 1; transform: none } 100% { opacity: 0 } }
+
+#credits { width: min(92vw, 760px); max-height: 66vh; overflow-y: auto; touch-action: pan-y; background: #fff; color: #333; border-radius: 18px; padding: 20px 24px; font: 15px/1.5 system-ui, sans-serif; user-select: text; overflow-wrap: anywhere; }
+#credits b { display: block; font-size: 17px; margin: 0 0 6px; }
+#credits div { margin-bottom: 8px; }

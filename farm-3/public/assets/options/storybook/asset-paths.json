@@ -1,0 +1,206 @@
+{
+ "bush": [
+  "sprites/bush.webp"
+ ],
+ "button": [
+  "ui/button.webp"
+ ],
+ "cat": [
+  "sprites/cat.webp"
+ ],
+ "coin": [
+  "ui/coin.webp"
+ ],
+ "cow-1": [
+  "sprites/cow-1.webp"
+ ],
+ "cow-2": [
+  "sprites/cow-2.webp"
+ ],
+ "crop-a-1": [
+  "sprites/crop-a-1.webp"
+ ],
+ "crop-a-2": [
+  "sprites/crop-a-2.webp"
+ ],
+ "crop-a-3": [
+  "sprites/crop-a-3.webp"
+ ],
+ "crop-a-4": [
+  "sprites/crop-a-4.webp"
+ ],
+ "crop-b-1": [
+  "sprites/crop-b-1.webp"
+ ],
+ "crop-b-2": [
+  "sprites/crop-b-2.webp"
+ ],
+ "crop-b-3": [
+  "sprites/crop-b-3.webp"
+ ],
+ "crop-b-4": [
+  "sprites/crop-b-4.webp"
+ ],
+ "crop-c-1": [
+  "sprites/crop-c-1.webp"
+ ],
+ "crop-c-2": [
+  "sprites/crop-c-2.webp"
+ ],
+ "crop-c-3": [
+  "sprites/crop-c-3.webp"
+ ],
+ "crop-c-4": [
+  "sprites/crop-c-4.webp"
+ ],
+ "day-birds": [
+  "audio/day-birds.mp3"
+ ],
+ "farmer-down-1": [
+  "sprites/farmer-down-1.webp"
+ ],
+ "farmer-down-2": [
+  "sprites/farmer-down-2.webp"
+ ],
+ "farmer-down-idle": [
+  "sprites/farmer-down-idle.webp"
+ ],
+ "farmer-hoe-1": [
+  "sprites/farmer-hoe-1.webp"
+ ],
+ "farmer-hoe-2": [
+  "sprites/farmer-hoe-2.webp"
+ ],
+ "farmer-side-1": [
+  "sprites/farmer-side-1.webp"
+ ],
+ "farmer-side-2": [
+  "sprites/farmer-side-2.webp"
+ ],
+ "farmer-up-1": [
+  "sprites/farmer-up-1.webp"
+ ],
+ "farmer-up-2": [
+  "sprites/farmer-up-2.webp"
+ ],
+ "farmer-up-idle": [
+  "sprites/farmer-up-idle.webp"
+ ],
+ "farmer-water": [
+  "sprites/farmer-water.webp"
+ ],
+ "farmhouse": [
+  "sprites/farmhouse.webp"
+ ],
+ "fence": [
+  "sprites/fence.webp"
+ ],
+ "flowers-1": [
+  "sprites/flowers-1.webp"
+ ],
+ "flowers-2": [
+  "sprites/flowers-2.webp"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "ground": [
+  "textures/ground.webp"
+ ],
+ "hay": [
+  "sprites/hay.webp"
+ ],
+ "hen-1": [
+  "sprites/hen-1.webp"
+ ],
+ "hen-2": [
+  "sprites/hen-2.webp"
+ ],
+ "hen-b1": [
+  "sprites/hen-b1.webp"
+ ],
+ "hen-b2": [
+  "sprites/hen-b2.webp"
+ ],
+ "house-1": [
+  "sprites/house-1.webp"
+ ],
+ "house-2": [
+  "sprites/house-2.webp"
+ ],
+ "house-3": [
+  "sprites/house-3.webp"
+ ],
+ "lamp": [
+  "sprites/lamp.webp"
+ ],
+ "leaves": [
+  "textures/leaves.webp"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "night-crickets": [
+  "audio/night-crickets.mp3"
+ ],
+ "notice": [
+  "sprites/notice.webp"
+ ],
+ "panel": [
+  "ui/panel.webp"
+ ],
+ "path": [
+  "textures/path.webp"
+ ],
+ "pond": [
+  "sprites/pond.webp"
+ ],
+ "seed-a": [
+  "sprites/seed-a.webp"
+ ],
+ "seed-b": [
+  "sprites/seed-b.webp"
+ ],
+ "seed-bag": [
+  "ui/seed-bag.webp"
+ ],
+ "seed-c": [
+  "sprites/seed-c.webp"
+ ],
+ "shop": [
+  "sprites/shop.webp"
+ ],
+ "signpost": [
+  "sprites/signpost.webp"
+ ],
+ "soil": [
+  "textures/soil.webp"
+ ],
+ "tool-can": [
+  "sprites/tool-can.webp"
+ ],
+ "tool-hoe": [
+  "sprites/tool-hoe.webp"
+ ],
+ "tree-1": [
+  "sprites/tree-1.webp"
+ ],
+ "tree-2": [
+  "sprites/tree-2.webp"
+ ],
+ "tree-3": [
+  "sprites/tree-3.webp"
+ ],
+ "villager-1": [
+  "sprites/villager-1.webp"
+ ],
+ "villager-2": [
+  "sprites/villager-2.webp"
+ ],
+ "villager-3": [
+  "sprites/villager-3.webp"
+ ],
+ "well": [
+  "sprites/well.webp"
+ ]
+}

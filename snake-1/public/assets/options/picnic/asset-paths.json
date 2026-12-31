@@ -1,0 +1,104 @@
+{
+ "ambience": [
+  "audio/ambience.mp3"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "butterfly": [
+  "models/butterfly.glb"
+ ],
+ "crash": [
+  "audio/crash.mp3"
+ ],
+ "dust": [
+  "effects/dust.png"
+ ],
+ "eat": [
+  "audio/eat.mp3"
+ ],
+ "enemy": [
+  "models/enemy.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "floor": [
+  "textures/floor.webp"
+ ],
+ "flower-a": [
+  "models/flower-a.glb"
+ ],
+ "flower-b": [
+  "models/flower-b.glb"
+ ],
+ "flower-c": [
+  "models/flower-c.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "font-title": [
+  "fonts/font-title.otf"
+ ],
+ "food": [
+  "models/food.glb"
+ ],
+ "food-ghost": [
+  "models/food-ghost.glb"
+ ],
+ "food-points": [
+  "models/food-points.glb"
+ ],
+ "food-shrink": [
+  "models/food-shrink.glb"
+ ],
+ "food-slow": [
+  "models/food-slow.glb"
+ ],
+ "gate": [
+  "models/gate.glb"
+ ],
+ "gate-sound": [
+  "audio/gate-sound.mp3"
+ ],
+ "grass-tuft": [
+  "models/grass-tuft.glb"
+ ],
+ "hunter": [
+  "models/hunter.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "portal": [
+  "models/portal.glb"
+ ],
+ "portal-sound": [
+  "audio/portal-sound.mp3"
+ ],
+ "power": [
+  "audio/power.mp3"
+ ],
+ "rock-a": [
+  "models/rock-a.glb"
+ ],
+ "rock-b": [
+  "models/rock-b.glb"
+ ],
+ "rock-c": [
+  "models/rock-c.glb"
+ ],
+ "slide": [
+  "textures/slide.webp"
+ ],
+ "snake": [
+  "models/snake.glb"
+ ],
+ "tree": [
+  "models/tree.glb"
+ ],
+ "win": [
+  "audio/win.mp3"
+ ]
+}

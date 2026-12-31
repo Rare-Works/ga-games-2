@@ -1,0 +1,128 @@
+{
+ "building-1": [
+  "sprites/building-1.png"
+ ],
+ "building-2": [
+  "sprites/building-2.png"
+ ],
+ "button": [
+  "audio/button.wav"
+ ],
+ "cover-1": [
+  "sprites/cover-1.png"
+ ],
+ "cover-2": [
+  "sprites/cover-2.png"
+ ],
+ "cover-3": [
+  "sprites/cover-3.png"
+ ],
+ "deco-1": [
+  "sprites/deco-1.png"
+ ],
+ "deco-2": [
+  "sprites/deco-2.png"
+ ],
+ "deco-3": [
+  "sprites/deco-3.png"
+ ],
+ "deco-4": [
+  "sprites/deco-4.png"
+ ],
+ "die": [
+  "audio/die.wav"
+ ],
+ "enemy-big": [
+  "sprites/enemy-big.png"
+ ],
+ "enemy-gunner": [
+  "sprites/enemy-gunner.png"
+ ],
+ "enemy-melee": [
+  "sprites/enemy-melee.png"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fx-arrow": [
+  "sprites/fx-arrow.png"
+ ],
+ "fx-hit": [
+  "effects/fx-hit.png"
+ ],
+ "fx-snow": [
+  "effects/fx-snow.png"
+ ],
+ "ground": [
+  "textures/ground.png"
+ ],
+ "heal": [
+  "audio/heal.wav"
+ ],
+ "hero": [
+  "sprites/hero.png"
+ ],
+ "hero-head": [
+  "sprites/hero-head.png"
+ ],
+ "hero-melee": [
+  "sprites/hero-melee.png"
+ ],
+ "hero-ranged": [
+  "sprites/hero-ranged.png"
+ ],
+ "hit": [
+  "audio/hit.wav"
+ ],
+ "hurt": [
+  "voice/hurt.wav"
+ ],
+ "icon-heal": [
+  "ui/icon-heal.svg"
+ ],
+ "icon-melee": [
+  "ui/icon-melee.svg"
+ ],
+ "icon-ranged": [
+  "ui/icon-ranged.svg"
+ ],
+ "melee": [
+  "audio/melee.wav"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "reload": [
+  "audio/reload.wav"
+ ],
+ "roar": [
+  "audio/roar.wav"
+ ],
+ "shot": [
+  "audio/shot.wav"
+ ],
+ "step-1": [
+  "audio/step-1.wav"
+ ],
+ "step-2": [
+  "audio/step-2.wav"
+ ],
+ "tree-1": [
+  "sprites/tree-1.png"
+ ],
+ "tree-2": [
+  "sprites/tree-2.png"
+ ],
+ "tree-3": [
+  "sprites/tree-3.png"
+ ],
+ "tree-4": [
+  "sprites/tree-4.png"
+ ],
+ "ui-button": [
+  "ui/ui-button.png"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.png"
+ ]
+}

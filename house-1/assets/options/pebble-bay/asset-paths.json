@@ -1,0 +1,429 @@
+{
+ "armchair": [
+  "models/armchair.glb"
+ ],
+ "basin": [
+  "models/basin.glb"
+ ],
+ "bathtub": [
+  "models/bathtub.glb"
+ ],
+ "bed-bunk": [
+  "models/bed-bunk.glb"
+ ],
+ "bed-canopy": [
+  "models/bed-canopy.glb"
+ ],
+ "bed-double": [
+  "models/bed-double.glb"
+ ],
+ "bed-single": [
+  "models/bed-single.glb"
+ ],
+ "bench": [
+  "models/bench.glb"
+ ],
+ "birdhouse": [
+  "models/birdhouse.glb"
+ ],
+ "books": [
+  "models/books.glb"
+ ],
+ "bookshelf": [
+  "models/bookshelf.glb"
+ ],
+ "bush-a": [
+  "models/bush-a.glb"
+ ],
+ "bush-b": [
+  "models/bush-b.glb"
+ ],
+ "cake": [
+  "models/cake.glb"
+ ],
+ "candle": [
+  "models/candle.glb"
+ ],
+ "chair": [
+  "models/chair.glb"
+ ],
+ "chest": [
+  "models/chest.glb"
+ ],
+ "clock-table": [
+  "models/clock-table.glb"
+ ],
+ "clock-tall": [
+  "models/clock-tall.glb"
+ ],
+ "coin": [
+  "models/coin.glb"
+ ],
+ "counter": [
+  "models/counter.glb"
+ ],
+ "cupboard": [
+  "models/cupboard.glb"
+ ],
+ "curtains": [
+  "models/curtains.glb"
+ ],
+ "desk": [
+  "models/desk.glb"
+ ],
+ "dresser": [
+  "models/dresser.glb"
+ ],
+ "easel": [
+  "models/easel.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "firepit": [
+  "models/firepit.glb"
+ ],
+ "fireplace": [
+  "models/fireplace.glb"
+ ],
+ "floor-1": [
+  "textures/floor-1/color.webp",
+  "textures/floor-1/normal.webp",
+  "textures/floor-1/roughness.webp",
+  "textures/floor-1/metalness.webp"
+ ],
+ "floor-2": [
+  "textures/floor-2/color.webp",
+  "textures/floor-2/ao.webp",
+  "textures/floor-2/height.webp",
+  "textures/floor-2/normal.webp",
+  "textures/floor-2/roughness.webp"
+ ],
+ "floor-3": [
+  "textures/floor-3/color.webp",
+  "textures/floor-3/ao.webp",
+  "textures/floor-3/height.webp",
+  "textures/floor-3/normal.webp",
+  "textures/floor-3/roughness.webp"
+ ],
+ "floor-4": [
+  "textures/floor-4/color.webp",
+  "textures/floor-4/ao.webp",
+  "textures/floor-4/height.webp",
+  "textures/floor-4/normal.webp",
+  "textures/floor-4/roughness.webp"
+ ],
+ "floor-5": [
+  "textures/floor-5/color.webp",
+  "textures/floor-5/normal.webp",
+  "textures/floor-5/roughness.webp",
+  "textures/floor-5/metalness.webp",
+  "textures/floor-5/ao.webp"
+ ],
+ "flower-a": [
+  "models/flower-a.glb"
+ ],
+ "flower-b": [
+  "models/flower-b.glb"
+ ],
+ "flower-c": [
+  "models/flower-c.glb"
+ ],
+ "flower-d": [
+  "models/flower-d.glb"
+ ],
+ "fountain": [
+  "models/fountain.glb"
+ ],
+ "fridge": [
+  "models/fridge.glb"
+ ],
+ "fruit": [
+  "models/fruit.glb"
+ ],
+ "fruit-pick": [
+  "models/fruit-pick.glb"
+ ],
+ "garden-chair": [
+  "models/garden-chair.glb"
+ ],
+ "garden-table": [
+  "models/garden-table.glb"
+ ],
+ "gate": [
+  "models/gate.glb"
+ ],
+ "globe": [
+  "models/globe.glb"
+ ],
+ "ground": [
+  "textures/ground/color.webp",
+  "textures/ground/ao.webp",
+  "textures/ground/height.webp",
+  "textures/ground/normal.webp",
+  "textures/ground/roughness.webp"
+ ],
+ "hammock": [
+  "models/hammock.glb"
+ ],
+ "hedge": [
+  "models/hedge.glb"
+ ],
+ "house-door": [
+  "models/house-door.glb"
+ ],
+ "instrument": [
+  "models/instrument.glb"
+ ],
+ "lamp-floor": [
+  "models/lamp-floor.glb"
+ ],
+ "lamp-post": [
+  "models/lamp-post.glb"
+ ],
+ "lamp-table": [
+  "models/lamp-table.glb"
+ ],
+ "lantern-ground": [
+  "models/lantern-ground.glb"
+ ],
+ "lights-row": [
+  "models/lights-row.glb"
+ ],
+ "mailbox": [
+  "models/mailbox.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "neighbor-a": [
+  "models/neighbor-a.glb"
+ ],
+ "neighbor-b": [
+  "models/neighbor-b.glb"
+ ],
+ "neighbor-c": [
+  "models/neighbor-c.glb"
+ ],
+ "ornament": [
+  "models/ornament.glb"
+ ],
+ "outside-wall": [
+  "textures/outside-wall/color.webp",
+  "textures/outside-wall/normal.webp",
+  "textures/outside-wall/roughness.webp",
+  "textures/outside-wall/ao.webp",
+  "textures/outside-wall/height.webp"
+ ],
+ "parasol": [
+  "models/parasol.glb"
+ ],
+ "path-gravel": [
+  "textures/path-gravel/color.webp",
+  "textures/path-gravel/ao.webp",
+  "textures/path-gravel/height.webp",
+  "textures/path-gravel/normal.webp",
+  "textures/path-gravel/roughness.webp"
+ ],
+ "path-stone": [
+  "textures/path-stone/color.webp",
+  "textures/path-stone/ao.webp",
+  "textures/path-stone/height.webp",
+  "textures/path-stone/normal.webp",
+  "textures/path-stone/roughness.webp"
+ ],
+ "path-wood": [
+  "textures/path-wood/ao.webp",
+  "textures/path-wood/color.webp",
+  "textures/path-wood/roughness.webp",
+  "textures/path-wood/height.png",
+  "textures/path-wood/normal.webp"
+ ],
+ "piano": [
+  "models/piano.glb"
+ ],
+ "pic-a": [
+  "backgrounds/pic-a.webp"
+ ],
+ "pic-b": [
+  "backgrounds/pic-b.webp"
+ ],
+ "pic-c": [
+  "backgrounds/pic-c.webp"
+ ],
+ "pic-frame-tall": [
+  "models/pic-frame-tall.glb"
+ ],
+ "pic-frame-wide": [
+  "models/pic-frame-wide.glb"
+ ],
+ "plant-big": [
+  "models/plant-big.glb"
+ ],
+ "plant-fern": [
+  "models/plant-fern.glb"
+ ],
+ "plant-small": [
+  "models/plant-small.glb"
+ ],
+ "player": [
+  "models/player.glb"
+ ],
+ "pond": [
+  "models/pond.glb"
+ ],
+ "pouf": [
+  "models/pouf.glb"
+ ],
+ "radio": [
+  "models/radio.glb"
+ ],
+ "rock": [
+  "models/rock.glb"
+ ],
+ "rocker": [
+  "models/rocker.glb"
+ ],
+ "roof": [
+  "textures/roof.webp"
+ ],
+ "rug-bath": [
+  "models/rug-bath.glb"
+ ],
+ "rug-big": [
+  "models/rug-big.glb"
+ ],
+ "rug-round": [
+  "models/rug-round.glb"
+ ],
+ "rug-small": [
+  "models/rug-small.glb"
+ ],
+ "sand": [
+  "textures/sand.webp"
+ ],
+ "sea": [
+  "textures/sea.webp"
+ ],
+ "shelf-open": [
+  "models/shelf-open.glb"
+ ],
+ "shower": [
+  "models/shower.glb"
+ ],
+ "sink-kitchen": [
+  "models/sink-kitchen.glb"
+ ],
+ "sofa": [
+  "models/sofa.glb"
+ ],
+ "statue": [
+  "models/statue.glb"
+ ],
+ "stool": [
+  "models/stool.glb"
+ ],
+ "stove": [
+  "models/stove.glb"
+ ],
+ "table-coffee": [
+  "models/table-coffee.glb"
+ ],
+ "table-dining": [
+  "models/table-dining.glb"
+ ],
+ "table-round": [
+  "models/table-round.glb"
+ ],
+ "table-side": [
+  "models/table-side.glb"
+ ],
+ "teapot": [
+  "models/teapot.glb"
+ ],
+ "toilet": [
+  "models/toilet.glb"
+ ],
+ "towel-rack": [
+  "models/towel-rack.glb"
+ ],
+ "toy": [
+  "models/toy.glb"
+ ],
+ "tree-a": [
+  "models/tree-a.glb"
+ ],
+ "tree-b": [
+  "models/tree-b.glb"
+ ],
+ "tree-c": [
+  "models/tree-c.glb"
+ ],
+ "tree-fruit": [
+  "models/tree-fruit.glb"
+ ],
+ "vase": [
+  "models/vase.glb"
+ ],
+ "wall-1": [
+  "textures/wall-1/color.webp",
+  "textures/wall-1/ao.webp",
+  "textures/wall-1/height.webp",
+  "textures/wall-1/normal.webp",
+  "textures/wall-1/roughness.webp"
+ ],
+ "wall-2": [
+  "textures/wall-2.webp"
+ ],
+ "wall-3": [
+  "textures/wall-3/color.webp",
+  "textures/wall-3/normal.webp",
+  "textures/wall-3/roughness.webp",
+  "textures/wall-3/ao.webp",
+  "textures/wall-3/height.webp"
+ ],
+ "wall-4": [
+  "textures/wall-4/color.webp",
+  "textures/wall-4/normal.webp",
+  "textures/wall-4/roughness.webp",
+  "textures/wall-4/ao.webp",
+  "textures/wall-4/height.webp"
+ ],
+ "wall-5": [
+  "textures/wall-5/color.webp",
+  "textures/wall-5/ao.webp",
+  "textures/wall-5/height.webp",
+  "textures/wall-5/normal.webp",
+  "textures/wall-5/roughness.webp"
+ ],
+ "wall-clock": [
+  "models/wall-clock.glb"
+ ],
+ "wall-lamp": [
+  "models/wall-lamp.glb"
+ ],
+ "wall-map": [
+  "models/wall-map.glb"
+ ],
+ "wall-mirror": [
+  "models/wall-mirror.glb"
+ ],
+ "wall-shelf": [
+  "models/wall-shelf.glb"
+ ],
+ "wardrobe": [
+  "models/wardrobe.glb"
+ ],
+ "washer": [
+  "models/washer.glb"
+ ],
+ "weed": [
+  "models/weed.glb"
+ ],
+ "well": [
+  "models/well.glb"
+ ],
+ "window": [
+  "models/window.glb"
+ ]
+}

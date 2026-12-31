@@ -1,0 +1,332 @@
+{
+ "aisle-sign": [
+  "models/aisle-sign.glb"
+ ],
+ "arrow": [
+  "models/arrow.glb"
+ ],
+ "ball-blue": [
+  "models/ball-blue.glb"
+ ],
+ "ball-green": [
+  "models/ball-green.glb"
+ ],
+ "ball-red": [
+  "models/ball-red.glb"
+ ],
+ "bottle-return": [
+  "models/bottle-return.glb"
+ ],
+ "cart": [
+  "models/cart.glb"
+ ],
+ "checkout": [
+  "models/checkout.glb"
+ ],
+ "clothing-rack": [
+  "models/clothing-rack.glb"
+ ],
+ "coin": [
+  "models/coin.glb"
+ ],
+ "column": [
+  "models/column.glb"
+ ],
+ "cone": [
+  "models/cone.glb"
+ ],
+ "display-bread": [
+  "models/display-bread.glb"
+ ],
+ "display-cans": [
+  "models/display-cans.glb"
+ ],
+ "display-flowers": [
+  "models/display-flowers.glb"
+ ],
+ "display-fruit": [
+  "models/display-fruit.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "floor": [
+  "models/floor.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "food-bag": [
+  "models/food-bag.glb"
+ ],
+ "food-baguette": [
+  "models/food-baguette.glb"
+ ],
+ "food-banana": [
+  "models/food-banana.glb"
+ ],
+ "food-carton": [
+  "models/food-carton.glb"
+ ],
+ "food-cheese": [
+  "models/food-cheese.glb"
+ ],
+ "food-cupcake": [
+  "models/food-cupcake.glb"
+ ],
+ "food-donut": [
+  "models/food-donut.glb"
+ ],
+ "food-pie": [
+  "models/food-pie.glb"
+ ],
+ "food-pineapple": [
+  "models/food-pineapple.glb"
+ ],
+ "food-popsicle": [
+  "models/food-popsicle.glb"
+ ],
+ "food-pumpkin": [
+  "models/food-pumpkin.glb"
+ ],
+ "food-soda": [
+  "models/food-soda.glb"
+ ],
+ "food-watermelon": [
+  "models/food-watermelon.glb"
+ ],
+ "freezer-tall": [
+  "models/freezer-tall.glb"
+ ],
+ "fx-circle": [
+  "effects/fx-circle.png"
+ ],
+ "fx-puff": [
+  "effects/fx-puff.png"
+ ],
+ "fx-spark": [
+  "effects/fx-spark.png"
+ ],
+ "fx-star": [
+  "effects/fx-star.png"
+ ],
+ "gacha": [
+  "models/gacha.glb"
+ ],
+ "granny-babs": [
+  "models/granny-babs.glb"
+ ],
+ "granny-dot": [
+  "models/granny-dot.glb"
+ ],
+ "granny-edna": [
+  "models/granny-edna.glb"
+ ],
+ "granny-olga": [
+  "models/granny-olga.glb"
+ ],
+ "granny-pep": [
+  "models/granny-pep.glb"
+ ],
+ "granny-wilma": [
+  "models/granny-wilma.glb"
+ ],
+ "hand-truck": [
+  "models/hand-truck.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.png"
+ ],
+ "icon-cart": [
+  "ui/icon-cart.png"
+ ],
+ "icon-home": [
+  "ui/icon-home.png"
+ ],
+ "icon-info": [
+  "ui/icon-info.png"
+ ],
+ "icon-left": [
+  "ui/icon-left.png"
+ ],
+ "icon-music-off": [
+  "ui/icon-music-off.png"
+ ],
+ "icon-music-on": [
+  "ui/icon-music-on.png"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.png"
+ ],
+ "icon-play": [
+  "ui/icon-play.png"
+ ],
+ "icon-right": [
+  "ui/icon-right.png"
+ ],
+ "icon-sound-off": [
+  "ui/icon-sound-off.png"
+ ],
+ "icon-sound-on": [
+  "ui/icon-sound-on.png"
+ ],
+ "lamp": [
+  "models/lamp.glb"
+ ],
+ "music-menu": [
+  "audio/music-menu.mp3"
+ ],
+ "music-race": [
+  "audio/music-race.mp3"
+ ],
+ "ramp": [
+  "models/ramp.glb"
+ ],
+ "sfx-beep": [
+  "audio/sfx-beep.mp3"
+ ],
+ "sfx-boing": [
+  "audio/sfx-boing.mp3"
+ ],
+ "sfx-boink": [
+  "audio/sfx-boink.mp3"
+ ],
+ "sfx-bonk": [
+  "audio/sfx-bonk.mp3"
+ ],
+ "sfx-cheer": [
+  "audio/sfx-cheer.mp3"
+ ],
+ "sfx-chime": [
+  "audio/sfx-chime.mp3"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-confetti": [
+  "audio/sfx-confetti.mp3"
+ ],
+ "sfx-ding": [
+  "audio/sfx-ding.mp3"
+ ],
+ "sfx-drop": [
+  "audio/sfx-drop.mp3"
+ ],
+ "sfx-grab": [
+  "audio/sfx-grab.mp3"
+ ],
+ "sfx-inflate": [
+  "audio/sfx-inflate.mp3"
+ ],
+ "sfx-kaching": [
+  "audio/sfx-kaching.mp3"
+ ],
+ "sfx-laugh-a": [
+  "audio/sfx-laugh-a.mp3"
+ ],
+ "sfx-laugh-b": [
+  "audio/sfx-laugh-b.mp3"
+ ],
+ "sfx-laugh-c": [
+  "audio/sfx-laugh-c.mp3"
+ ],
+ "sfx-pins": [
+  "audio/sfx-pins.mp3"
+ ],
+ "sfx-rattle": [
+  "audio/sfx-rattle.mp3"
+ ],
+ "sfx-ready": [
+  "audio/sfx-ready.mp3"
+ ],
+ "sfx-slip": [
+  "audio/sfx-slip.mp3"
+ ],
+ "sfx-soda": [
+  "audio/sfx-soda.mp3"
+ ],
+ "sfx-spin": [
+  "audio/sfx-spin.mp3"
+ ],
+ "sfx-splat": [
+  "audio/sfx-splat.mp3"
+ ],
+ "sfx-squeak": [
+  "audio/sfx-squeak.mp3"
+ ],
+ "sfx-throw": [
+  "audio/sfx-throw.mp3"
+ ],
+ "sfx-trick": [
+  "audio/sfx-trick.mp3"
+ ],
+ "sfx-whistle-up": [
+  "audio/sfx-whistle-up.mp3"
+ ],
+ "sfx-zip": [
+  "audio/sfx-zip.mp3"
+ ],
+ "shelf-bags": [
+  "models/shelf-bags.glb"
+ ],
+ "shelf-boxes": [
+  "models/shelf-boxes.glb"
+ ],
+ "shelf-end": [
+  "models/shelf-end.glb"
+ ],
+ "staff-cashier": [
+  "models/staff-cashier.glb"
+ ],
+ "staff-clerk": [
+  "models/staff-clerk.glb"
+ ],
+ "staff-manager": [
+  "models/staff-manager.glb"
+ ],
+ "toy-bunny": [
+  "models/toy-bunny.glb"
+ ],
+ "toy-duck": [
+  "models/toy-duck.glb"
+ ],
+ "toy-elephant": [
+  "models/toy-elephant.glb"
+ ],
+ "toy-giraffe": [
+  "models/toy-giraffe.glb"
+ ],
+ "toy-panda": [
+  "models/toy-panda.glb"
+ ],
+ "trophy": [
+  "models/trophy.glb"
+ ],
+ "voice-finished": [
+  "voice/voice-finished.mp3"
+ ],
+ "voice-go": [
+  "voice/voice-go.mp3"
+ ],
+ "voice-ready": [
+  "voice/voice-ready.mp3"
+ ],
+ "voice-victory": [
+  "voice/voice-victory.mp3"
+ ],
+ "wall": [
+  "models/wall.glb"
+ ],
+ "wall-window": [
+  "models/wall-window.glb"
+ ],
+ "wet-sign": [
+  "models/wet-sign.glb"
+ ],
+ "yarn": [
+  "models/yarn.glb"
+ ]
+}

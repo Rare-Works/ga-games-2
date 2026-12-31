@@ -1,0 +1,194 @@
+{
+ "alert": [
+  "audio/alert.mp3"
+ ],
+ "campfire": [
+  "models/campfire.glb"
+ ],
+ "collect": [
+  "audio/collect.mp3"
+ ],
+ "crystal": [
+  "models/crystal.glb"
+ ],
+ "deer": [
+  "models/deer.glb"
+ ],
+ "dragon": [
+  "models/dragon.glb"
+ ],
+ "flowers": [
+  "models/flowers.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fountain": [
+  "models/fountain.glb"
+ ],
+ "fox": [
+  "models/fox.glb"
+ ],
+ "gem": [
+  "models/gem.glb"
+ ],
+ "ghost": [
+  "models/ghost.glb"
+ ],
+ "giggle-1": [
+  "audio/giggle-1.mp3"
+ ],
+ "giggle-2": [
+  "audio/giggle-2.mp3"
+ ],
+ "golem": [
+  "models/golem.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.png"
+ ],
+ "icon-arrow": [
+  "ui/icon-arrow.png"
+ ],
+ "icon-eye": [
+  "ui/icon-eye.png"
+ ],
+ "icon-home": [
+  "ui/icon-home.png"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.png"
+ ],
+ "icon-play": [
+  "ui/icon-play.png"
+ ],
+ "icon-sound": [
+  "ui/icon-sound.png"
+ ],
+ "jump": [
+  "audio/jump.mp3"
+ ],
+ "kid-1": [
+  "models/kid-1.glb"
+ ],
+ "kid-2": [
+  "models/kid-2.glb"
+ ],
+ "kid-3": [
+  "models/kid-3.glb"
+ ],
+ "kid-4": [
+  "models/kid-4.glb"
+ ],
+ "kid-5": [
+  "models/kid-5.glb"
+ ],
+ "kid-6": [
+  "models/kid-6.glb"
+ ],
+ "land": [
+  "audio/land.mp3"
+ ],
+ "magic": [
+  "audio/magic.mp3"
+ ],
+ "moon": [
+  "sprites/moon.png"
+ ],
+ "moss-stone": [
+  "models/moss-stone.glb"
+ ],
+ "mushroom-blue": [
+  "models/mushroom-blue.glb"
+ ],
+ "mushroom-house": [
+  "models/mushroom-house.glb"
+ ],
+ "mushroom-purple": [
+  "models/mushroom-purple.glb"
+ ],
+ "mushroom-red": [
+  "models/mushroom-red.glb"
+ ],
+ "music-chase": [
+  "audio/music-chase.mp3"
+ ],
+ "music-forest": [
+  "audio/music-forest.mp3"
+ ],
+ "pegasus": [
+  "models/pegasus.glb"
+ ],
+ "pillars": [
+  "models/pillars.glb"
+ ],
+ "rustle": [
+  "audio/rustle.mp3"
+ ],
+ "seeker-1": [
+  "models/seeker-1.glb"
+ ],
+ "seeker-2": [
+  "models/seeker-2.glb"
+ ],
+ "star": [
+  "models/star.glb"
+ ],
+ "stump": [
+  "models/stump.glb"
+ ],
+ "tent": [
+  "models/tent.glb"
+ ],
+ "tick": [
+  "audio/tick.mp3"
+ ],
+ "tile-dirt-grass": [
+  "sprites/tile-dirt-grass.png"
+ ],
+ "tile-grass": [
+  "sprites/tile-grass.png"
+ ],
+ "tile-ice": [
+  "sprites/tile-ice.png"
+ ],
+ "tile-leaves": [
+  "sprites/tile-leaves.png"
+ ],
+ "tile-leaves-holes": [
+  "sprites/tile-leaves-holes.png"
+ ],
+ "tile-leaves-orange": [
+  "sprites/tile-leaves-orange.png"
+ ],
+ "tile-moss": [
+  "sprites/tile-moss.png"
+ ],
+ "tile-path": [
+  "sprites/tile-path.png"
+ ],
+ "tile-sand": [
+  "sprites/tile-sand.png"
+ ],
+ "tile-trunk": [
+  "sprites/tile-trunk.png"
+ ],
+ "tile-trunk-white": [
+  "sprites/tile-trunk-white.png"
+ ],
+ "tile-water": [
+  "sprites/tile-water.png"
+ ],
+ "turtle": [
+  "models/turtle.glb"
+ ],
+ "unicorn": [
+  "models/unicorn.glb"
+ ],
+ "whoosh": [
+  "audio/whoosh.mp3"
+ ],
+ "win": [
+  "audio/win.mp3"
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "basket": [
+  "models/basket.glb"
+ ],
+ "bench": [
+  "models/bench.glb"
+ ],
+ "birds": [
+  "audio/birds.mp3"
+ ],
+ "btn-blue": [
+  "ui/btn-blue.png"
+ ],
+ "btn-green": [
+  "ui/btn-green.png"
+ ],
+ "btn-grey": [
+  "ui/btn-grey.png"
+ ],
+ "btn-red": [
+  "ui/btn-red.png"
+ ],
+ "btn-round": [
+  "ui/btn-round.png"
+ ],
+ "btn-yellow": [
+  "ui/btn-yellow.png"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "cloud": [
+  "models/cloud.glb"
+ ],
+ "disc": [
+  "models/disc.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "flag": [
+  "models/flag.glb"
+ ],
+ "flower-purple": [
+  "models/flower-purple.glb"
+ ],
+ "flower-red": [
+  "models/flower-red.glb"
+ ],
+ "flower-yellow": [
+  "models/flower-yellow.glb"
+ ],
+ "font-body": [
+  "fonts/font-body.otf"
+ ],
+ "font-title": [
+  "fonts/font-title.otf"
+ ],
+ "golfer-1": [
+  "models/golfer-1.glb"
+ ],
+ "golfer-2": [
+  "models/golfer-2.glb"
+ ],
+ "golfer-3": [
+  "models/golfer-3.glb"
+ ],
+ "golfer-4": [
+  "models/golfer-4.glb"
+ ],
+ "grass": [
+  "models/grass.glb"
+ ],
+ "icon-left": [
+  "ui/icon-left.png"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.png"
+ ],
+ "icon-right": [
+  "ui/icon-right.png"
+ ],
+ "icon-trophy": [
+  "ui/icon-trophy.png"
+ ],
+ "icon-up": [
+  "ui/icon-up.png"
+ ],
+ "icon-zoom": [
+  "ui/icon-zoom.png"
+ ],
+ "lily": [
+  "models/lily.glb"
+ ],
+ "log": [
+  "models/log.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "pet-bunny": [
+  "models/pet-bunny.glb"
+ ],
+ "pet-chick": [
+  "models/pet-chick.glb"
+ ],
+ "pet-deer": [
+  "models/pet-deer.glb"
+ ],
+ "pet-dog": [
+  "models/pet-dog.glb"
+ ],
+ "rock-a": [
+  "models/rock-a.glb"
+ ],
+ "rock-c": [
+  "models/rock-c.glb"
+ ],
+ "sfx-ace": [
+  "audio/sfx-ace.ogg"
+ ],
+ "sfx-birdie": [
+  "audio/sfx-birdie.ogg"
+ ],
+ "sfx-chains": [
+  "audio/sfx-chains.mp3"
+ ],
+ "sfx-cheer": [
+  "audio/sfx-cheer.mp3"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.ogg"
+ ],
+ "sfx-error": [
+  "audio/sfx-error.ogg"
+ ],
+ "sfx-finish": [
+  "audio/sfx-finish.ogg"
+ ],
+ "sfx-holed": [
+  "audio/sfx-holed.ogg"
+ ],
+ "sfx-land": [
+  "audio/sfx-land.mp3"
+ ],
+ "sfx-leaves": [
+  "audio/sfx-leaves.mp3"
+ ],
+ "sfx-metal": [
+  "audio/sfx-metal.mp3"
+ ],
+ "sfx-select": [
+  "audio/sfx-select.ogg"
+ ],
+ "sfx-splash": [
+  "audio/sfx-splash.mp3"
+ ],
+ "sfx-throw": [
+  "audio/sfx-throw.mp3"
+ ],
+ "sfx-tree": [
+  "audio/sfx-tree.mp3"
+ ],
+ "sign": [
+  "models/sign.glb"
+ ],
+ "star": [
+  "ui/star.png"
+ ],
+ "star-empty": [
+  "ui/star-empty.png"
+ ],
+ "tee-pad": [
+  "models/tee-pad.glb"
+ ],
+ "tent": [
+  "models/tent.glb"
+ ],
+ "tree-cone": [
+  "models/tree-cone.glb"
+ ],
+ "tree-default": [
+  "models/tree-default.glb"
+ ],
+ "tree-detailed": [
+  "models/tree-detailed.glb"
+ ],
+ "tree-fat": [
+  "models/tree-fat.glb"
+ ],
+ "tree-oak": [
+  "models/tree-oak.glb"
+ ],
+ "tree-tall": [
+  "models/tree-tall.glb"
+ ],
+ "windmill": [
+  "models/windmill.glb"
+ ]
+}

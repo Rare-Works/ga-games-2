@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><script src="../guest.js"></script><meta name="robots" content="noindex"><meta charset="utf-8"><title>Cinder Flats</title><meta name="viewport" content="width=device-width"><link rel="icon" href="assets/ui/icon-gun.svg"><link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script></head><body>
+<canvas id="view"></canvas><div id="haze"></div><div id="floats"></div>
+<div id="tip" hidden></div>
+<div id="card" class="plate" hidden><div class="crt"><div id="cardName"></div><div id="cardHp"></div><div id="cardNote"></div><div id="parts"></div></div><button id="cardClose" aria-label="Close">CLOSE</button></div>
+<div id="turn" class="stencil"></div>
+<footer id="bar">
+ <i class="rivet a"></i><i class="rivet b"></i><i class="rivet c"></i><i class="rivet d"></i>
+ <section id="gauges" class="crt"><div class="row"><span>HEALTH</span><b id="hpN"></b></div><div id="hpBar"></div><div class="row"><span>ACTION</span><b id="apN"></b></div><div id="apBar"></div><div class="row"><span id="wName"></span><b id="ammo"></b></div><div id="state"></div></section>
+ <section id="keys">
+  <button id="bSwap" class="key"><i></i><span>SWAP</span><small>Q</small></button>
+  <button id="bAtk" class="key"><i></i><span id="atkL">SHOOT</span><small>F</small></button>
+  <button id="bAim" class="key"><i></i><span>AIM</span><small>A</small></button>
+  <button id="bLoad" class="key"><i></i><span>RELOAD</span><small>R</small></button>
+  <button id="bHeal" class="key"><i></i><span id="healL">PATCH</span><small>H</small></button>
+  <button id="bEnd" class="key end"><i></i><span>END TURN</span><small>SPACE</small></button>
+ </section>
+ <section id="log" class="crt" aria-live="polite"></section>
+</footer>
+<div id="cover"><div class="plate box"><h1 class="stencil">CINDER FLATS</h1><div class="crt" id="coverText"></div><div class="acts"><button id="go" class="key wide" disabled><span>LOADING</span></button><button id="cred" class="key wide"><span>CREDITS</span></button><button id="mute" class="key wide"><span>SOUND ON</span></button></div></div></div>
+<script type="module" src="game.js"></script></body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="../guest.js"></script><script>{const l=new URLSearchParams(location.search).get('look');if(["jungle","picnic","cellar"].includes(l))try{const k="snake-1";localStorage.setItem(k,JSON.stringify({...JSON.parse(localStorage.getItem(k)||'{}'),look:l}))}catch{}}</script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snake</title>
+<link rel="icon" href="public/assets/ui/icon-points.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="stage"></div>
+<header id="hud" hidden>
+  <div id="where"><b id="level"></b><span id="goal"></span></div>
+  <div id="score"><b id="points">0</b><span id="best"></span></div>
+  <div id="tools">
+    <div id="looks" role="group" aria-label="Look"></div>
+    <button id="mute" type="button"></button>
+    <button id="pause" type="button">Pause</button>
+  </div>
+</header>
+<div id="powers"></div>
+<div id="floats" aria-hidden="true"></div>
+<main id="panel"><div id="card"><h1>Snake</h1><p>Loading</p></div></main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

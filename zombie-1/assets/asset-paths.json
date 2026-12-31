@@ -1,0 +1,56 @@
+{
+ "bodyfall": [
+  "audio/bodyfall.mp3"
+ ],
+ "click": [
+  "audio/click.mp3"
+ ],
+ "drawer": [
+  "audio/drawer.mp3"
+ ],
+ "gasp": [
+  "audio/gasp.mp3"
+ ],
+ "gate": [
+  "audio/gate.mp3"
+ ],
+ "groan-1": [
+  "audio/groan-1.mp3"
+ ],
+ "groan-2": [
+  "audio/groan-2.mp3"
+ ],
+ "groan-3": [
+  "audio/groan-3.mp3"
+ ],
+ "groan-4": [
+  "voice/groan-4.mp3"
+ ],
+ "groan-5": [
+  "audio/groan-5.mp3"
+ ],
+ "grunt": [
+  "voice/grunt.mp3"
+ ],
+ "heartbeat": [
+  "audio/heartbeat.mp3"
+ ],
+ "page": [
+  "audio/page.mp3"
+ ],
+ "reload": [
+  "audio/reload.mp3"
+ ],
+ "roar": [
+  "audio/roar.mp3"
+ ],
+ "stab": [
+  "audio/stab.mp3"
+ ],
+ "swing": [
+  "audio/swing.mp3"
+ ],
+ "unlock": [
+  "audio/unlock.mp3"
+ ]
+}

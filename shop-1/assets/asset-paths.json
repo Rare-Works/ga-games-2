@@ -1,0 +1,215 @@
+{
+ "bell": [
+  "models/bell.glb"
+ ],
+ "bowl": [
+  "models/bowl.glb"
+ ],
+ "cloud": [
+  "models/cloud.glb"
+ ],
+ "coin": [
+  "models/coin.glb"
+ ],
+ "cone": [
+  "models/cone.glb"
+ ],
+ "counter": [
+  "models/counter.glb"
+ ],
+ "cup": [
+  "models/cup.glb"
+ ],
+ "d-balloons": [
+  "models/d-balloons.glb"
+ ],
+ "d-bunting": [
+  "models/d-bunting.glb"
+ ],
+ "d-canes": [
+  "models/d-canes.glb"
+ ],
+ "d-disco": [
+  "models/d-disco.glb"
+ ],
+ "d-fountain": [
+  "models/d-fountain.glb"
+ ],
+ "d-gumball": [
+  "models/d-gumball.glb"
+ ],
+ "d-parasol": [
+  "models/d-parasol.glb"
+ ],
+ "d-sundae": [
+  "models/d-sundae.glb"
+ ],
+ "flowers": [
+  "models/flowers.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "i-balloon": [
+  "models/i-balloon.glb"
+ ],
+ "i-bolt": [
+  "models/i-bolt.glb"
+ ],
+ "i-elephant": [
+  "models/i-elephant.glb"
+ ],
+ "i-fire": [
+  "models/i-fire.glb"
+ ],
+ "i-ghost": [
+  "models/i-ghost.glb"
+ ],
+ "i-heart": [
+  "models/i-heart.glb"
+ ],
+ "i-mouse": [
+  "models/i-mouse.glb"
+ ],
+ "i-snow": [
+  "models/i-snow.glb"
+ ],
+ "i-spring": [
+  "models/i-spring.glb"
+ ],
+ "i-star": [
+  "models/i-star.glb"
+ ],
+ "m-alien": [
+  "models/m-alien.glb"
+ ],
+ "m-bee": [
+  "models/m-bee.glb"
+ ],
+ "m-birb": [
+  "models/m-birb.glb"
+ ],
+ "m-blob": [
+  "models/m-blob.glb"
+ ],
+ "m-bunny": [
+  "models/m-bunny.glb"
+ ],
+ "m-cat": [
+  "models/m-cat.glb"
+ ],
+ "m-dino": [
+  "models/m-dino.glb"
+ ],
+ "m-fish": [
+  "models/m-fish.glb"
+ ],
+ "m-frog": [
+  "models/m-frog.glb"
+ ],
+ "m-king": [
+  "models/m-king.glb"
+ ],
+ "m-mush": [
+  "models/m-mush.glb"
+ ],
+ "m-pigeon": [
+  "models/m-pigeon.glb"
+ ],
+ "m-slime": [
+  "models/m-slime.glb"
+ ],
+ "m-yeti": [
+  "models/m-yeti.glb"
+ ],
+ "music-day": [
+  "audio/music-day.mp3"
+ ],
+ "music-king": [
+  "audio/music-king.mp3"
+ ],
+ "s-bell": [
+  "audio/s-bell.mp3"
+ ],
+ "s-boing": [
+  "audio/s-boing.mp3"
+ ],
+ "s-burp": [
+  "audio/s-burp.mp3"
+ ],
+ "s-cheer": [
+  "audio/s-cheer.mp3"
+ ],
+ "s-chew": [
+  "audio/s-chew.mp3"
+ ],
+ "s-coin": [
+  "audio/s-coin.mp3"
+ ],
+ "s-fire": [
+  "audio/s-fire.mp3"
+ ],
+ "s-giggle1": [
+  "audio/s-giggle1.mp3"
+ ],
+ "s-giggle2": [
+  "audio/s-giggle2.mp3"
+ ],
+ "s-giggle3": [
+  "audio/s-giggle3.mp3"
+ ],
+ "s-ice": [
+  "audio/s-ice.mp3"
+ ],
+ "s-pop": [
+  "audio/s-pop.mp3"
+ ],
+ "s-splat": [
+  "audio/s-splat.mp3"
+ ],
+ "s-tada": [
+  "audio/s-tada.mp3"
+ ],
+ "s-uhoh": [
+  "audio/s-uhoh.mp3"
+ ],
+ "s-whistle": [
+  "audio/s-whistle.mp3"
+ ],
+ "s-yawn": [
+  "audio/s-yawn.mp3"
+ ],
+ "s-zap": [
+  "audio/s-zap.mp3"
+ ],
+ "scoop": [
+  "models/scoop.glb"
+ ],
+ "shop": [
+  "models/shop.glb"
+ ],
+ "t-banana": [
+  "models/t-banana.glb"
+ ],
+ "t-berry": [
+  "models/t-berry.glb"
+ ],
+ "t-cherry": [
+  "models/t-cherry.glb"
+ ],
+ "t-cookie": [
+  "models/t-cookie.glb"
+ ],
+ "t-cream": [
+  "models/t-cream.glb"
+ ],
+ "t-donut": [
+  "models/t-donut.glb"
+ ],
+ "t-lolly": [
+  "models/t-lolly.glb"
+ ],
+ "tree": [
+  "models/tree.glb"
+ ]
+}

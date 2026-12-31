@@ -1,0 +1,215 @@
+{
+ "amb-birds": [
+  "audio/amb-birds.mp3"
+ ],
+ "apple-tree": [
+  "models/apple-tree.glb"
+ ],
+ "arbor": [
+  "models/arbor.glb"
+ ],
+ "ball": [
+  "models/ball.glb"
+ ],
+ "balloons": [
+  "models/balloons.glb"
+ ],
+ "bathtub": [
+  "models/bathtub.glb"
+ ],
+ "birch-tree": [
+  "models/birch-tree.glb"
+ ],
+ "bubble": [
+  "effects/bubble.png"
+ ],
+ "bunting": [
+  "models/bunting.glb"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "clouds": [
+  "models/clouds.glb"
+ ],
+ "cottage": [
+  "models/cottage.glb"
+ ],
+ "dog-bed": [
+  "models/dog-bed.glb"
+ ],
+ "dog-bone": [
+  "models/dog-bone.glb"
+ ],
+ "dog-bowl": [
+  "models/dog-bowl.glb"
+ ],
+ "dog-house": [
+  "models/dog-house.glb"
+ ],
+ "drop": [
+  "effects/drop.png"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "flower-pot": [
+  "models/flower-pot.glb"
+ ],
+ "foam": [
+  "models/foam.glb"
+ ],
+ "font-title": [
+  "fonts/font-title.otf"
+ ],
+ "friend-bear": [
+  "models/friend-bear.glb"
+ ],
+ "friend-cat": [
+  "models/friend-cat.glb"
+ ],
+ "friend-duck": [
+  "models/friend-duck.glb"
+ ],
+ "friend-penguin": [
+  "models/friend-penguin.glb"
+ ],
+ "friend-pig": [
+  "models/friend-pig.glb"
+ ],
+ "friend-puppy": [
+  "models/friend-puppy.glb"
+ ],
+ "friend-rabbit": [
+  "models/friend-rabbit.glb"
+ ],
+ "friend-sheep": [
+  "models/friend-sheep.glb"
+ ],
+ "grass-clump": [
+  "models/grass-clump.glb"
+ ],
+ "heart": [
+  "models/heart.glb"
+ ],
+ "hydrangea": [
+  "models/hydrangea.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.svg"
+ ],
+ "icon-finger": [
+  "ui/icon-finger.svg"
+ ],
+ "icon-home": [
+  "ui/icon-home.svg"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.svg"
+ ],
+ "icon-paw": [
+  "ui/icon-paw.svg"
+ ],
+ "icon-play": [
+  "ui/icon-play.svg"
+ ],
+ "icon-sound-off": [
+  "ui/icon-sound-off.svg"
+ ],
+ "icon-sound-on": [
+  "ui/icon-sound-on.svg"
+ ],
+ "lavender": [
+  "models/lavender.glb"
+ ],
+ "lawn": [
+  "sprites/lawn.webp"
+ ],
+ "medal": [
+  "models/medal.glb"
+ ],
+ "music-day": [
+  "audio/music-day.mp3"
+ ],
+ "music-night": [
+  "audio/music-night.ogg"
+ ],
+ "music-show": [
+  "audio/music-show.mp3"
+ ],
+ "puppy": [
+  "models/puppy.glb"
+ ],
+ "rose": [
+  "models/rose.glb"
+ ],
+ "rubber-duck": [
+  "models/rubber-duck.glb"
+ ],
+ "sfx-applause": [
+  "audio/sfx-applause.mp3"
+ ],
+ "sfx-aww": [
+  "audio/sfx-aww.mp3"
+ ],
+ "sfx-bark": [
+  "audio/sfx-bark.mp3"
+ ],
+ "sfx-bark-two": [
+  "audio/sfx-bark-two.mp3"
+ ],
+ "sfx-bounce": [
+  "audio/sfx-bounce.mp3"
+ ],
+ "sfx-bubble": [
+  "audio/sfx-bubble.mp3"
+ ],
+ "sfx-chime": [
+  "audio/sfx-chime.mp3"
+ ],
+ "sfx-eat": [
+  "audio/sfx-eat.mp3"
+ ],
+ "sfx-levelup": [
+  "audio/sfx-levelup.mp3"
+ ],
+ "sfx-pant": [
+  "audio/sfx-pant.mp3"
+ ],
+ "sfx-pop": [
+  "audio/sfx-pop.mp3"
+ ],
+ "sfx-snore": [
+  "audio/sfx-snore.mp3"
+ ],
+ "sfx-splash": [
+  "audio/sfx-splash.mp3"
+ ],
+ "sfx-squeak": [
+  "audio/sfx-squeak.mp3"
+ ],
+ "sfx-tulip": [
+  "audio/sfx-tulip.mp3"
+ ],
+ "sfx-whine": [
+  "audio/sfx-whine.mp3"
+ ],
+ "sponge-bucket": [
+  "models/sponge-bucket.glb"
+ ],
+ "stage": [
+  "models/stage.glb"
+ ],
+ "star": [
+  "models/star.glb"
+ ],
+ "stepping-stones": [
+  "models/stepping-stones.glb"
+ ],
+ "toy-box": [
+  "models/toy-box.glb"
+ ],
+ "trophy": [
+  "models/trophy.glb"
+ ]
+}

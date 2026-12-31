@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><script>{const l=new URLSearchParams(location.search).get('look');if(["saltpan","gloop","hollowmere"].includes(l))history.replaceState(null,'','#'+l)}</script><meta name="robots" content="noindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scrapline</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body data-look="saltpan">
+<main id="stage"><div id="scene"></div><canvas id="top"></canvas>
+  <header>
+    <div id="place"><b></b><span></span></div>
+    <nav id="looks" aria-label="Look"></nav>
+    <nav id="tools"><button id="music" title="Music (M)">Music on</button><button id="sfx" title="Sounds (N)">Sound on</button><button id="helpBtn">How to play</button><button id="creditsBtn">Credits</button></nav>
+  </header>
+  <div id="turn" aria-live="polite"></div>
+  <section id="aim" hidden><h2></h2><div class="body"><div class="side" id="aimL"></div><img alt=""><div class="side" id="aimR"></div></div><p></p><button id="aimClose">Cancel</button></section>
+  <section id="card" hidden></section>
+  <div id="wait" hidden>Loading</div>
+</main>
+<footer id="bar">
+  <section id="log" tabindex="0" aria-label="What happened"></section>
+  <section id="state">
+    <div class="hp"><span>Health</span><b id="hp"></b><i><u id="hpFill"></u></i></div>
+    <div class="ap"><span>Action points</span><div id="ap"></div></div>
+    <div id="cond"></div>
+  </section>
+  <button id="weapon" title="Swap weapon (Q)"><img alt=""><span><b></b><small></small><em></em></span></button>
+  <section id="acts">
+    <button id="aimBtn" title="Aim at a body part (A)">Aim</button><button id="reload" title="Reload (R)">Reload</button>
+    <button id="heal" title="Heal (H)"><img alt=""><span></span></button><button id="end" title="End turn (Space)">End turn</button>
+  </section>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

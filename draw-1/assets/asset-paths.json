@@ -1,0 +1,210 @@
+{
+ "alive": [
+  "audio/alive.mp3"
+ ],
+ "back": [
+  "audio/back.mp3"
+ ],
+ "bee": [
+  "models/bee.glb"
+ ],
+ "bg-blue": [
+  "ui/bg-blue.png"
+ ],
+ "bg-green": [
+  "ui/bg-green.png"
+ ],
+ "bg-orange": [
+  "ui/bg-orange.png"
+ ],
+ "bg-red": [
+  "ui/bg-red.png"
+ ],
+ "bigwin": [
+  "audio/bigwin.mp3"
+ ],
+ "birds": [
+  "audio/birds.mp3"
+ ],
+ "boing": [
+  "audio/boing.mp3"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "bush-fruit": [
+  "models/bush-fruit.glb"
+ ],
+ "buzz": [
+  "audio/buzz.mp3"
+ ],
+ "cheer": [
+  "audio/cheer.mp3"
+ ],
+ "click": [
+  "audio/click.mp3"
+ ],
+ "cloud1": [
+  "models/cloud1.glb"
+ ],
+ "cloud2": [
+  "models/cloud2.glb"
+ ],
+ "cloud3": [
+  "models/cloud3.glb"
+ ],
+ "crate": [
+  "models/crate.glb"
+ ],
+ "crayon": [
+  "models/crayon.glb"
+ ],
+ "door": [
+  "models/door.glb"
+ ],
+ "draw": [
+  "audio/draw.mp3"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "flap": [
+  "audio/flap.mp3"
+ ],
+ "floor-button": [
+  "models/floor-button.glb"
+ ],
+ "font-text": [
+  "fonts/font-text.otf"
+ ],
+ "font-title": [
+  "fonts/font-title.otf"
+ ],
+ "fruit": [
+  "models/fruit.glb"
+ ],
+ "g-center": [
+  "models/g-center.glb"
+ ],
+ "g-corner": [
+  "models/g-corner.glb"
+ ],
+ "g-cornercenter": [
+  "models/g-cornercenter.glb"
+ ],
+ "g-side": [
+  "models/g-side.glb"
+ ],
+ "g-sidecenter": [
+  "models/g-sidecenter.glb"
+ ],
+ "gem-blue": [
+  "models/gem-blue.glb"
+ ],
+ "gem-green": [
+  "models/gem-green.glb"
+ ],
+ "gem-pink": [
+  "models/gem-pink.glb"
+ ],
+ "good": [
+  "audio/good.mp3"
+ ],
+ "heart": [
+  "models/heart.glb"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "ic-home": [
+  "ui/ic-home.png"
+ ],
+ "ic-more": [
+  "ui/ic-more.png"
+ ],
+ "ic-next": [
+  "ui/ic-next.png"
+ ],
+ "ic-pause": [
+  "ui/ic-pause.png"
+ ],
+ "ic-play": [
+  "ui/ic-play.png"
+ ],
+ "ic-restart": [
+  "ui/ic-restart.png"
+ ],
+ "ic-sound": [
+  "ui/ic-sound.png"
+ ],
+ "ic-sound-off": [
+  "ui/ic-sound-off.png"
+ ],
+ "ic-trash": [
+  "ui/ic-trash.png"
+ ],
+ "ic-yes": [
+  "ui/ic-yes.png"
+ ],
+ "land": [
+  "audio/land.mp3"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "oops": [
+  "audio/oops.mp3"
+ ],
+ "panel": [
+  "ui/panel.png"
+ ],
+ "panel-yellow": [
+  "ui/panel-yellow.png"
+ ],
+ "plant": [
+  "models/plant.glb"
+ ],
+ "pluck": [
+  "audio/pluck.mp3"
+ ],
+ "pop": [
+  "audio/pop.mp3"
+ ],
+ "rock1": [
+  "models/rock1.glb"
+ ],
+ "rock2": [
+  "models/rock2.glb"
+ ],
+ "rockbig": [
+  "models/rockbig.glb"
+ ],
+ "splash": [
+  "audio/splash.mp3"
+ ],
+ "squeak": [
+  "audio/squeak.mp3"
+ ],
+ "star": [
+  "models/star.glb"
+ ],
+ "tower": [
+  "models/tower.glb"
+ ],
+ "tree": [
+  "models/tree.glb"
+ ],
+ "tree-fruit": [
+  "models/tree-fruit.glb"
+ ],
+ "water": [
+  "textures/water/ao.jpg",
+  "textures/water/color.jpg",
+  "textures/water/height.png",
+  "textures/water/normal.jpg",
+  "textures/water/roughness.jpg"
+ ],
+ "win": [
+  "audio/win.mp3"
+ ]
+}

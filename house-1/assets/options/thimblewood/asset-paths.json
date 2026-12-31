@@ -1,0 +1,369 @@
+{
+ "armchair": [
+  "sprites/armchair.webp"
+ ],
+ "basin": [
+  "sprites/basin.webp"
+ ],
+ "bathtub": [
+  "sprites/bathtub.webp"
+ ],
+ "bed-bunk": [
+  "sprites/bed-bunk.webp"
+ ],
+ "bed-canopy": [
+  "sprites/bed-canopy.webp"
+ ],
+ "bed-double": [
+  "sprites/bed-double.webp"
+ ],
+ "bed-single": [
+  "sprites/bed-single.webp"
+ ],
+ "bench": [
+  "sprites/bench.webp"
+ ],
+ "birdhouse": [
+  "sprites/birdhouse.webp"
+ ],
+ "books": [
+  "sprites/books.webp"
+ ],
+ "bookshelf": [
+  "sprites/bookshelf.webp"
+ ],
+ "bush-a": [
+  "sprites/bush-a.webp"
+ ],
+ "bush-b": [
+  "sprites/bush-b.webp"
+ ],
+ "cake": [
+  "sprites/cake.webp"
+ ],
+ "candle": [
+  "sprites/candle.webp"
+ ],
+ "chair": [
+  "sprites/chair.webp"
+ ],
+ "chest": [
+  "sprites/chest.webp"
+ ],
+ "clock-table": [
+  "sprites/clock-table.webp"
+ ],
+ "clock-tall": [
+  "sprites/clock-tall.webp"
+ ],
+ "coin": [
+  "sprites/coin.webp"
+ ],
+ "counter": [
+  "sprites/counter.webp"
+ ],
+ "cupboard": [
+  "sprites/cupboard.webp"
+ ],
+ "curtains": [
+  "sprites/curtains.webp"
+ ],
+ "desk": [
+  "sprites/desk.webp"
+ ],
+ "dresser": [
+  "sprites/dresser.webp"
+ ],
+ "easel": [
+  "sprites/easel.webp"
+ ],
+ "fence": [
+  "sprites/fence.webp"
+ ],
+ "firepit": [
+  "sprites/firepit.webp"
+ ],
+ "fireplace": [
+  "sprites/fireplace.webp"
+ ],
+ "floor-1": [
+  "textures/floor-1.webp"
+ ],
+ "floor-2": [
+  "textures/floor-2.webp"
+ ],
+ "floor-3": [
+  "textures/floor-3.webp"
+ ],
+ "floor-4": [
+  "textures/floor-4.webp"
+ ],
+ "floor-5": [
+  "textures/floor-5.webp"
+ ],
+ "flower-a": [
+  "sprites/flower-a.webp"
+ ],
+ "flower-b": [
+  "sprites/flower-b.webp"
+ ],
+ "flower-c": [
+  "sprites/flower-c.webp"
+ ],
+ "flower-d": [
+  "sprites/flower-d.webp"
+ ],
+ "fountain": [
+  "sprites/fountain.webp"
+ ],
+ "fridge": [
+  "sprites/fridge.webp"
+ ],
+ "fruit": [
+  "sprites/fruit.webp"
+ ],
+ "fruit-pick": [
+  "sprites/fruit-pick.webp"
+ ],
+ "garden-chair": [
+  "sprites/garden-chair.webp"
+ ],
+ "garden-table": [
+  "sprites/garden-table.webp"
+ ],
+ "gate": [
+  "sprites/gate.webp"
+ ],
+ "globe": [
+  "sprites/globe.webp"
+ ],
+ "ground": [
+  "textures/ground.webp"
+ ],
+ "hammock": [
+  "sprites/hammock.webp"
+ ],
+ "hedge": [
+  "sprites/hedge.webp"
+ ],
+ "house-door": [
+  "sprites/house-door.webp"
+ ],
+ "instrument": [
+  "sprites/instrument.webp"
+ ],
+ "lamp-floor": [
+  "sprites/lamp-floor.webp"
+ ],
+ "lamp-post": [
+  "sprites/lamp-post.webp"
+ ],
+ "lamp-table": [
+  "sprites/lamp-table.webp"
+ ],
+ "lantern-ground": [
+  "sprites/lantern-ground.webp"
+ ],
+ "lights-row": [
+  "sprites/lights-row.webp"
+ ],
+ "mailbox": [
+  "sprites/mailbox.webp"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "neighbor-a": [
+  "sprites/neighbor-a.webp"
+ ],
+ "neighbor-b": [
+  "sprites/neighbor-b.webp"
+ ],
+ "neighbor-c": [
+  "sprites/neighbor-c.webp"
+ ],
+ "ornament": [
+  "sprites/ornament.webp"
+ ],
+ "outside-wall": [
+  "textures/outside-wall.webp"
+ ],
+ "parasol": [
+  "sprites/parasol.webp"
+ ],
+ "path-gravel": [
+  "textures/path-gravel.webp"
+ ],
+ "path-stone": [
+  "textures/path-stone.webp"
+ ],
+ "path-wood": [
+  "textures/path-wood.webp"
+ ],
+ "piano": [
+  "sprites/piano.webp"
+ ],
+ "pic-a": [
+  "backgrounds/pic-a.webp"
+ ],
+ "pic-b": [
+  "backgrounds/pic-b.webp"
+ ],
+ "pic-set": [
+  "sprites/pic-set.webp"
+ ],
+ "plant-big": [
+  "sprites/plant-big.webp"
+ ],
+ "plant-fern": [
+  "sprites/plant-fern.webp"
+ ],
+ "plant-small": [
+  "sprites/plant-small.webp"
+ ],
+ "player": [
+  "sprites/player.webp"
+ ],
+ "pond": [
+  "sprites/pond.webp"
+ ],
+ "pouf": [
+  "sprites/pouf.webp"
+ ],
+ "radio": [
+  "sprites/radio.webp"
+ ],
+ "rock": [
+  "sprites/rock.webp"
+ ],
+ "rocker": [
+  "sprites/rocker.webp"
+ ],
+ "roof": [
+  "textures/roof.webp"
+ ],
+ "rug-bath": [
+  "sprites/rug-bath.webp"
+ ],
+ "rug-big": [
+  "sprites/rug-big.webp"
+ ],
+ "rug-round": [
+  "sprites/rug-round.webp"
+ ],
+ "rug-small": [
+  "sprites/rug-small.webp"
+ ],
+ "shelf-open": [
+  "sprites/shelf-open.webp"
+ ],
+ "shower": [
+  "sprites/shower.webp"
+ ],
+ "sink-kitchen": [
+  "sprites/sink-kitchen.webp"
+ ],
+ "sofa": [
+  "sprites/sofa.webp"
+ ],
+ "statue": [
+  "sprites/statue.webp"
+ ],
+ "stool": [
+  "sprites/stool.webp"
+ ],
+ "stove": [
+  "sprites/stove.webp"
+ ],
+ "table-coffee": [
+  "sprites/table-coffee.webp"
+ ],
+ "table-dining": [
+  "sprites/table-dining.webp"
+ ],
+ "table-round": [
+  "sprites/table-round.webp"
+ ],
+ "table-side": [
+  "sprites/table-side.webp"
+ ],
+ "teapot": [
+  "sprites/teapot.webp"
+ ],
+ "toilet": [
+  "sprites/toilet.webp"
+ ],
+ "towel-rack": [
+  "sprites/towel-rack.webp"
+ ],
+ "toy": [
+  "sprites/toy.webp"
+ ],
+ "tree-a": [
+  "sprites/tree-a.webp"
+ ],
+ "tree-b": [
+  "sprites/tree-b.webp"
+ ],
+ "tree-back-a": [
+  "sprites/tree-back-a.webp"
+ ],
+ "tree-c": [
+  "sprites/tree-c.webp"
+ ],
+ "tree-fruit": [
+  "sprites/tree-fruit.webp"
+ ],
+ "vase": [
+  "sprites/vase.webp"
+ ],
+ "wall-1": [
+  "textures/wall-1.webp"
+ ],
+ "wall-2": [
+  "textures/wall-2.webp"
+ ],
+ "wall-3": [
+  "textures/wall-3/color.webp",
+  "textures/wall-3/ao.webp",
+  "textures/wall-3/height.webp",
+  "textures/wall-3/normal.webp",
+  "textures/wall-3/roughness.webp"
+ ],
+ "wall-4": [
+  "textures/wall-4.webp"
+ ],
+ "wall-5": [
+  "textures/wall-5.webp"
+ ],
+ "wall-clock": [
+  "sprites/wall-clock.webp"
+ ],
+ "wall-lamp": [
+  "sprites/wall-lamp.webp"
+ ],
+ "wall-map": [
+  "sprites/wall-map.webp"
+ ],
+ "wall-mirror": [
+  "sprites/wall-mirror.webp"
+ ],
+ "wall-shelf": [
+  "sprites/wall-shelf.webp"
+ ],
+ "wardrobe": [
+  "sprites/wardrobe.webp"
+ ],
+ "washer": [
+  "sprites/washer.webp"
+ ],
+ "weed": [
+  "sprites/weed.webp"
+ ],
+ "well": [
+  "sprites/well.webp"
+ ],
+ "window": [
+  "sprites/window.webp"
+ ]
+}

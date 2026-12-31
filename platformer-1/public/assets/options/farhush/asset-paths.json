@@ -1,0 +1,182 @@
+{
+ "base": [
+  "models/base.glb"
+ ],
+ "boss": [
+  "models/boss.glb"
+ ],
+ "checkpoint": [
+  "models/checkpoint.glb"
+ ],
+ "crumble": [
+  "models/crumble.glb"
+ ],
+ "dome": [
+  "models/dome.glb"
+ ],
+ "flyer": [
+  "models/flyer.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "gem": [
+  "models/gem.glb"
+ ],
+ "goal": [
+  "models/goal.glb"
+ ],
+ "grass": [
+  "models/grass.glb"
+ ],
+ "ground": [
+  "models/ground.glb"
+ ],
+ "heart": [
+  "models/heart.glb"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "ladder": [
+  "models/ladder.glb"
+ ],
+ "lander": [
+  "models/lander.glb"
+ ],
+ "music-1": [
+  "audio/music-1.mp3"
+ ],
+ "music-2": [
+  "audio/music-2.mp3"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "planet-1": [
+  "models/planet-1.glb"
+ ],
+ "planet-2": [
+  "models/planet-2.glb"
+ ],
+ "planet-3": [
+  "models/planet-3.glb"
+ ],
+ "planet-4": [
+  "models/planet-4.glb"
+ ],
+ "plant-1": [
+  "models/plant-1.glb"
+ ],
+ "plant-2": [
+  "models/plant-2.glb"
+ ],
+ "plant-3": [
+  "models/plant-3.glb"
+ ],
+ "platform": [
+  "models/platform.glb"
+ ],
+ "power-jump": [
+  "models/power-jump.glb"
+ ],
+ "power-shield": [
+  "models/power-shield.glb"
+ ],
+ "rock-1": [
+  "models/rock-1.glb"
+ ],
+ "rock-2": [
+  "models/rock-2.glb"
+ ],
+ "rock-3": [
+  "models/rock-3.glb"
+ ],
+ "rock-small": [
+  "models/rock-small.glb"
+ ],
+ "rocks-front": [
+  "models/rocks-front.glb"
+ ],
+ "rover": [
+  "models/rover.glb"
+ ],
+ "secret": [
+  "models/secret.glb"
+ ],
+ "sfx-boss-die": [
+  "audio/sfx-boss-die.wav"
+ ],
+ "sfx-boss-hit": [
+  "audio/sfx-boss-hit.wav"
+ ],
+ "sfx-checkpoint": [
+  "audio/sfx-checkpoint.wav"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.wav"
+ ],
+ "sfx-crumble": [
+  "audio/sfx-crumble.wav"
+ ],
+ "sfx-djump": [
+  "audio/sfx-djump.wav"
+ ],
+ "sfx-goal": [
+  "audio/sfx-goal.wav"
+ ],
+ "sfx-hurt": [
+  "audio/sfx-hurt.wav"
+ ],
+ "sfx-jump": [
+  "audio/sfx-jump.wav"
+ ],
+ "sfx-land": [
+  "audio/sfx-land.wav"
+ ],
+ "sfx-power": [
+  "audio/sfx-power.wav"
+ ],
+ "sfx-shoot": [
+  "audio/sfx-shoot.wav"
+ ],
+ "sfx-slam": [
+  "audio/sfx-slam.wav"
+ ],
+ "sfx-spring": [
+  "audio/sfx-spring.wav"
+ ],
+ "sfx-stomp": [
+  "audio/sfx-stomp.wav"
+ ],
+ "shooter": [
+  "models/shooter.glb"
+ ],
+ "sign": [
+  "models/sign.glb"
+ ],
+ "spikes": [
+  "models/spikes.glb"
+ ],
+ "spring": [
+  "models/spring.glb"
+ ],
+ "star": [
+  "models/star.glb"
+ ],
+ "tree-1": [
+  "models/tree-1.glb"
+ ],
+ "tree-2": [
+  "models/tree-2.glb"
+ ],
+ "tree-3": [
+  "models/tree-3.glb"
+ ],
+ "turbine": [
+  "models/turbine.glb"
+ ],
+ "walker": [
+  "models/walker.glb"
+ ]
+}

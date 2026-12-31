@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dragon Pizza</title>
+<link rel="icon" href="public/assets/ui/icon-star.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud" hidden>
+  <div id="heat" role="img" aria-label="How hot the pizza is">
+    <i class="cold" style="--i:url(public/assets/ui/icon-cold.svg)"></i>
+    <div id="heat-fill"><i style="--i:url(public/assets/ui/icon-pizza.svg)"></i></div>
+  </div>
+  <div id="stars"></div>
+  <button id="b-pause" class="round" aria-label="Pause"><i style="--i:url(public/assets/ui/icon-pause.svg)"></i></button>
+  <div id="guide"><i style="--i:url(public/assets/ui/icon-arrow.svg)"></i></div>
+  <div id="touch"></div>
+</div>
+<div id="toast" aria-live="polite"></div>
+
+<div id="s-load" class="screen"><p class="big">Warming the oven...</p><div id="load-bar"><div></div></div></div>
+
+<div id="s-start" class="screen" hidden>
+  <h1>Dragon Pizza</h1>
+  <div class="row">
+    <button id="b-play" class="wide green"><i style="--i:url(public/assets/ui/icon-play.svg)"></i>Play</button>
+  </div>
+  <p id="how">Hold a finger where you want to fly<br>or use the arrow keys</p>
+  <button id="b-credits" class="small">Credits</button>
+</div>
+
+<div id="s-pause" class="screen dim" hidden>
+  <h2>Paused</h2>
+  <div class="row">
+    <button id="b-resume" class="wide green"><i style="--i:url(public/assets/ui/icon-play.svg)"></i>Go on</button>
+  </div>
+  <div class="row">
+    <button id="b-home1" class="round" aria-label="Back to the start"><i style="--i:url(public/assets/ui/icon-home.svg)"></i></button>
+    <button id="b-sound" class="round" aria-label="Sound on or off"><i style="--i:url(public/assets/ui/icon-sound.svg)"></i></button>
+  </div>
+</div>
+
+<div id="s-cold" class="screen" hidden>
+  <h2>Brrr! Cold pizza!</h2>
+  <p>The chef baked a new one for you.</p>
+  <div class="row">
+    <button id="b-again" class="wide yellow"><i style="--i:url(public/assets/ui/icon-again.svg)"></i>Try again</button>
+  </div>
+</div>
+
+<div id="s-win" class="screen" hidden>
+  <h2>You did it!</h2>
+  <div id="win-stars"></div>
+  <p id="win-text"></p>
+  <div class="row">
+    <button id="b-next" class="wide green"><i style="--i:url(public/assets/ui/icon-play.svg)"></i>Play more</button>
+    <button id="b-home2" class="round" aria-label="Back to the start"><i style="--i:url(public/assets/ui/icon-home.svg)"></i></button>
+  </div>
+</div>
+
+<div id="s-credits" class="screen dim" hidden>
+  <div id="credits"></div>
+  <button id="b-credits-close" class="wide yellow">Back</button>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

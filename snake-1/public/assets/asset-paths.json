@@ -1,0 +1,20 @@
+{
+ "click": [
+  "audio/click.mp3"
+ ],
+ "icon-ghost": [
+  "ui/icon-ghost.svg"
+ ],
+ "icon-points": [
+  "ui/icon-points.svg"
+ ],
+ "icon-shrink": [
+  "ui/icon-shrink.svg"
+ ],
+ "icon-slow": [
+  "ui/icon-slow.svg"
+ ],
+ "lose": [
+  "audio/lose.mp3"
+ ]
+}

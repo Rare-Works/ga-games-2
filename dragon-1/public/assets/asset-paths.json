@@ -1,0 +1,182 @@
+{
+ "bench": [
+  "models/bench.glb"
+ ],
+ "bird-flamingo": [
+  "models/bird-flamingo.glb"
+ ],
+ "bird-parrot": [
+  "models/bird-parrot.glb"
+ ],
+ "bird-stork": [
+  "models/bird-stork.glb"
+ ],
+ "btn-green": [
+  "ui/btn-green.png"
+ ],
+ "btn-round-blue": [
+  "ui/btn-round-blue.png"
+ ],
+ "btn-yellow": [
+  "ui/btn-yellow.png"
+ ],
+ "building-a": [
+  "models/building-a.glb"
+ ],
+ "building-b": [
+  "models/building-b.glb"
+ ],
+ "building-c": [
+  "models/building-c.glb"
+ ],
+ "building-d": [
+  "models/building-d.glb"
+ ],
+ "building-e": [
+  "models/building-e.glb"
+ ],
+ "building-f": [
+  "models/building-f.glb"
+ ],
+ "building-g": [
+  "models/building-g.glb"
+ ],
+ "building-h": [
+  "models/building-h.glb"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "car-hatchback": [
+  "models/car-hatchback.glb"
+ ],
+ "car-sedan": [
+  "models/car-sedan.glb"
+ ],
+ "car-taxi": [
+  "models/car-taxi.glb"
+ ],
+ "chef": [
+  "models/chef.glb"
+ ],
+ "cloud-big": [
+  "models/cloud-big.glb"
+ ],
+ "cloud-small": [
+  "models/cloud-small.glb"
+ ],
+ "dragon": [
+  "models/dragon.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "grandma": [
+  "models/grandma.glb"
+ ],
+ "ground": [
+  "models/ground.glb"
+ ],
+ "hills-a": [
+  "models/hills-a.glb"
+ ],
+ "hills-b": [
+  "models/hills-b.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.svg"
+ ],
+ "icon-arrow": [
+  "ui/icon-arrow.svg"
+ ],
+ "icon-cold": [
+  "ui/icon-cold.svg"
+ ],
+ "icon-home": [
+  "ui/icon-home.svg"
+ ],
+ "icon-mute": [
+  "ui/icon-mute.svg"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.svg"
+ ],
+ "icon-pizza": [
+  "ui/icon-pizza.svg"
+ ],
+ "icon-play": [
+  "ui/icon-play.svg"
+ ],
+ "icon-sound": [
+  "ui/icon-sound.svg"
+ ],
+ "icon-star": [
+  "ui/icon-star.svg"
+ ],
+ "kid-boy": [
+  "models/kid-boy.glb"
+ ],
+ "kid-pinwheel": [
+  "models/kid-pinwheel.glb"
+ ],
+ "kid-teddy": [
+  "models/kid-teddy.glb"
+ ],
+ "mountain": [
+  "models/mountain.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "pizza": [
+  "models/pizza.glb"
+ ],
+ "puff": [
+  "effects/puff.png"
+ ],
+ "road-junction": [
+  "models/road-junction.glb"
+ ],
+ "road-straight": [
+  "models/road-straight.glb"
+ ],
+ "sfx-bell": [
+  "audio/sfx-bell.mp3"
+ ],
+ "sfx-deliver": [
+  "audio/sfx-deliver.mp3"
+ ],
+ "sfx-flap": [
+  "audio/sfx-flap.mp3"
+ ],
+ "sfx-lose": [
+  "audio/sfx-lose.mp3"
+ ],
+ "sfx-pop": [
+  "audio/sfx-pop.mp3"
+ ],
+ "sfx-squawk": [
+  "audio/sfx-squawk.mp3"
+ ],
+ "sfx-whoosh": [
+  "audio/sfx-whoosh.mp3"
+ ],
+ "sfx-win": [
+  "audio/sfx-win.mp3"
+ ],
+ "sfx-yay": [
+  "audio/sfx-yay.mp3"
+ ],
+ "streetlight": [
+  "models/streetlight.glb"
+ ],
+ "traveller": [
+  "models/traveller.glb"
+ ],
+ "tree-a": [
+  "models/tree-a.glb"
+ ],
+ "tree-b": [
+  "models/tree-b.glb"
+ ]
+}

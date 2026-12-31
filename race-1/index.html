@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Grannies on Aisle Nine</title>
+<link rel="icon" href="public/assets/ui/icon-cart.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./lib/three/three.module.js", "three/addons/": "./lib/three/addons/" } }</script>
+</head>
+<body>
+<canvas id="view" aria-label="The race"></canvas>
+<div id="says"></div>
+
+<div id="hud" hidden>
+  <div id="place"><b>1</b><span>st</span></div>
+  <div id="lap"></div>
+  <div id="order"></div>
+  <div id="right">
+    <button id="b-pause" class="round" aria-label="Pause"><i data-i="pause"></i></button>
+    <div id="purse"><img id="coin-pic" alt=""><b>0</b></div>
+    <canvas id="map" width="220" height="170"></canvas>
+  </div>
+  <div id="toast"></div>
+  <div id="count"></div>
+  <div id="cream"></div>
+  <div id="steer"><button id="b-left" aria-label="Left"><i data-i="left"></i></button><button id="b-right" aria-label="Right"><i data-i="right"></i></button></div>
+  <div id="bag"><button class="food" data-n="2"></button><button class="food" data-n="1"></button><button class="food first" data-n="0"></button>
+    <button id="b-trick" aria-label="Trick"><img alt=""><em></em></button></div>
+</div>
+
+<section id="title" class="screen" hidden>
+  <h1><span>Grannies</span> <small>on</small> <span>Aisle Nine</span></h1>
+  <div class="tools"><button class="round" data-do="sound" aria-label="Sound"><i data-i="sound-on"></i></button><button class="round" data-do="music" aria-label="Music"><i data-i="music-on"></i></button><button class="round" data-do="help" aria-label="How to play"><i data-i="info"></i></button></div>
+  <button id="g-prev" class="arrow" aria-label="Previous granny"><i data-i="left"></i></button>
+  <button id="g-next" class="arrow" aria-label="Next granny"><i data-i="right"></i></button>
+  <div id="card">
+    <h2></h2>
+    <p><b></b><span></span></p>
+    <div id="faces"></div>
+    <div id="levels"></div>
+    <button id="b-play" class="big"><i data-i="cart"></i>Race!</button>
+  </div>
+</section>
+
+<section id="help" class="screen dim" hidden><div class="panel">
+  <h2>How to play</h2>
+  <div class="rows" id="help-rows"></div>
+  <button class="big" data-do="close"><i data-i="play"></i>Okay, dear!</button>
+  <button class="plain" data-do="credits">Who made the art and sounds?</button>
+</div></section>
+
+<section id="credits" class="screen dim" hidden><div class="panel">
+  <h2>Thank you</h2><div id="credit-list"></div>
+  <button class="big" data-do="close-credits"><i data-i="play"></i>Back</button>
+</div></section>
+
+<section id="pause" class="screen dim" hidden><div class="panel">
+  <h2>Tea break</h2>
+  <button class="big" data-do="resume"><i data-i="play"></i>Go on</button>
+  <button class="mid" data-do="again"><i data-i="again"></i>Start over</button>
+  <button class="mid" data-do="home"><i data-i="home"></i>Pick a granny</button>
+  <div class="tools"><button class="round" data-do="sound" aria-label="Sound"><i data-i="sound-on"></i></button><button class="round" data-do="music" aria-label="Music"><i data-i="music-on"></i></button></div>
+</div></section>
+
+<section id="done" class="screen" hidden><div id="receipt">
+  <h2></h2><p class="sub"></p><ol></ol><p class="sum"></p>
+  <button class="big" data-do="again"><i data-i="again"></i>Race again</button>
+  <button class="mid" data-do="home"><i data-i="home"></i>Pick a granny</button>
+</div></section>
+
+<section id="load" class="screen"><div class="panel"><h2>Opening the shop</h2><div class="bar"><u></u></div></div></section>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

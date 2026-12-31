@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="../guest.js"></script><script>{const l=new URLSearchParams(location.search).get('look');if(["meadow","storybook","blossom"].includes(l))try{localStorage.setItem("pennywhistle-look",l)}catch{}}</script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pennywhistle Patch</title>
+<link rel="icon" href="public/assets/options/storybook/sprites/crop-c-4.webp">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/" } }</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="hud">
+  <div id="top" class="panel">
+    <div class="line"><b id="day"></b><span id="part"></span><span id="clock"></span></div>
+    <div class="line"><img id="coinPic" class="pic" alt=""><b id="coins"></b><div id="basket"></div></div>
+  </div>
+  <div id="buttons"><button id="lookBtn" class="wood" title="Switch the look (L)">Look: <span id="lookName"></span></button><button id="menuBtn" class="wood" title="Menu (Esc)">Menu</button></div>
+  <div id="bottom">
+    <div id="prompt" hidden><b id="promptKey" class="key">E</b><span id="promptText"></span></div>
+    <div id="dialog" class="panel" hidden><h3 id="who"></h3><p id="words"></p><small>E to go on</small></div>
+    <div id="toolName"></div>
+    <div id="hotbar" class="panel"></div>
+  </div>
+</div>
+<div id="shade" hidden><div id="box"></div></div>
+<div id="curtain"></div>
+<div id="wait">Getting the farm ready</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+{
+ "bg-1": [
+  "backgrounds/bg-1.png"
+ ],
+ "bg-2": [
+  "backgrounds/bg-2.png"
+ ],
+ "bg-3": [
+  "backgrounds/bg-3.png"
+ ],
+ "bg-4": [
+  "backgrounds/bg-4.png"
+ ],
+ "bg-5": [
+  "backgrounds/bg-5.png"
+ ],
+ "bg2-1": [
+  "backgrounds/bg2-1.png"
+ ],
+ "bg2-2": [
+  "backgrounds/bg2-2.png"
+ ],
+ "bg2-3": [
+  "backgrounds/bg2-3.png"
+ ],
+ "bg2-4": [
+  "backgrounds/bg2-4.png"
+ ],
+ "boss": [
+  "sprites/boss.png"
+ ],
+ "boss-attack": [
+  "sprites/boss-attack.png"
+ ],
+ "boss-death": [
+  "sprites/boss-death.png"
+ ],
+ "boss-hurt": [
+  "sprites/boss-hurt.png"
+ ],
+ "boss-shot": [
+  "sprites/boss-shot.png"
+ ],
+ "boss-walk": [
+  "sprites/boss-walk.png"
+ ],
+ "checkpoint": [
+  "sprites/checkpoint.png"
+ ],
+ "dust-jump": [
+  "sprites/dust-jump.png"
+ ],
+ "dust-run": [
+  "sprites/dust-run.png"
+ ],
+ "flyer": [
+  "sprites/flyer.png"
+ ],
+ "font": [
+  "fonts/font.ttf"
+ ],
+ "gem": [
+  "sprites/gem.png"
+ ],
+ "goal": [
+  "sprites/goal.png"
+ ],
+ "heart": [
+  "ui/heart.png"
+ ],
+ "hero-climb": [
+  "sprites/hero-climb.png"
+ ],
+ "hero-hurt": [
+  "sprites/hero-hurt.png"
+ ],
+ "hero-idle": [
+  "sprites/hero-idle.png"
+ ],
+ "hero-jump": [
+  "sprites/hero-jump.png"
+ ],
+ "hero-run": [
+  "sprites/hero-run.png"
+ ],
+ "ladder": [
+  "sprites/ladder.png"
+ ],
+ "music-1": [
+  "audio/music-1.mp3"
+ ],
+ "music-2": [
+  "audio/music-2.mp3"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "poof": [
+  "effects/poof.png"
+ ],
+ "power-jump": [
+  "sprites/power-jump.png"
+ ],
+ "power-shield": [
+  "sprites/power-shield.png"
+ ],
+ "prop-bush": [
+  "sprites/prop-bush.png"
+ ],
+ "prop-bush2": [
+  "sprites/prop-bush2.png"
+ ],
+ "prop-grass": [
+  "sprites/prop-grass.png"
+ ],
+ "prop-log": [
+  "sprites/prop-log.png"
+ ],
+ "prop-stone": [
+  "sprites/prop-stone.png"
+ ],
+ "prop-tree": [
+  "sprites/prop-tree.png"
+ ],
+ "prop-willow": [
+  "sprites/prop-willow.png"
+ ],
+ "prop-willow2": [
+  "sprites/prop-willow2.png"
+ ],
+ "secret": [
+  "sprites/secret.png"
+ ],
+ "sfx-boss-die": [
+  "audio/sfx-boss-die.wav"
+ ],
+ "sfx-boss-hit": [
+  "audio/sfx-boss-hit.wav"
+ ],
+ "sfx-checkpoint": [
+  "audio/sfx-checkpoint.wav"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.wav"
+ ],
+ "sfx-crumble": [
+  "audio/sfx-crumble.wav"
+ ],
+ "sfx-djump": [
+  "audio/sfx-djump.wav"
+ ],
+ "sfx-goal": [
+  "audio/sfx-goal.wav"
+ ],
+ "sfx-hurt": [
+  "audio/sfx-hurt.wav"
+ ],
+ "sfx-jump": [
+  "audio/sfx-jump.wav"
+ ],
+ "sfx-land": [
+  "audio/sfx-land.wav"
+ ],
+ "sfx-power": [
+  "audio/sfx-power.wav"
+ ],
+ "sfx-shoot": [
+  "audio/sfx-shoot.wav"
+ ],
+ "sfx-slam": [
+  "audio/sfx-slam.wav"
+ ],
+ "sfx-spring": [
+  "audio/sfx-spring.wav"
+ ],
+ "sfx-stomp": [
+  "audio/sfx-stomp.wav"
+ ],
+ "shooter": [
+  "sprites/shooter.png"
+ ],
+ "shooter-fire": [
+  "sprites/shooter-fire.png"
+ ],
+ "shot": [
+  "sprites/shot.png"
+ ],
+ "sign": [
+  "sprites/sign.png"
+ ],
+ "spikes": [
+  "sprites/spikes.png"
+ ],
+ "spring": [
+  "sprites/spring.png"
+ ],
+ "tiles": [
+  "tilesets/tiles.png"
+ ],
+ "walker": [
+  "sprites/walker.png"
+ ]
+}

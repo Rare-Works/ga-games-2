@@ -1,0 +1,24 @@
+# Notes on the game-assets tool, written while making house-1
+
+What was slow, confusing, wrong or missing, in the order it happened. The tool itself was not changed.
+
+1. **Art from real games turns up in a normal search.** "furniture" and "house interior" return eight or more "Glitch furniture" packs, and spritefetch gives "Bandit Walk by Tiny Speck, from Glitch (glitchthegame.com)". It is CC0, but it is the art of a real game that shipped. Nothing on the result line of the OpenGameArt packs says so; you have to know the name. A "from a released game" mark, or a filter, would help anyone who asks for nothing from real games. Left out by hand.
+2. **No idea of "goes together" for a whole set.** I needed about 90 things in one style. The line "Made to go together, of the 8" is very good, but it only covers the 8 words of that search. A way to give a long shopping list once and get the packs that cover most of it would have saved about 20 searches.
+3. **LPC art can't be found by its name.** "lpc furniture", "lpc interior", "lpc beds" say "nothing is named so" and then show anything with the word furniture or house (sky pictures, a policeman, a penguin). LPC is one of the biggest sets of matching pixel furniture. Results that match only the vaguer word should not fill the first page.
+4. **openassets glow leftovers.** Sprites with a glow or fine leaves (fry-home-lamp-bl, fry-iso-iso-lamp, w7-sun-monstera-pot, fry-night-jar-nt) have bright pink or green left from the cut-out background, inside the drawing. Not mentioned on the result line or by asset_preview. I clean it up while the game loads.
+5. **Kenney's Furniture Kit looks washed out, almost white** in asset_preview (bed, stove, bathtub, fridge): the colors in this copy seem to be lightened twice. No warning.
+6. **polyfork: "too slow right now"** in five of the first six searches, polypizza once. The search says so clearly, which is good.
+
+7. **Missing: a short list mode for search.** One search with 8 things and 40 to 60 results is thousands of words, and a game like this needs about 25 of them. An option that shows only ids and names would help a lot. The same goes for `asset_place` with 30 slots: it answers with three to six lines for each slot.
+8. **Heavy people, no way to thin them out.** The Grab3D rigged people that look realistic have 244,000 to 300,000 triangles and 11 to 13 MB each. The tool says so when it places them (good), but it can't make them lighter. I thinned them with another program afterwards. They also only have walk and run, no standing still.
+9. **Missing: painted people you can see from behind.** For the painted look there was no person with walk frames in the same style as the furniture, so the player there is one drawing that flutters.
+10. **Wrong: `format=clear` refuses good icons.** `asset_place` with `format=clear` on 14 icons that were already see-through failed for all of them ("has no solid square behind it"), and nothing was placed. It could just place them as they are.
+11. **Wrong tip: "format=jpg makes them smaller".** For the woven rugs (abo) the tool advised `format=jpg`. Placing them again with it gave the same 1.9 MB file, still packed as KHR_texture_basisu, and the tip was simply gone.
+12. **Confusing: names that don't say what is wrong with a drawing.** "Pedestal Ming Vase" has a museum glass case with leftover bright green in it, "Puff Dandelion Clock" has noise all around it. Both are only seen in a preview.
+13. **Confusing: the word filter.** "door mat" and "side table" give doors, mats and lamps that only meet one of the words, mixed into the list.
+14. **Missing: which way a model faces.** Sizes and pivots are told very well when placing, but only people get "it faces +z". For furniture the front side had to be found by looking at each one in the game.
+15. **Missing: wall things and rugs in one style.** Pictures, posters, round rugs and a wall shelf don't exist in the Grab3D kits, so those come from KayKit with a painting put in the frame.
+16. **Good:** many slots in one call, real sizes in the answer, sounds evened out, and the credit file that is always up to date saved a lot of time.
+17. **Confusing: a texture's name against its real color.** "White Planks Clean" is greyish pink on a wall. The average color on the result line would show that without a preview.
+18. **Missing: bones in things that aren't alive.** The "Simple Apple Tree" from sketchfab is built on a skeleton and is 68 units tall. Scaled by its size it showed a huge trunk, until I baked its pose in. The tool reports the size, but not that a plant has bones.
+19. **asset_audit counts slots I left out on purpose.** It named four slots that a look fills with something else (a sundial for the parasol, for example). It does say how to settle that, which is good.

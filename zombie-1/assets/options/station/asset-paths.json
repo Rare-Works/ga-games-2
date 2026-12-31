@@ -1,0 +1,155 @@
+{
+ "ambience": [
+  "audio/ambience.mp3"
+ ],
+ "ammo": [
+  "models/ammo.glb"
+ ],
+ "battery": [
+  "models/battery.glb"
+ ],
+ "bed": [
+  "models/bed.glb"
+ ],
+ "boss": [
+  "models/boss.glb"
+ ],
+ "boss-cry": [
+  "audio/boss-cry.mp3"
+ ],
+ "canister": [
+  "models/canister.glb"
+ ],
+ "chair": [
+  "models/chair.glb"
+ ],
+ "console": [
+  "models/console.glb"
+ ],
+ "container": [
+  "models/container.glb"
+ ],
+ "crate": [
+  "models/crate.glb"
+ ],
+ "crystal": [
+  "models/crystal.glb"
+ ],
+ "desk": [
+  "models/desk.glb"
+ ],
+ "door": [
+  "models/door.glb"
+ ],
+ "door-open": [
+  "audio/door-open.mp3"
+ ],
+ "floor": [
+  "models/floor.glb"
+ ],
+ "floor-plain": [
+  "models/floor-plain.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "gun": [
+  "models/gun.glb"
+ ],
+ "herb": [
+  "models/herb.glb"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "key-1": [
+  "models/key-1.glb"
+ ],
+ "key-2": [
+  "models/key-2.glb"
+ ],
+ "knife": [
+  "models/knife.glb"
+ ],
+ "medicine": [
+  "models/medicine.glb"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "music-explore": [
+  "audio/music-explore.mp3"
+ ],
+ "music-safe": [
+  "audio/music-safe.mp3"
+ ],
+ "note": [
+  "models/note.glb"
+ ],
+ "oxygen": [
+  "models/oxygen.glb"
+ ],
+ "robot": [
+  "models/robot.glb"
+ ],
+ "screen": [
+  "models/screen.glb"
+ ],
+ "shot": [
+  "audio/shot.mp3"
+ ],
+ "step": [
+  "audio/step.mp3"
+ ],
+ "sym-1": [
+  "ui/sym-1.svg"
+ ],
+ "sym-2": [
+  "ui/sym-2.svg"
+ ],
+ "sym-3": [
+  "ui/sym-3.svg"
+ ],
+ "sym-4": [
+  "ui/sym-4.svg"
+ ],
+ "sym-5": [
+  "ui/sym-5.svg"
+ ],
+ "sym-6": [
+  "ui/sym-6.svg"
+ ],
+ "table": [
+  "models/table.glb"
+ ],
+ "tank": [
+  "models/tank.glb"
+ ],
+ "thunder": [
+  "audio/thunder.mp3"
+ ],
+ "wall": [
+  "models/wall.glb"
+ ],
+ "wall-banner": [
+  "models/wall-banner.glb"
+ ],
+ "wall-detail": [
+  "models/wall-detail.glb"
+ ],
+ "wall-pillar": [
+  "models/wall-pillar.glb"
+ ],
+ "wall-window": [
+  "models/wall-window.glb"
+ ],
+ "workbench": [
+  "models/workbench.glb"
+ ],
+ "zombie-a": [
+  "models/zombie-a.glb"
+ ],
+ "zombie-b": [
+  "models/zombie-b.glb"
+ ]
+}

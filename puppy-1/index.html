@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>My Puppy</title>
+<link rel="icon" href="assets/ui/icon-paw.svg">
+<link rel="preload" href="assets/fonts/font-title.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="world"></canvas>
+<canvas id="ink"></canvas>
+<div id="night"></div>
+<div id="bubble" hidden><img alt=""></div>
+
+<div id="loading" class="screen"><div class="paws"><i class="ico paw"></i><i class="ico paw"></i><i class="ico paw"></i></div></div>
+
+<div id="title" class="screen" hidden>
+  <h1>My Puppy</h1>
+  <div class="row">
+    <button id="b-play" class="big go"><i class="ico play"></i><span>Play</span></button>
+  </div>
+  <div class="row small"><button id="b-new" class="pill" hidden>New puppy</button><button id="b-credits" class="pill">Credits</button></div>
+</div>
+
+<div id="choose" class="screen" hidden>
+  <h2>Pick your puppy</h2>
+  <div id="coats" class="row"></div>
+  <div id="namer"><button id="n-prev" class="round" aria-label="Name before"><i class="ico play flip"></i></button><input id="name" maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Puppy's name"><button id="n-next" class="round" aria-label="Next name"><i class="ico play"></i></button><button id="b-ready" class="big go"><span>Go!</span></button></div>
+  </div>
+
+<div id="hud" hidden>
+  <div id="plate"><b id="who"></b><span id="medals"></span></div>
+  <button id="b-back" class="round" aria-label="Back to the garden" hidden><i class="ico home"></i></button>
+  <div id="corner"><button id="b-sound" class="round" aria-label="Sound"><i class="ico sound"></i></button><button id="b-pause" class="round" aria-label="Pause"><i class="ico pause"></i></button></div>
+  <div id="card" hidden><img alt=""><b></b><span class="stars"></span><div class="time"><i></i></div></div>
+  <div id="score" hidden></div>
+  <div id="bar"></div>
+  <button id="treat" hidden aria-label="Give a treat"><img alt=""><kbd>space</kbd></button>
+  <div id="meter" hidden><img alt=""><div><i></i></div></div>
+</div>
+
+<div id="tricks" class="screen" hidden><h2>Teach a trick</h2><div id="grid"></div></div>
+
+<div id="done" class="screen dim" hidden><div class="panel"><div class="pic"><img alt=""></div><h2></h2><p></p><div class="stars"></div><div class="row"></div></div></div>
+
+<div id="paused" class="screen dim" hidden><div class="panel"><h2>Paused</h2><div class="row"><button id="p-play" class="big go"><i class="ico play"></i><span>Play</span></button></div><div class="row"><button id="p-sound" class="round" aria-label="Sound"><i class="ico sound"></i></button><button id="p-home" class="round" aria-label="Start screen"><i class="ico home"></i></button></div></div></div>
+
+<div id="credits" class="screen dim" hidden><div class="panel text"><h2>Credits</h2>
+<p>Models: Grab3D, from the Cozy kits. Lawn: SpriteCook. Lettering: GGBotNet. Bubbles, water, show music and game sounds: Ant Games. Dog and other sounds: michorvath, cognito perceptu, HasseLundin, ruthdt98, Caitlin_100, phmiller42, BugInTheSYS, ahill86, 0f9ran, farfadet46. All of these are free to use (CC0).</p>
+<p>"Puppy Song" by marcelofg55, opengameart.org/content/puppy-song, CC BY 4.0 (turned into mp3)<br>
+"Gentle Lullaby Loop" by frances, opengameart.org/content/gentle-lullaby-loop, CC BY 3.0<br>
+"Small Dog Bark 01" by noctaro, freesound.org/s/242414, CC BY 3.0 (turned into mp3, made quieter)<br>
+Icons: "Solar" by 480 Design, figma.com/community/file/1166831539721848736, CC BY 4.0<br>
+"FM Icons" by Prashant Sharma, github.com/Kakahaja07/fmicon, CC BY 4.0<br>
+"Font Awesome 6 Solid" by Dave Gandy, github.com/FortAwesome/Font-Awesome, CC BY 4.0<br>
+Licenses: creativecommons.org/licenses/by/4.0 and creativecommons.org/licenses/by/3.0</p>
+<p>Made with three.js.</p>
+<div class="row"><button id="c-ok" class="big go"><span>OK</span></button></div></div></div>
+
+<div id="wipe"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

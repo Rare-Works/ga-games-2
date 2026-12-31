@@ -1,0 +1,41 @@
+{
+ "button": [
+  "ui/button.png"
+ ],
+ "cat": [
+  "sprites/cat.png"
+ ],
+ "coin": [
+  "ui/coin.png"
+ ],
+ "day-birds": [
+  "audio/day-birds.mp3"
+ ],
+ "farm-extra": [
+  "sprites/farm-extra.png"
+ ],
+ "farm-tiles": [
+  "tilesets/farm-tiles.png"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "night-crickets": [
+  "audio/night-crickets.mp3"
+ ],
+ "panel": [
+  "ui/panel.png"
+ ],
+ "people": [
+  "sprites/people.png"
+ ],
+ "town-tiles": [
+  "tilesets/town-tiles.png"
+ ],
+ "water-tiles": [
+  "tilesets/water-tiles.png"
+ ]
+}

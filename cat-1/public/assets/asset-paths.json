@@ -1,0 +1,201 @@
+{
+ "armchair": [
+  "models/armchair.glb"
+ ],
+ "books": [
+  "models/books.glb"
+ ],
+ "bookshelf": [
+  "models/bookshelf.glb"
+ ],
+ "cake": [
+  "models/cake.glb"
+ ],
+ "candyjar": [
+  "models/candyjar.glb"
+ ],
+ "cat-bed": [
+  "models/cat-bed.glb"
+ ],
+ "cat-body": [
+  "models/cat-body.glb"
+ ],
+ "cat-head": [
+  "models/cat-head.glb"
+ ],
+ "cat-tree": [
+  "models/cat-tree.glb"
+ ],
+ "click": [
+  "audio/click.mp3"
+ ],
+ "clink1": [
+  "audio/clink1.mp3"
+ ],
+ "clink2": [
+  "audio/clink2.mp3"
+ ],
+ "clink3": [
+  "audio/clink3.mp3"
+ ],
+ "clock": [
+  "models/clock.glb"
+ ],
+ "coffee-table": [
+  "models/coffee-table.glb"
+ ],
+ "cookiejar": [
+  "models/cookiejar.glb"
+ ],
+ "cuckoo-clock": [
+  "models/cuckoo-clock.glb"
+ ],
+ "curtains": [
+  "models/curtains.glb"
+ ],
+ "dining-table": [
+  "models/dining-table.glb"
+ ],
+ "dresser": [
+  "models/dresser.glb"
+ ],
+ "fireplace": [
+  "models/fireplace.glb"
+ ],
+ "fishbowl": [
+  "models/fishbowl.glb"
+ ],
+ "floor": [
+  "textures/floor/color.webp",
+  "textures/floor/normal.webp",
+  "textures/floor/roughness.webp",
+  "textures/floor/metalness.webp",
+  "textures/floor/ao.webp"
+ ],
+ "floor-lamp": [
+  "models/floor-lamp.glb"
+ ],
+ "flowerpot": [
+  "models/flowerpot.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "frame": [
+  "models/frame.glb"
+ ],
+ "fruit": [
+  "models/fruit.glb"
+ ],
+ "grandma": [
+  "models/grandma.glb"
+ ],
+ "ic-again": [
+  "ui/ic-again.svg"
+ ],
+ "ic-heart": [
+  "ui/ic-heart.svg"
+ ],
+ "ic-home": [
+  "ui/ic-home.svg"
+ ],
+ "ic-mute": [
+  "ui/ic-mute.svg"
+ ],
+ "ic-pause": [
+  "ui/ic-pause.svg"
+ ],
+ "ic-paw": [
+  "ui/ic-paw.svg"
+ ],
+ "ic-play": [
+  "ui/ic-play.svg"
+ ],
+ "ic-sound": [
+  "ui/ic-sound.svg"
+ ],
+ "ic-star": [
+  "ui/ic-star.svg"
+ ],
+ "ic-up": [
+  "ui/ic-up.svg"
+ ],
+ "kitchen-counter": [
+  "models/kitchen-counter.glb"
+ ],
+ "lamp": [
+  "models/lamp.glb"
+ ],
+ "laugh": [
+  "voice/laugh.mp3"
+ ],
+ "meow1": [
+  "audio/meow1.mp3"
+ ],
+ "meow2": [
+  "audio/meow2.mp3"
+ ],
+ "meow3": [
+  "audio/meow3.mp3"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "plant": [
+  "models/plant.glb"
+ ],
+ "pop": [
+  "audio/pop.mp3"
+ ],
+ "purr": [
+  "audio/purr.mp3"
+ ],
+ "radio": [
+  "models/radio.glb"
+ ],
+ "round-table": [
+  "models/round-table.glb"
+ ],
+ "rug": [
+  "models/rug.glb"
+ ],
+ "side-table": [
+  "models/side-table.glb"
+ ],
+ "smash": [
+  "audio/smash.mp3"
+ ],
+ "sofa": [
+  "models/sofa.glb"
+ ],
+ "step": [
+  "audio/step.mp3"
+ ],
+ "teacup": [
+  "models/teacup.glb"
+ ],
+ "teapot": [
+  "models/teapot.glb"
+ ],
+ "thud": [
+  "audio/thud.mp3"
+ ],
+ "vase": [
+  "models/vase.glb"
+ ],
+ "wall-art": [
+  "models/wall-art.glb"
+ ],
+ "whoosh": [
+  "audio/whoosh.mp3"
+ ],
+ "win": [
+  "audio/win.mp3"
+ ],
+ "window": [
+  "models/window.glb"
+ ],
+ "sparkle": [
+  "audio/sparkle.mp3"
+ ]
+}

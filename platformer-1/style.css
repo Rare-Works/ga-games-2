@@ -1,0 +1,75 @@
+@font-face { font-family: Gloam; src: url(public/assets/options/gloamfen/fonts/font.ttf); }
+@font-face { font-family: Sugar; src: url(public/assets/options/sugarspill/fonts/font.otf); }
+@font-face { font-family: Far; src: url(public/assets/options/farhush/fonts/font.otf); }
+
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; background: #120d16; }
+
+body[data-look=gloamfen] { --font: Gloam; --ink: #f1f0d2; --soft: #a9b48a; --card: #241626; --edge: #8c9a1f; --hot: #c8d63a; --hotInk: #241626; --radius: 0; --size: 15px; --line: 1.7; --bar: #24162699; --track: #0f0911; }
+body[data-look=sugarspill] { --font: Sugar; --ink: #5b2434; --soft: #9c5468; --card: #fff1e4; --edge: #ff8fb8; --hot: #e33d74; --hotInk: #fff; --radius: 22px; --size: 19px; --line: 1.45; --bar: #fff1e4e6; --track: #f3c9ce; }
+body[data-look=farhush] { --font: Far; --ink: #eef3fb; --soft: #a9bad2; --card: #14233add; --edge: #7fa3c455; --hot: #f6d9a8; --hotInk: #14233a; --radius: 6px; --size: 18px; --line: 1.5; --bar: #14233a99; --track: #0a1424; }
+
+body { font: var(--size)/var(--line) var(--font), system-ui, sans-serif; color: var(--ink); user-select: none; }
+#stage, #stage canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+#stage canvas { visibility: hidden; }
+#stage canvas.on { visibility: visible; }
+
+#hud { position: fixed; inset: 0; pointer-events: none; }
+#left { position: absolute; left: 16px; top: 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; max-width: 60vw; }
+#right { position: absolute; right: 16px; top: 14px; display: flex; gap: 10px; }
+#hearts, .count { display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; background: var(--bar); border-radius: var(--radius); }
+#hearts img, .count img { width: 28px; height: 28px; object-fit: contain; }
+body[data-look=gloamfen] :is(#hearts, .count) img { image-rendering: pixelated; }
+#hearts img.gone { filter: grayscale(1) brightness(.55); opacity: .5; }
+body[data-look=gloamfen] #hearts img.gone { filter: none; opacity: .9; }
+#hearts img.pop { animation: pop .35s; }
+@keyframes pop { 40% { transform: scale(1.45); } }
+.count i, #loading i { display: block; width: 74px; height: 8px; background: var(--track); border-radius: var(--radius); overflow: hidden; }
+.count i b, #loading i b { display: block; height: 100%; width: 0; background: var(--hot); }
+
+button { font: inherit; color: var(--ink); background: var(--bar); border: 0; border-radius: var(--radius); height: 40px; padding: 0 14px; cursor: pointer; pointer-events: auto; white-space: nowrap; }
+button:hover, button:focus-visible { background: var(--hot); color: var(--hotInk); outline: none; }
+button kbd { margin-left: 8px; }
+kbd { font: inherit; opacity: .65; }
+
+#bossBar { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; background: var(--bar); border-radius: var(--radius); padding: 8px 16px; }
+#bossName { white-space: nowrap; }
+#bossPips { display: flex; gap: 5px; }
+#bossPips i { width: 30px; height: 12px; background: var(--hot); border-radius: calc(var(--radius) / 3); }
+#bossPips i.off { background: var(--track); }
+#hint { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); max-width: min(620px, 86vw); text-align: center; background: var(--bar); padding: 8px 18px; border-radius: var(--radius); }
+#banner { position: absolute; left: 50%; top: 24%; transform: translateX(-50%); font-size: 2.3em; line-height: 1.2; text-align: center; white-space: nowrap; color: #fff; text-shadow: 0 3px 0 #0008, 0 0 14px #0006; animation: banner 2.6s both; }
+@keyframes banner { 0% { opacity: 0; } 12%, 78% { opacity: 1; } 100% { opacity: 0; } }
+
+.screen { position: fixed; inset: 0; display: grid; place-items: center; padding: 72px 16px 16px; }
+#panel { pointer-events: none; }
+.card { pointer-events: auto; width: min(600px, 100%); max-height: 100%; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--edge) transparent; background: var(--card); border-radius: var(--radius); padding: 26px 30px; user-select: text; }
+body[data-look=gloamfen] .card { box-shadow: inset 0 0 0 4px var(--edge), 0 0 0 4px #120b14; }
+body[data-look=sugarspill] .card { box-shadow: inset 0 0 0 6px var(--edge); }
+body[data-look=farhush] .card { box-shadow: inset 0 0 0 1px var(--edge); }
+.card h1 { font-size: 2.5em; line-height: 1.1; font-weight: 400; margin-bottom: 8px; }
+.card h2 { font-size: 1.1em; font-weight: 400; margin: 16px 0 6px; color: var(--soft); }
+.card p { margin-bottom: 10px; }
+.card .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
+.card button { background: var(--track); height: 44px; }
+.card button.main, .card button.on { background: var(--hot); color: var(--hotInk); }
+.card button:hover, .card button:focus-visible { background: var(--hot); color: var(--hotInk); box-shadow: 0 0 0 3px var(--edge); }
+.card dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 18px; }
+.card dt { color: var(--soft); }
+.card label { display: flex; align-items: center; gap: 12px; }
+.card input[type=range] { accent-color: var(--hot); width: 180px; }
+.card ul { padding-left: 18px; font: 13px/1.45 system-ui, sans-serif; overflow-wrap: anywhere; }
+.card .stats { display: flex; gap: 22px; flex-wrap: wrap; margin: 12px 0; }
+.card .stats span { display: flex; align-items: center; gap: 8px; }
+.card .stats img { width: 30px; height: 30px; object-fit: contain; }
+
+#loading { background: #120d16; color: #eee; z-index: 5; text-align: center; }
+#loading.light { background: #120d16b0; }
+#loading strong { font-size: 2.4em; font-weight: 400; }
+#loading i { width: 220px; margin: 10px auto; background: #ffffff22; }
+#loading i b { background: #e8d9a0; }
+
+@media (max-width: 760px) { body { --size: 14px !important; } button kbd { display: none; } #hearts, .count, button { padding: 0 8px; height: 34px; } #hearts img, .count img { width: 22px; height: 22px; } #left { gap: 6px; } #right { gap: 6px; } }
+body[data-look=sugarspill] #banner { text-shadow: 2px 2px 0 #5b2434, -2px 2px 0 #5b2434, 2px -2px 0 #5b2434, -2px -2px 0 #5b2434, 0 4px 0 #5b2434; }
+body[data-look=farhush] #hearts img:not(.gone) { filter: saturate(2.2) brightness(1.1); }

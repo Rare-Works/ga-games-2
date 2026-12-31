@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Hush Forest</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./built/index-U9A6tsJX.js"></script>
+  <link rel="stylesheet" crossorigin href="./built/index-GT1tcjwG.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="mood"></div>
+<div id="tags" data-screen="play pause"></div>
+
+<div data-screen="loading" class="cover"><h1>Hush Forest</h1><div class="load"><i id="load"></i></div></div>
+
+<div data-screen="start" class="sheet">
+  <h1>Hush Forest</h1>
+  <button class="side left" id="kid-back" aria-label="Another kid"><img data-icon="icon-arrow" alt=""></button>
+  <button class="side right" id="kid-next" aria-label="Another kid"><img data-icon="icon-arrow" alt=""></button>
+  <div class="modes">
+    <button class="mode hide" data-mode="hide" data-go="again"><span class="pic" id="pic-hide"></span><b>Hide</b><small id="lv-hide"></small></button>
+    <button class="mode seek" data-mode="seek" data-go="again"><span class="pic" id="pic-seek"></span><b>Seek</b><small id="lv-seek"></small></button>
+  </div>
+  <div class="corner"><button class="sq" data-go="book" aria-label="Creatures you met"><span id="pic-book"></span></button><button class="sq mute" aria-label="Sound"><img data-icon="icon-sound" alt=""></button><button class="sq txt" data-go="credits">Art by</button></div>
+</div>
+
+<div data-screen="play">
+  <div id="count"></div>
+  <div id="moonbar"><i></i><img data-icon="moon" alt=""></div>
+  <div class="corner"><button class="sq" data-go="pause" aria-label="Pause"><img data-icon="icon-pause" alt=""></button></div>
+  <div id="eye"><img data-icon="icon-eye" alt=""></div>
+  <div id="big"></div>
+  <div id="say"></div>
+  <div id="power"><span></span><i><u></u></i></div>
+  <button id="jump" aria-label="Jump"><img data-icon="icon-arrow" alt=""></button>
+</div>
+<div id="stick"><i></i></div>
+
+<div data-screen="pause" class="sheet dim"><h2>Pause</h2><div class="row"><button class="big go" data-go="play" aria-label="Go on"><img data-icon="icon-play" alt=""></button><button class="big" data-go="start" aria-label="Home"><img data-icon="icon-home" alt=""></button><button class="big mute" aria-label="Sound"><img data-icon="icon-sound" alt=""></button></div></div>
+
+<div data-screen="win" class="sheet end"><h2 id="win-title">You win!</h2><div class="tally" id="win-tally"></div><div class="row"><button class="big go wide" data-go="again"><img data-icon="icon-play" alt=""><b id="win-next">Next</b></button><button class="big" data-go="start" aria-label="Home"><img data-icon="icon-home" alt=""></button></div></div>
+
+<div data-screen="lose" class="sheet end"><h2 id="lose-title">Found you!</h2><div class="tally" id="lose-tally"></div><div class="row"><button class="big go wide" data-go="again"><img data-icon="icon-again" alt=""><b>Again</b></button><button class="big" data-go="start" aria-label="Home"><img data-icon="icon-home" alt=""></button></div></div>
+
+<div data-screen="book" class="sheet dim"><h2>Magic friends</h2><div id="book"></div><div class="row"><button class="big" data-go="start" aria-label="Home"><img data-icon="icon-home" alt=""></button></div></div>
+<div data-screen="credits" class="sheet dim"><h2>Art by</h2><div id="credits"></div><div class="row"><button class="big" data-go="start" aria-label="Home"><img data-icon="icon-home" alt=""></button></div></div>
+</body>
+</html>

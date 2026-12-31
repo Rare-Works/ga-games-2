@@ -1,0 +1,145 @@
+{
+ "bush": [
+  "models/bush.glb"
+ ],
+ "button": [
+  "ui/button.webp"
+ ],
+ "cart": [
+  "models/cart.glb"
+ ],
+ "cat": [
+  "models/cat.glb"
+ ],
+ "coin": [
+  "ui/coin.webp"
+ ],
+ "cow": [
+  "models/cow.glb"
+ ],
+ "crop-a": [
+  "models/crop-a.glb"
+ ],
+ "crop-b": [
+  "models/crop-b.glb"
+ ],
+ "crop-c": [
+  "models/crop-c.glb"
+ ],
+ "day-birds": [
+  "audio/day-birds.mp3"
+ ],
+ "farmer": [
+  "models/farmer.glb"
+ ],
+ "farmhouse": [
+  "models/farmhouse.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "flowers-1": [
+  "models/flowers-1.glb"
+ ],
+ "flowers-2": [
+  "models/flowers-2.glb"
+ ],
+ "font": [
+  "fonts/font.ttf"
+ ],
+ "ground": [
+  "textures/ground/color.webp",
+  "textures/ground/ao.webp",
+  "textures/ground/height.webp",
+  "textures/ground/normal.webp",
+  "textures/ground/roughness.webp"
+ ],
+ "hen": [
+  "models/hen.glb"
+ ],
+ "house-1": [
+  "models/house-1.glb"
+ ],
+ "house-2": [
+  "models/house-2.glb"
+ ],
+ "house-3": [
+  "models/house-3.glb"
+ ],
+ "lamp": [
+  "models/lamp.glb"
+ ],
+ "lily": [
+  "models/lily.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "night-crickets": [
+  "audio/night-crickets.mp3"
+ ],
+ "panel": [
+  "ui/panel.webp"
+ ],
+ "path": [
+  "textures/path.webp"
+ ],
+ "pond": [
+  "models/pond.glb"
+ ],
+ "produce-a": [
+  "models/produce-a.glb"
+ ],
+ "produce-b": [
+  "models/produce-b.glb"
+ ],
+ "produce-c": [
+  "models/produce-c.glb"
+ ],
+ "rocks": [
+  "models/rocks.glb"
+ ],
+ "seed-bag": [
+  "models/seed-bag.glb"
+ ],
+ "shop": [
+  "models/shop.glb"
+ ],
+ "signpost": [
+  "models/signpost.glb"
+ ],
+ "soil": [
+  "textures/soil/color.webp",
+  "textures/soil/ao.webp",
+  "textures/soil/height.webp",
+  "textures/soil/normal.webp",
+  "textures/soil/roughness.webp"
+ ],
+ "tool-can": [
+  "models/tool-can.glb"
+ ],
+ "tool-hoe": [
+  "models/tool-hoe.glb"
+ ],
+ "tree-1": [
+  "models/tree-1.glb"
+ ],
+ "tree-2": [
+  "models/tree-2.glb"
+ ],
+ "tree-3": [
+  "models/tree-3.glb"
+ ],
+ "villager-1": [
+  "models/villager-1.glb"
+ ],
+ "villager-2": [
+  "models/villager-2.glb"
+ ],
+ "villager-3": [
+  "models/villager-3.glb"
+ ],
+ "well": [
+  "models/well.glb"
+ ]
+}

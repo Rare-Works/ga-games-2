@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skitterwick</title>
+<link rel="icon" href="public/assets/options/sugarspill/ui/star.webp">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body data-look="gloamfen">
+<main id="stage"></main>
+
+<div id="hud" hidden>
+  <div id="left">
+    <div id="hearts" aria-label="Hearts"></div>
+    <div class="count" title="Gems"><img id="gemIcon" alt="Gems"><span id="gems">0</span></div>
+    <div class="count" title="Hidden chests"><img id="secretIcon" alt="Hidden chests"><span id="secrets">0/2</span></div>
+    <div class="count" id="power" hidden><img id="powerIcon" alt="Speed and high jump"><i><b id="powerBar"></b></i></div>
+  </div>
+  <div id="right">
+    <button id="lookBtn" title="Next look (L)"><span id="lookName"></span><kbd>L</kbd></button>
+    <button id="pauseBtn" title="Pause (P or Esc)">Pause</button>
+  </div>
+  <div id="bossBar" hidden><span id="bossName"></span><div id="bossPips"></div></div>
+  <p id="hint" hidden></p>
+  <p id="banner" hidden></p>
+</div>
+
+<section id="panel" class="screen"><div class="card" id="card"></div></section>
+<div id="loading" class="screen"><div><strong>Skitterwick</strong><p id="loadText">Loading</p><i><b id="loadBar"></b></i></div></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

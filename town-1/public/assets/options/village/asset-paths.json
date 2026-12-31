@@ -1,0 +1,62 @@
+{
+ "amb-day": [
+  "audio/amb-day.mp3"
+ ],
+ "amb-night": [
+  "audio/amb-night.mp3"
+ ],
+ "fx-glow": [
+  "effects/fx-glow.png"
+ ],
+ "fx-smoke": [
+  "effects/fx-smoke.png"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "sfx-build": [
+  "audio/sfx-build.mp3"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-error": [
+  "audio/sfx-error.mp3"
+ ],
+ "sfx-place": [
+  "audio/sfx-place.mp3"
+ ],
+ "sfx-remove": [
+  "audio/sfx-remove.mp3"
+ ],
+ "sfx-unlock": [
+  "audio/sfx-unlock.mp3"
+ ],
+ "sfx-win": [
+  "audio/sfx-win.mp3"
+ ],
+ "tiles-battle": [
+  "tilesets/tiles-battle.png"
+ ],
+ "tiles-dungeon": [
+  "tilesets/tiles-dungeon.png"
+ ],
+ "tiles-farm": [
+  "tilesets/tiles-farm.png"
+ ],
+ "tiles-town": [
+  "tilesets/tiles-town.png"
+ ],
+ "ui-font": [
+  "fonts/ui-font.ttf"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.png"
+ ],
+ "decor-lamp": [
+  "sprites/decor-lamp.png"
+ ]
+}

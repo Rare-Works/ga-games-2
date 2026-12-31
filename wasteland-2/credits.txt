@@ -1,0 +1,14 @@
+Art and sound found with the game-assets tool.
+"Desolate" by Matthew Pablo (https://opengameart.org/content/desolate), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (turned into mp3, 1.4 s of silence cut from its start and 3.4 s from its end)
+"Ditch Dog - Rigged and Animated" by HighPolyDensity (https://sketchfab.com/3d-models/d3507ae804604930b1b8534d2ac1c0da), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"Dry bush" by Luis Gustavo (https://sketchfab.com/3d-models/1c2983644d6243f7993c3d8cbd11fe0d), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"Old Revolver" by Suyog modak (https://sketchfab.com/3d-models/1829fdb332ca4bfc8ded429f7fc524f1), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"Rusty Barrel" by Finley Searle (https://sketchfab.com/3d-models/6b80d946a3024479aaeb6d0e41e534b4), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"Scrap Metal" by Skipperino (https://sketchfab.com/3d-models/ce3d5dd852bf404085720fd9f885573a), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"Scrap metal (lowpoly)" by Zuckergelee (https://sketchfab.com/3d-models/439ed4e66a87433ca0a76b9351f91da7), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)
+"game-icons.net icons by Delapouite" by Delapouite (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)
+"game-icons.net icons by Lorc" by Lorc (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)
+"game-icons.net icons by Skoll" by Skoll (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)
+The revolver, beast and other pictures were made smaller; the people were given a skeleton for this game.
+Free to use without credit, thanks to: 3dassets.dev, Adam_N, BMacZero, Battleroid, BenjaminNelan, Dario Barresi, Dimitrios Savva, FrogPrince79, GGBotNet, Grab3D, KieranKeegan, Mint, Reitanna, Rob Tuytel, TextureCan, Will Evarts, Wyzowl, _stubb, bart, coolguy244e, ihitokage, insanity54, leftshoe18, michorvath, para, quaternius, qubodup.
+Made with three.js (MIT).

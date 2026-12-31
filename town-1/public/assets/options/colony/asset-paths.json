@@ -1,0 +1,173 @@
+{
+ "amb-day": [
+  "audio/amb-day.mp3"
+ ],
+ "amb-night": [
+  "audio/amb-night.mp3"
+ ],
+ "animal-a": [
+  "models/animal-a.glb"
+ ],
+ "animal-b": [
+  "models/animal-b.glb"
+ ],
+ "bld-farm": [
+  "models/bld-farm.glb"
+ ],
+ "bld-house": [
+  "models/bld-house.glb"
+ ],
+ "bld-hut": [
+  "models/bld-hut.glb"
+ ],
+ "bld-landmark": [
+  "models/bld-landmark.glb"
+ ],
+ "bld-lumber": [
+  "models/bld-lumber.glb"
+ ],
+ "bld-manor": [
+  "models/bld-manor.glb"
+ ],
+ "bld-market": [
+  "models/bld-market.glb"
+ ],
+ "bld-mill": [
+  "models/bld-mill.glb"
+ ],
+ "bld-quarry": [
+  "models/bld-quarry.glb"
+ ],
+ "bld-shrine": [
+  "models/bld-shrine.glb"
+ ],
+ "bld-tavern": [
+  "models/bld-tavern.glb"
+ ],
+ "bld-well": [
+  "models/bld-well.glb"
+ ],
+ "decor-bench": [
+  "models/decor-bench.glb"
+ ],
+ "decor-flowers": [
+  "models/decor-flowers.glb"
+ ],
+ "decor-gate": [
+  "models/decor-gate.glb"
+ ],
+ "decor-lamp": [
+  "models/decor-lamp.glb"
+ ],
+ "decor-pond": [
+  "models/decor-pond.glb"
+ ],
+ "folk-a": [
+  "models/folk-a.glb"
+ ],
+ "folk-b": [
+  "models/folk-b.glb"
+ ],
+ "folk-c": [
+  "models/folk-c.glb"
+ ],
+ "folk-d": [
+  "models/folk-d.glb"
+ ],
+ "fx-glow": [
+  "effects/fx-glow.webp"
+ ],
+ "fx-smoke": [
+  "effects/fx-smoke.webp"
+ ],
+ "ground-grass": [
+  "textures/ground-grass.webp"
+ ],
+ "ground-road": [
+  "textures/ground-road.webp"
+ ],
+ "ground-water": [
+  "textures/ground-water.webp"
+ ],
+ "icon-food": [
+  "ui/icon-food.webp"
+ ],
+ "icon-gold": [
+  "ui/icon-gold.webp"
+ ],
+ "icon-happy": [
+  "ui/icon-happy.webp"
+ ],
+ "icon-people": [
+  "sprites/icon-people.webp"
+ ],
+ "icon-stone": [
+  "ui/icon-stone.webp"
+ ],
+ "icon-wood": [
+  "ui/icon-wood.webp"
+ ],
+ "landmark-ship": [
+  "models/landmark-ship.glb"
+ ],
+ "lumber-pile": [
+  "models/lumber-pile.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "rock-a": [
+  "models/rock-a.glb"
+ ],
+ "rock-b": [
+  "models/rock-b.glb"
+ ],
+ "rock-c": [
+  "models/rock-c.glb"
+ ],
+ "roof-radar": [
+  "models/roof-radar.glb"
+ ],
+ "roof-solar": [
+  "models/roof-solar.glb"
+ ],
+ "sfx-build": [
+  "audio/sfx-build.mp3"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-error": [
+  "audio/sfx-error.mp3"
+ ],
+ "sfx-place": [
+  "audio/sfx-place.mp3"
+ ],
+ "sfx-remove": [
+  "audio/sfx-remove.mp3"
+ ],
+ "sfx-unlock": [
+  "audio/sfx-unlock.mp3"
+ ],
+ "sfx-win": [
+  "audio/sfx-win.mp3"
+ ],
+ "tree-a": [
+  "models/tree-a.glb"
+ ],
+ "tree-b": [
+  "models/tree-b.glb"
+ ],
+ "tree-c": [
+  "models/tree-c.glb"
+ ],
+ "ui-font": [
+  "fonts/ui-font.otf"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.webp"
+ ]
+}

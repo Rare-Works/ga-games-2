@@ -1,0 +1,56 @@
+{
+ "ambience": [
+  "audio/ambience.mp3"
+ ],
+ "crash": [
+  "audio/crash.mp3"
+ ],
+ "dust": [
+  "effects/dust.png"
+ ],
+ "eat": [
+  "audio/eat.mp3"
+ ],
+ "enemy": [
+  "sprites/enemy.png"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "font-title": [
+  "fonts/font-title.otf"
+ ],
+ "food-sheet": [
+  "ui/food-sheet.png"
+ ],
+ "gate-sound": [
+  "audio/gate-sound.mp3"
+ ],
+ "hunter": [
+  "sprites/hunter.png"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "portal": [
+  "sprites/portal.png"
+ ],
+ "portal-sound": [
+  "audio/portal-sound.mp3"
+ ],
+ "power": [
+  "audio/power.mp3"
+ ],
+ "skin-source": [
+  "sprites/skin-source.png"
+ ],
+ "tiles": [
+  "sprites/tiles.png"
+ ],
+ "water": [
+  "sprites/water.png"
+ ],
+ "win": [
+  "audio/win.mp3"
+ ]
+}

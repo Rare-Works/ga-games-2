@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Dinos vs Robots</title>
+<link rel="icon" href="assets/ui/star-full.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud" hidden>
+  <div id="hearts" aria-label="Hearts"></div>
+  <div id="eggs" aria-label="Eggs to save"></div>
+  <button id="b-pause" class="round blue" aria-label="Pause"><img src="assets/ui/icon-pause.png" alt=""></button>
+  <div id="bossbar" hidden><img alt=""><div><i></i></div></div>
+  <div id="hint" hidden></div>
+  <button id="b-roar" class="round grey" aria-label="Super roar"><span class="meter"></span><img alt=""></button>
+  <button id="b-bonk" class="round red" aria-label="Bonk"><img src="assets/effects/fx-bonk.webp" alt=""></button>
+  <div id="stick" hidden><i></i></div>
+</div>
+
+<div id="newdino" hidden><img class="burst" src="assets/effects/fx-hearts.webp" alt=""><img class="who" alt=""><b></b></div>
+
+<section id="s-load" class="screen"><h1>Dinos<small>vs</small>Robots</h1><div class="bar"><i></i></div></section>
+
+<section id="s-title" class="screen" hidden>
+  <h1>Dinos<small>vs</small>Robots</h1>
+  <button id="b-play" class="wide green main"><img src="assets/ui/icon-play.png" alt=""><span>Play</span></button>
+  <div class="corner">
+    <button class="round blue b-sound" aria-label="Sound"><img alt=""></button>
+    <button id="b-credits" class="round grey" aria-label="Who made the art"><img src="assets/ui/icon-info.png" alt=""></button>
+  </div>
+</section>
+
+<section id="s-dinos" class="screen shade" hidden>
+  <h2>Pick your dino!</h2>
+  <div id="dinos"></div>
+  <div class="row">
+    <button class="round blue b-home" aria-label="Home"><img src="assets/ui/icon-home.png" alt=""></button>
+    <button id="b-go" class="wide green main"><img src="assets/ui/icon-play.png" alt=""><span>Go!</span></button>
+  </div>
+</section>
+
+<section id="s-map" class="screen shade" hidden>
+  <h2>Pick an island!</h2>
+  <div id="islands"></div>
+  <div class="row"><button id="b-map-back" class="round blue" aria-label="Back"><img src="assets/ui/icon-back.png" alt=""></button></div>
+</section>
+
+<section id="s-pause" class="screen shade" hidden>
+  <h2>Pause</h2>
+  <button id="b-resume" class="wide green main"><img src="assets/ui/icon-play.png" alt=""><span>Keep playing</span></button>
+  <div class="row">
+    <button class="round blue b-home" aria-label="Home"><img src="assets/ui/icon-home.png" alt=""></button>
+    <button id="b-restart" class="round yellow" aria-label="Start this island again"><img src="assets/ui/icon-again.png" alt=""></button>
+    <button class="round blue b-sound" aria-label="Sound"><img alt=""></button>
+  </div>
+</section>
+
+<section id="s-nap" class="screen low" hidden>
+  <h2>Nap time!</h2>
+  <div class="row">
+    <button class="round blue b-home" aria-label="Home"><img src="assets/ui/icon-home.png" alt=""></button>
+    <button id="b-wake" class="wide green main"><img src="assets/ui/icon-again.png" alt=""><span>Wake up!</span></button>
+  </div>
+</section>
+
+<section id="s-win" class="screen low" hidden>
+  <h2></h2>
+  <div class="stars"><img alt=""><img alt=""><img alt=""></div>
+  <div class="row">
+    <button class="round blue b-home" aria-label="Home"><img src="assets/ui/icon-home.png" alt=""></button>
+    <button id="b-next" class="wide green main"><img src="assets/ui/icon-next.png" alt=""><span>Next</span></button>
+    <button id="b-replay" class="round yellow" aria-label="Play this island again"><img src="assets/ui/icon-again.png" alt=""></button>
+  </div>
+</section>
+
+<section id="s-credits" class="screen shade" hidden>
+  <h2>Thank you!</h2>
+  <div id="credits"></div>
+  <div class="row"><button class="round blue b-home main" aria-label="Home"><img src="assets/ui/icon-home.png" alt=""></button></div>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

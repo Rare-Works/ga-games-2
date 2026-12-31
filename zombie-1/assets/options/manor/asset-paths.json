@@ -1,0 +1,201 @@
+{
+ "ambience": [
+  "audio/ambience.mp3"
+ ],
+ "ammo": [
+  "models/ammo.glb"
+ ],
+ "armchair": [
+  "models/armchair.glb"
+ ],
+ "bed": [
+  "models/bed.glb"
+ ],
+ "books": [
+  "models/books.glb"
+ ],
+ "boss": [
+  "models/boss.glb"
+ ],
+ "boss-cry": [
+  "audio/boss-cry.mp3"
+ ],
+ "bust": [
+  "models/bust.glb"
+ ],
+ "cabinet": [
+  "models/cabinet.glb"
+ ],
+ "candles": [
+  "models/candles.glb"
+ ],
+ "ceiling-lamp": [
+  "models/ceiling-lamp.glb"
+ ],
+ "chair": [
+  "models/chair.glb"
+ ],
+ "chest": [
+  "models/chest.glb"
+ ],
+ "clock": [
+  "models/clock.glb"
+ ],
+ "commode": [
+  "models/commode.glb"
+ ],
+ "console": [
+  "models/console.glb"
+ ],
+ "crate": [
+  "models/crate.glb"
+ ],
+ "door": [
+  "models/door.glb"
+ ],
+ "door-open": [
+  "audio/door-open.mp3"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "gun": [
+  "models/gun.glb"
+ ],
+ "herb": [
+  "models/herb.glb"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "key-1": [
+  "models/key-1.glb"
+ ],
+ "key-2": [
+  "models/key-2.glb"
+ ],
+ "knife": [
+  "models/knife.glb"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "music-explore": [
+  "audio/music-explore.mp3"
+ ],
+ "music-safe": [
+  "audio/music-safe.mp3"
+ ],
+ "note": [
+  "models/note.glb"
+ ],
+ "picture": [
+  "models/picture.glb"
+ ],
+ "shelf": [
+  "models/shelf.glb"
+ ],
+ "shot": [
+  "audio/shot.mp3"
+ ],
+ "sideboard": [
+  "models/sideboard.glb"
+ ],
+ "sofa": [
+  "models/sofa.glb"
+ ],
+ "statue": [
+  "models/statue.glb"
+ ],
+ "step": [
+  "audio/step.mp3"
+ ],
+ "sym-1": [
+  "ui/sym-1.svg"
+ ],
+ "sym-2": [
+  "ui/sym-2.svg"
+ ],
+ "sym-3": [
+  "ui/sym-3.svg"
+ ],
+ "sym-4": [
+  "ui/sym-4.svg"
+ ],
+ "sym-5": [
+  "ui/sym-5.svg"
+ ],
+ "sym-6": [
+  "ui/sym-6.svg"
+ ],
+ "table": [
+  "models/table.glb"
+ ],
+ "table-lamp": [
+  "models/table-lamp.glb"
+ ],
+ "table-round": [
+  "models/table-round.glb"
+ ],
+ "tex-carpet": [
+  "textures/tex-carpet/color.jpg",
+  "textures/tex-carpet/ao.jpg",
+  "textures/tex-carpet/height.jpg",
+  "textures/tex-carpet/normal.jpg",
+  "textures/tex-carpet/roughness.jpg"
+ ],
+ "tex-ceiling": [
+  "textures/tex-ceiling/color.jpg",
+  "textures/tex-ceiling/normal.jpg",
+  "textures/tex-ceiling/roughness.jpg",
+  "textures/tex-ceiling/ao.jpg",
+  "textures/tex-ceiling/height.jpg"
+ ],
+ "tex-floor": [
+  "textures/tex-floor/ao.jpg",
+  "textures/tex-floor/color.jpg",
+  "textures/tex-floor/height.png",
+  "textures/tex-floor/normal.jpg",
+  "textures/tex-floor/roughness.jpg"
+ ],
+ "tex-floor-hall": [
+  "textures/tex-floor-hall/ao.jpg",
+  "textures/tex-floor-hall/color.jpg",
+  "textures/tex-floor-hall/height.png",
+  "textures/tex-floor-hall/normal.jpg",
+  "textures/tex-floor-hall/roughness.jpg"
+ ],
+ "tex-panel": [
+  "textures/tex-panel/color.jpg",
+  "textures/tex-panel/normal.jpg",
+  "textures/tex-panel/roughness.jpg",
+  "textures/tex-panel/ao.jpg",
+  "textures/tex-panel/height.jpg"
+ ],
+ "tex-wall-hall": [
+  "textures/tex-wall-hall/color.jpg",
+  "textures/tex-wall-hall/ao.jpg",
+  "textures/tex-wall-hall/height.jpg",
+  "textures/tex-wall-hall/normal.jpg",
+  "textures/tex-wall-hall/roughness.jpg"
+ ],
+ "tex-wall-room": [
+  "textures/tex-wall-room/color.jpg",
+  "textures/tex-wall-room/ao.jpg",
+  "textures/tex-wall-room/height.jpg",
+  "textures/tex-wall-room/normal.jpg",
+  "textures/tex-wall-room/roughness.jpg"
+ ],
+ "thunder": [
+  "audio/thunder.mp3"
+ ],
+ "zombie-a": [
+  "models/zombie-a.glb"
+ ],
+ "zombie-b": [
+  "models/zombie-b.glb"
+ ],
+ "medicine": [
+  "models/medicine.glb"
+ ]
+}

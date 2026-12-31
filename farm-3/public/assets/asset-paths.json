@@ -1,0 +1,23 @@
+{
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-dig": [
+  "audio/sfx-dig.mp3"
+ ],
+ "sfx-pick": [
+  "audio/sfx-pick.mp3"
+ ],
+ "sfx-plant": [
+  "audio/sfx-plant.mp3"
+ ],
+ "sfx-water": [
+  "audio/sfx-water.mp3"
+ ],
+ "sfx-well": [
+  "audio/sfx-well.mp3"
+ ]
+}

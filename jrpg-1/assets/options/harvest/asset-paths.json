@@ -1,0 +1,182 @@
+{
+ "bg-boss": [
+  "backgrounds/bg-boss.png"
+ ],
+ "bg-cave": [
+  "backgrounds/bg-cave.png"
+ ],
+ "bg-field": [
+  "backgrounds/bg-field.png"
+ ],
+ "boss": [
+  "sprites/boss.png"
+ ],
+ "face-black": [
+  "sprites/face-black.png"
+ ],
+ "face-knight": [
+  "sprites/face-knight.png"
+ ],
+ "face-thief": [
+  "sprites/face-thief.png"
+ ],
+ "face-white": [
+  "sprites/face-white.png"
+ ],
+ "foe-a": [
+  "sprites/foe-a.png"
+ ],
+ "foe-b": [
+  "sprites/foe-b.png"
+ ],
+ "foe-c": [
+  "sprites/foe-c.png"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fx-bolt": [
+  "effects/fx-bolt.png"
+ ],
+ "fx-boom": [
+  "effects/fx-boom.png"
+ ],
+ "fx-claw": [
+  "effects/fx-claw.png"
+ ],
+ "fx-cut": [
+  "effects/fx-cut.png"
+ ],
+ "fx-fire": [
+  "effects/fx-fire.png"
+ ],
+ "fx-heal": [
+  "effects/fx-heal.png"
+ ],
+ "fx-holy": [
+  "effects/fx-holy.png"
+ ],
+ "fx-ice": [
+  "effects/fx-ice.png"
+ ],
+ "fx-slash": [
+  "effects/fx-slash.png"
+ ],
+ "fx-smoke": [
+  "effects/fx-smoke.png"
+ ],
+ "hero-black": [
+  "sprites/hero-black.png"
+ ],
+ "hero-knight": [
+  "sprites/hero-knight.png"
+ ],
+ "hero-thief": [
+  "sprites/hero-thief.png"
+ ],
+ "hero-white": [
+  "sprites/hero-white.png"
+ ],
+ "icon-chest": [
+  "sprites/icon-chest.png"
+ ],
+ "icon-coin": [
+  "sprites/icon-coin.png"
+ ],
+ "icon-ether": [
+  "sprites/icon-ether.png"
+ ],
+ "icon-feather": [
+  "sprites/icon-feather.png"
+ ],
+ "icon-potion": [
+  "sprites/icon-potion.png"
+ ],
+ "mus-battle": [
+  "audio/mus-battle.mp3"
+ ],
+ "mus-boss": [
+  "audio/mus-boss.mp3"
+ ],
+ "mus-field": [
+  "audio/mus-field.mp3"
+ ],
+ "mus-town": [
+  "audio/mus-town.mp3"
+ ],
+ "mus-win": [
+  "audio/mus-win.mp3"
+ ],
+ "sfx-back": [
+  "audio/sfx-back.mp3"
+ ],
+ "sfx-bolt": [
+  "audio/sfx-bolt.wav"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-die": [
+  "audio/sfx-die.mp3"
+ ],
+ "sfx-fire": [
+  "audio/sfx-fire.wav"
+ ],
+ "sfx-foe": [
+  "audio/sfx-foe.mp3"
+ ],
+ "sfx-heal": [
+  "audio/sfx-heal.mp3"
+ ],
+ "sfx-hit": [
+  "audio/sfx-hit.wav"
+ ],
+ "sfx-ice": [
+  "audio/sfx-ice.mp3"
+ ],
+ "sfx-level": [
+  "audio/sfx-level.mp3"
+ ],
+ "sfx-move": [
+  "audio/sfx-move.mp3"
+ ],
+ "sfx-ok": [
+  "audio/sfx-ok.mp3"
+ ],
+ "sfx-rest": [
+  "audio/sfx-rest.mp3"
+ ],
+ "sfx-swing": [
+  "audio/sfx-swing.mp3"
+ ],
+ "tiles": [
+  "tilesets/tiles.png"
+ ],
+ "ui-bubble": [
+  "ui/ui-bubble.png"
+ ],
+ "ui-face": [
+  "ui/ui-face.png"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.png"
+ ],
+ "walk-elder": [
+  "sprites/walk-elder.png"
+ ],
+ "walk-guard": [
+  "sprites/walk-guard.png"
+ ],
+ "walk-hero": [
+  "sprites/walk-hero.png"
+ ],
+ "walk-inn": [
+  "sprites/walk-inn.png"
+ ],
+ "walk-kid": [
+  "sprites/walk-kid.png"
+ ],
+ "walk-shop": [
+  "sprites/walk-shop.png"
+ ]
+}

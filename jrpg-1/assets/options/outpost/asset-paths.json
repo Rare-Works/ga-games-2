@@ -1,0 +1,215 @@
+{
+ "bld-a": [
+  "models/bld-a.glb"
+ ],
+ "bld-b": [
+  "models/bld-b.glb"
+ ],
+ "bld-inn": [
+  "models/bld-inn.glb"
+ ],
+ "bld-shop": [
+  "models/bld-shop.glb"
+ ],
+ "boss": [
+  "models/boss.glb"
+ ],
+ "cave-mouth": [
+  "models/cave-mouth.glb"
+ ],
+ "foe-a": [
+  "models/foe-a.glb"
+ ],
+ "foe-b": [
+  "models/foe-b.glb"
+ ],
+ "foe-c": [
+  "models/foe-c.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fx-bolt": [
+  "effects/fx-bolt.png"
+ ],
+ "fx-boom": [
+  "effects/fx-boom.png"
+ ],
+ "fx-claw": [
+  "effects/fx-claw.png"
+ ],
+ "fx-dark": [
+  "effects/fx-dark.png"
+ ],
+ "fx-fire": [
+  "effects/fx-fire.png"
+ ],
+ "fx-heal": [
+  "effects/fx-heal.png"
+ ],
+ "fx-holy": [
+  "effects/fx-holy.png"
+ ],
+ "fx-ice": [
+  "effects/fx-ice.png"
+ ],
+ "fx-iceburst": [
+  "effects/fx-iceburst.png"
+ ],
+ "fx-ring": [
+  "effects/fx-ring.png"
+ ],
+ "fx-slash": [
+  "effects/fx-slash.png"
+ ],
+ "fx-smoke": [
+  "effects/fx-smoke.png"
+ ],
+ "ground": [
+  "textures/ground/color.webp",
+  "textures/ground/normal.webp",
+  "textures/ground/roughness.webp",
+  "textures/ground/ao.webp",
+  "textures/ground/height.webp"
+ ],
+ "hero-black": [
+  "models/hero-black.glb"
+ ],
+ "hero-knight": [
+  "models/hero-knight.glb"
+ ],
+ "hero-thief": [
+  "models/hero-thief.glb"
+ ],
+ "hero-white": [
+  "models/hero-white.glb"
+ ],
+ "lamp": [
+  "models/lamp.glb"
+ ],
+ "moves": [
+  "animations/moves.glb"
+ ],
+ "mus-battle": [
+  "audio/mus-battle.mp3"
+ ],
+ "mus-boss": [
+  "audio/mus-boss.mp3"
+ ],
+ "mus-field": [
+  "audio/mus-field.mp3"
+ ],
+ "mus-town": [
+  "audio/mus-town.mp3"
+ ],
+ "mus-win": [
+  "audio/mus-win.mp3"
+ ],
+ "npc-a": [
+  "models/npc-a.glb"
+ ],
+ "npc-b": [
+  "models/npc-b.glb"
+ ],
+ "npc-c": [
+  "models/npc-c.glb"
+ ],
+ "path": [
+  "textures/path/color.webp",
+  "textures/path/normal.webp",
+  "textures/path/roughness.webp",
+  "textures/path/ao.webp",
+  "textures/path/height.webp"
+ ],
+ "prop-a": [
+  "models/prop-a.glb"
+ ],
+ "prop-b": [
+  "models/prop-b.glb"
+ ],
+ "prop-c": [
+  "models/prop-c.glb"
+ ],
+ "rock": [
+  "textures/rock/color.webp",
+  "textures/rock/normal.webp",
+  "textures/rock/roughness.webp",
+  "textures/rock/ao.webp",
+  "textures/rock/height.webp"
+ ],
+ "sfx-back": [
+  "audio/sfx-back.wav"
+ ],
+ "sfx-bolt": [
+  "audio/sfx-bolt.wav"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.wav"
+ ],
+ "sfx-die": [
+  "audio/sfx-die.wav"
+ ],
+ "sfx-fire": [
+  "audio/sfx-fire.wav"
+ ],
+ "sfx-foe": [
+  "audio/sfx-foe.wav"
+ ],
+ "sfx-heal": [
+  "audio/sfx-heal.wav"
+ ],
+ "sfx-hit": [
+  "audio/sfx-hit.wav"
+ ],
+ "sfx-ice": [
+  "audio/sfx-ice.wav"
+ ],
+ "sfx-level": [
+  "audio/sfx-level.wav"
+ ],
+ "sfx-move": [
+  "audio/sfx-move.wav"
+ ],
+ "sfx-ok": [
+  "audio/sfx-ok.wav"
+ ],
+ "sfx-rest": [
+  "audio/sfx-rest.wav"
+ ],
+ "sfx-swing": [
+  "audio/sfx-swing.wav"
+ ],
+ "sky": [
+  "hdris/sky.hdr"
+ ],
+ "stall": [
+  "models/stall.glb"
+ ],
+ "tower": [
+  "models/tower.glb"
+ ],
+ "tree-a": [
+  "models/tree-a.glb"
+ ],
+ "tree-b": [
+  "models/tree-b.glb"
+ ],
+ "tree-c": [
+  "models/tree-c.glb"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.png"
+ ],
+ "well": [
+  "models/well.glb"
+ ],
+ "wpn-black": [
+  "models/wpn-black.glb"
+ ],
+ "wpn-knight": [
+  "models/wpn-knight.glb"
+ ],
+ "wpn-thief": [
+  "models/wpn-thief.glb"
+ ]
+}

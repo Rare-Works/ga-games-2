@@ -1,0 +1,197 @@
+{
+ "barrel": [
+  "models/barrel.glb"
+ ],
+ "beast": [
+  "models/beast.glb"
+ ],
+ "bush": [
+  "models/bush.glb"
+ ],
+ "car-pickup": [
+  "models/car-pickup.glb"
+ ],
+ "car-van": [
+  "models/car-van.glb"
+ ],
+ "car-wreck": [
+  "models/car-wreck.glb"
+ ],
+ "fence": [
+  "models/fence.glb"
+ ],
+ "font-screen": [
+  "fonts/font-screen.otf"
+ ],
+ "font-stencil": [
+  "fonts/font-stencil.otf"
+ ],
+ "fx-blood": [
+  "effects/fx-blood.png"
+ ],
+ "fx-muzzle": [
+  "effects/fx-muzzle.png"
+ ],
+ "ground": [
+  "textures/ground/color.jpg",
+  "textures/ground/normal.jpg",
+  "textures/ground/roughness.jpg",
+  "textures/ground/ao.jpg",
+  "textures/ground/height.jpg"
+ ],
+ "ground-dirt": [
+  "textures/ground-dirt/color.jpg",
+  "textures/ground-dirt/normal.jpg",
+  "textures/ground-dirt/roughness.jpg",
+  "textures/ground-dirt/ao.jpg",
+  "textures/ground-dirt/height.jpg"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "icon-aim": [
+  "ui/icon-aim.svg"
+ ],
+ "icon-end": [
+  "ui/icon-end.svg"
+ ],
+ "icon-gun": [
+  "ui/icon-gun.svg"
+ ],
+ "icon-heal": [
+  "ui/icon-heal.svg"
+ ],
+ "icon-reload": [
+  "ui/icon-reload.svg"
+ ],
+ "icon-wrench": [
+  "ui/icon-wrench.svg"
+ ],
+ "machete": [
+  "models/machete.glb"
+ ],
+ "moves": [
+  "animations/moves.glb"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "pole": [
+  "models/pole.glb"
+ ],
+ "pump": [
+  "models/pump.glb"
+ ],
+ "raider-mask": [
+  "models/raider-mask.glb"
+ ],
+ "raider-punk": [
+  "models/raider-punk.glb"
+ ],
+ "revolver": [
+  "models/revolver.glb"
+ ],
+ "rock": [
+  "models/rock.glb"
+ ],
+ "scrap-gear": [
+  "models/scrap-gear.glb"
+ ],
+ "scrap-pile": [
+  "models/scrap-pile.glb"
+ ],
+ "sfx-beast": [
+  "audio/sfx-beast.wav"
+ ],
+ "sfx-beast-die": [
+  "audio/sfx-beast-die.wav"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.wav"
+ ],
+ "sfx-death": [
+  "audio/sfx-death.wav"
+ ],
+ "sfx-empty": [
+  "audio/sfx-empty.wav"
+ ],
+ "sfx-heal": [
+  "audio/sfx-heal.wav"
+ ],
+ "sfx-hit": [
+  "audio/sfx-hit.wav"
+ ],
+ "sfx-melee": [
+  "audio/sfx-melee.wav"
+ ],
+ "sfx-pain": [
+  "audio/sfx-pain.wav"
+ ],
+ "sfx-pain2": [
+  "audio/sfx-pain2.wav"
+ ],
+ "sfx-reload": [
+  "audio/sfx-reload.wav"
+ ],
+ "sfx-ricochet": [
+  "audio/sfx-ricochet.wav"
+ ],
+ "sfx-shot": [
+  "audio/sfx-shot.wav"
+ ],
+ "sfx-shot-enemy": [
+  "audio/sfx-shot-enemy.wav"
+ ],
+ "sfx-step1": [
+  "audio/sfx-step1.wav"
+ ],
+ "sfx-step2": [
+  "audio/sfx-step2.wav"
+ ],
+ "sfx-step3": [
+  "audio/sfx-step3.wav"
+ ],
+ "shack-tin": [
+  "models/shack-tin.glb"
+ ],
+ "shack-wood": [
+  "models/shack-wood.glb"
+ ],
+ "tires": [
+  "models/tires.glb"
+ ],
+ "tree": [
+  "models/tree.glb"
+ ],
+ "ui-metal": [
+  "textures/ui-metal/ao.jpg",
+  "textures/ui-metal/color.jpg",
+  "textures/ui-metal/height.png",
+  "textures/ui-metal/metalness.jpg",
+  "textures/ui-metal/normal.png",
+  "textures/ui-metal/roughness.jpg"
+ ],
+ "ui-plate": [
+  "textures/ui-plate/color.jpg",
+  "textures/ui-plate/normal.jpg",
+  "textures/ui-plate/roughness.jpg",
+  "textures/ui-plate/ao.jpg",
+  "textures/ui-plate/height.jpg",
+  "textures/ui-plate/metalness.jpg"
+ ],
+ "wall-brick": [
+  "models/wall-brick.glb"
+ ],
+ "water-tower": [
+  "models/water-tower.glb"
+ ],
+ "wind": [
+  "audio/wind.mp3"
+ ],
+ "wrench": [
+  "models/wrench.glb"
+ ],
+ "fx-dust": [
+  "effects/fx-dust.jpg"
+ ]
+}

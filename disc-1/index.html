@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><script src="../guest.js"></script><meta name="robots" content="noindex"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Sunny Chains - disc golf</title><link rel="icon" href="public/assets/ui/star.png">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+</head><body>
+<canvas id="view"></canvas>
+<div id="marker"><b></b><i></i></div>
+<div id="flash"></div>
+
+<div id="hud" hidden>
+  <div id="top">
+    <div class="card" id="holeCard"><b id="hName"></b><span id="hInfo"></span></div>
+    <div class="card" id="windCard"><img id="windArrow" src="public/assets/ui/icon-up.png" alt=""><span id="windText"></span></div>
+    <div id="topBtns">
+      <button class="round" id="lookBtn" title="Look at the hole (V)" aria-label="Look at the hole"><img src="public/assets/ui/icon-zoom.png" alt=""></button>
+      <button class="round" id="pauseBtn" title="Pause (P)" aria-label="Pause"><img src="public/assets/ui/icon-pause.png" alt=""></button>
+    </div>
+  </div>
+  <div id="tip"></div>
+  <div id="bottom">
+    <button class="btn grey" id="discBtn" title="Open your bag (B)"><img id="discPic" alt=""><span><b id="discName"></b><small id="discType"></small><small class="tap">Change disc</small></span></button>
+    <div id="dials">
+      <div class="dial"><button class="btn blue sm" id="tiltL" aria-label="Tilt left (Q)"><img src="public/assets/ui/icon-left.png" alt=""></button><span>Tilt<b id="tiltV"></b></span><button class="btn blue sm" id="tiltR" aria-label="Tilt right (E)"><img src="public/assets/ui/icon-right.png" alt=""></button></div>
+      <div class="dial"><button class="btn blue sm" id="lowB" aria-label="Lower"><img class="down" src="public/assets/ui/icon-up.png" alt=""></button><span>Height<b id="highV"></b></span><button class="btn blue sm" id="highB" aria-label="Higher"><img src="public/assets/ui/icon-up.png" alt=""></button></div>
+      <button class="btn blue sm" id="gripB" title="Swap backhand and forehand (F)">Backhand</button>
+      <button class="btn yellow sm" id="caddieB" title="Let the caddie set it up (C)">Ask caddie</button>
+    </div>
+    <div id="throwBox">
+      <div id="meter"><div id="zone"></div><div id="fill"></div></div>
+      <button class="btn green" id="throwBtn">Hold to throw</button>
+    </div>
+  </div>
+</div>
+
+<div class="screen" id="loading"><div class="logo">Sunny Chains</div><p class="sub" id="loadText">Loading the park...</p></div>
+
+<div class="screen" id="title" hidden>
+  <div class="logo">Sunny Chains</div><p class="sub">A friendly round of disc golf</p>
+  <div class="panel menu">
+    <button class="btn green big" id="play9">Play 9 holes</button>
+    <button class="btn blue" id="play3">Quick 3 holes</button>
+    <div class="row"><span>Golfer</span><button class="btn yellow sm" id="golferB">Next golfer</button></div>
+    <div class="row"><span>Level</span><button class="btn yellow sm" id="levelB"></button></div><small id="levelText"></small>
+    <div class="row"><span>Throws with</span><button class="btn yellow sm" id="handB"></button></div>
+    <div class="row"><button class="btn grey sm" id="howB">How to play</button><button class="btn grey sm" id="creditsB">Credits</button></div>
+    <small id="best"></small>
+  </div>
+</div>
+
+<div class="screen dim" id="how" hidden><div class="panel wide"><h2>How to play</h2>
+  <p>Land your disc in the basket in as few throws as you can.</p>
+  <table>
+    <tr><th></th><th>Mouse or touch</th><th>Keys</th></tr>
+    <tr><td>Aim</td><td>Drag the view</td><td>Left, Right</td></tr>
+    <tr><td>Throw</td><td>Hold the green button, let go in the yellow zone</td><td>Hold and let go of Space</td></tr>
+    <tr><td>Height</td><td>Height arrows</td><td>Up, Down</td></tr>
+    <tr><td>Tilt</td><td>Tilt arrows</td><td>Q, E</td></tr>
+    <tr><td>Pick a disc</td><td>Tap your disc</td><td>1 to 4, or B</td></tr>
+    <tr><td>Forehand</td><td>Backhand button</td><td>F</td></tr>
+    <tr><td>Look, caddie, pause</td><td>Buttons</td><td>V, C, P</td></tr>
+  </table>
+  <p>A fast disc drifts one way, then slows down and curls back the other way. Slow throws only curl back. Water or leaving the fence costs one extra throw.</p>
+  <button class="btn green" data-close>Got it</button></div></div>
+
+<div class="screen dim" id="credits" hidden><div class="panel wide"><h2>Credits</h2><div id="creditList"></div><button class="btn green" data-close>Back</button></div></div>
+
+<div class="screen dim" id="bag" hidden><div class="panel wide"><h2>Your bag</h2><div id="bagList"></div>
+  <small>Speed: how fast it must fly. Glide: how long it floats. Turn: how much it drifts right early (lower means more). Fade: how hard it hooks left at the end.<span id="flipNote"></span></small>
+  <button class="btn green" data-close>Back to the tee</button></div></div>
+
+<div class="screen dim" id="pause" hidden><div class="panel"><h2>Paused</h2><div class="cardTable"></div>
+  <button class="btn green big" id="resumeB">Keep playing</button>
+  <div class="row"><button class="btn blue sm" id="soundB"></button><button class="btn blue sm" id="musicB"></button></div>
+  <div class="row"><button class="btn grey sm" id="howB2">How to play</button><button class="btn yellow sm" id="redoB">Restart hole</button></div>
+  <button class="btn red sm" id="quitB">Quit to title</button></div></div>
+
+<div class="screen low" id="holed" hidden><div class="panel"><h2 id="resTitle"></h2><div class="stars" id="resStars"></div><p id="resText"></p>
+  <button class="btn green big" id="nextB">Next hole</button></div></div>
+
+<div class="screen dim" id="finish" hidden><div class="panel wide"><img class="cup" src="public/assets/ui/icon-trophy.png" alt=""><h2 id="finTitle"></h2><p id="finText"></p><div class="stars" id="finStars"></div><div class="cardTable"></div>
+  <button class="btn green big" id="againB">Play again</button><button class="btn blue" id="homeB">Back to title</button></div></div>
+<script type="module" src="src/main.js"></script>
+</body></html>

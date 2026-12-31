@@ -1,0 +1,3678 @@
+{
+  "version": 1,
+  "style": {
+    "look": "undecided",
+    "view": "undecided",
+    "engine": "web",
+    "credit": true,
+    "no_tastes": true,
+    "why": "a person's request: one browser fight, isometric hex grid, 3 looks to compare, credit is fine",
+    "asset_dir": "public/assets"
+  },
+  "assets": {
+    "gloop/building-1": {
+      "status": "placeholder",
+      "title": "GeodesicDome-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:GeodesicDome-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/building-1.glb": "825626d8070b81f3a68a6f793f620619ce21f0346cbc766cdf1e9d6aba78d3a6"
+      }
+    },
+    "gloop/building-2": {
+      "status": "placeholder",
+      "title": "House_Long-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:House_Long-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/building-2.glb": "eca9d8276b78d1a9d3ff5716010150ef689fd372d93dd120bf61c13b88f480b9"
+      }
+    },
+    "gloop/button": {
+      "status": "placeholder",
+      "title": "blipUI1.wav",
+      "made": "",
+      "pack": "5 Blip UI sound effects!",
+      "author": "FunnyDude",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/5-blip-ui-sound-effects",
+      "asset_id": "opengameart:5-blip-ui-sound-effects:blipuisfx/blipUI1.wav",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-sound-effect",
+        "entry": "5-blip-ui-sound-effects",
+        "files": [
+          "blipuisfx/blipUI1.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "FunnyDude on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "made 3.1 times quieter",
+      "sound": "even, trim",
+      "made_from": "9ad6799e54238af38f82e7b83450debacbc527b047baf9a2c971aa80f5fdcd87",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/button.wav": "b40384bfc1d6aa74ed7ab295760c4558682cde1a42eb5e2fbe3ac6b2de3d11a0"
+      }
+    },
+    "gloop/cover-1": {
+      "status": "placeholder",
+      "title": "Pickup_Crate-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Pickup_Crate-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/cover-1.glb": "cc418716ce7f864f018b529efad35fc79fa393f109ba333b9ce924959da3c1b9"
+      }
+    },
+    "gloop/cover-2": {
+      "status": "placeholder",
+      "title": "Rock_Large_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Rock_Large_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/cover-2.glb": "5f2b2a02321317cd6b858e835857eba181fda1838d050d734e6cf0478ab88a4c"
+      }
+    },
+    "gloop/cover-3": {
+      "status": "placeholder",
+      "title": "Rover_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Rover_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/cover-3.glb": "75c74d16c185894aebc74b0067ac9ca539ac2c62e8632a5b7c22619953c05fc3"
+      }
+    },
+    "gloop/deco-1": {
+      "status": "placeholder",
+      "title": "Tree_Blob_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Tree_Blob_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/deco-1.glb": "31c06b223f5180dfebc57eb1b0bd3b7be463578a4a3d486eed9bb69a508ca18a"
+      }
+    },
+    "gloop/deco-2": {
+      "status": "placeholder",
+      "title": "Tree_Floating_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Tree_Floating_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/deco-2.glb": "5eb2d84876e93eb289cfa747866cc1bedb78b3fc1e914d7ea55dbdb489b6542f"
+      }
+    },
+    "gloop/deco-3": {
+      "status": "placeholder",
+      "title": "Bush_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Bush_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/deco-3.glb": "aee8054001dd806c3c9f9c7581cf163038a9b17188cbea923184419108e22dba"
+      }
+    },
+    "gloop/deco-4": {
+      "status": "placeholder",
+      "title": "Grass_1-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Grass_1-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/deco-4.glb": "d8ab4160f34b440b2046e65046af256c8bb7a06116fc56eae30204a86c04ea3e"
+      }
+    },
+    "gloop/die": {
+      "status": "placeholder",
+      "title": "79671__joedeshon__slide-whistle-down-01.wav",
+      "made": "",
+      "pack": "Slide whistle down",
+      "author": "Joe DeShon",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/slide-whistle-down",
+      "asset_id": "opengameart_by:slide-whistle-down:79671__joedeshon__slide-whistle-down-01.wav",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "slide-whistle-down",
+        "files": [
+          "79671__joedeshon__slide-whistle-down-01.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Joe DeShon on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "changed": "made 3.1 times quieter",
+      "credit": "\"Slide whistle down\" by Joe DeShon (https://opengameart.org/content/slide-whistle-down), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 3.1 times quieter)",
+      "sound": "even, trim",
+      "made_from": "c3591db5231987391b96d0e5ee30ef3f76f2e7f4ec484b1ff35acddb841f6152",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/die.wav": "b23eb4e5429273655ccb73bcf4b894af97d6168807c2a1082d398ea265a61fa3"
+      }
+    },
+    "gloop/enemy-big": {
+      "status": "placeholder",
+      "title": "Mech_RaeTheRedPanda-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Mech_RaeTheRedPanda-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "clips": [
+        "Dance",
+        "Death",
+        "Hello",
+        "HitRecieve_1",
+        "HitRecieve_2",
+        "Idle",
+        "Jump",
+        "Jump_Landing",
+        "Jump_NoHeight",
+        "Kick",
+        "No",
+        "Pickup",
+        "Run",
+        "Shoot_Big",
+        "Shoot_Small",
+        "Walk",
+        "Yes"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/enemy-big.glb": "2bd8357c8a87db4aa23f6bdd65d8d26ecbdd43be9feddecda908c44180c00507"
+      }
+    },
+    "gloop/enemy-gunner": {
+      "status": "placeholder",
+      "title": "Astronaut_FernandoTheFlamingo-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Astronaut_FernandoTheFlamingo-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "clips": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Gun",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Gun_Shoot",
+        "Walk",
+        "Walk_Gun",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/enemy-gunner.glb": "22fc9f940e6310a3ad20f4c20318a4c27f1340a855e798ec4347fa3ec58c2492"
+      }
+    },
+    "gloop/enemy-melee": {
+      "status": "placeholder",
+      "title": "Enemy_Small-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Enemy_Small-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "clips": [
+        "Death",
+        "Fast_Flying",
+        "Flying_Idle",
+        "Headbutt",
+        "HitReact",
+        "No",
+        "Punch",
+        "Yes"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/enemy-melee.glb": "f1e40c6d74aaee5bbcdf1ee4628ce70fa54d0b8f8b41d276de7e372fd261a0f0"
+      }
+    },
+    "gloop/font": {
+      "status": "placeholder",
+      "title": "Scabber.otf",
+      "made": "",
+      "pack": "GGBotNet Fonts",
+      "author": "GGBotNet",
+      "license": "CC0-1.0",
+      "source": "https://github.com/ggbotnet/fonts-cc0",
+      "asset_id": "github/ggbotnet/fonts-cc0:Scabber/OpenType (.otf)/Scabber.otf",
+      "origin": {
+        "repo": "https://github.com/ggbotnet/fonts-cc0",
+        "commit": "670059749032c2310422b2287c24307b23656080"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/ggbotnet/fonts-cc0/670059749032c2310422b2287c24307b23656080/LICENSE",
+        "quote": "Creative Commons Legal Code CC0 1.0 Universal CREATIVE COMMONS CORPORATION IS NOT A LAW FIR",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "font",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/fonts/font.otf": "95a5cf602027bd9d2d237b5d80d755d0f2ea5c33b28798147a96dd2bd29dfc25"
+      }
+    },
+    "gloop/fx-hit": {
+      "status": "placeholder",
+      "title": "Anime Pain Star Burst Manpu, Yellow",
+      "made": "",
+      "pack": "",
+      "author": "Free Game 3D Assets",
+      "license": "CC0-1.0",
+      "source": "https://3d.freegameui.net/en/decals/manpu-pain-star-burst-anime",
+      "asset_id": "freegame3d:decal/manpu-pain-star-burst-anime",
+      "origin": {
+        "file": "https://3d-api.freegameui.net/v1/assets/decal/manpu-pain-star-burst-anime"
+      },
+      "license_check": {
+        "checked": "https://3d-api.freegameui.net/v1/assets/decal/manpu-pain-star-burst-anime",
+        "quote": "CC0-1.0",
+        "stated_by": "Free Game 3D Assets, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 512,
+      "made_from": "fce06b7d8ba7e1471a379aaf9b967da246074791eecf7180f21038629515b26e",
+      "why": "Cartoon star flash and a comic bonk star instead of blood",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/effects/fx-hit.png": "4cc3fada1107a8c3145ac6b12a818bb4ab4a66d1efad12825c7fd7250c37c972"
+      }
+    },
+    "gloop/fx-shot": {
+      "status": "placeholder",
+      "title": "muzzleFlash0_0.png",
+      "made": "",
+      "pack": "Muzzle Flash particle sheet",
+      "author": "leftshoe18",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/muzzle-flash-particle-sheet",
+      "asset_id": "opengameart:muzzle-flash-particle-sheet:muzzleFlash0_0.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "muzzle-flash-particle-sheet",
+        "files": [
+          "muzzleFlash0_0.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "leftshoe18 on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 512,
+      "made_from": "fbe438258f7385051b5d5311383f981ac8143ebc1f78bf92b10e25a06707f9b7",
+      "why": "Cartoon star flash and a comic bonk star instead of blood",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/effects/fx-shot.png": "679a11a7c821448957d4981ea0ae349407982cd447cd34b93d258d6fa09655d8"
+      }
+    },
+    "gloop/ground": {
+      "status": "placeholder",
+      "title": "Stylized_Grass_Texture.jpg",
+      "made": "",
+      "pack": "Stylized Grass",
+      "author": "SangerStudios",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/stylized-grass",
+      "asset_id": "opengameart:stylized-grass:Stylized_Grass_Texture.jpg",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-texture-14",
+        "entry": "stylized-grass",
+        "files": [
+          "Stylized_Grass_Texture.jpg"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-14/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "SangerStudios on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "texture",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/textures/ground.jpg": "fa960b1fddcdcd29ef689e0c5c3c9f59f2ae508229aa1cb213e06d3bffa11a3e"
+      }
+    },
+    "gloop/heal": {
+      "status": "placeholder",
+      "title": "Plop.ogg",
+      "made": "",
+      "pack": "Bubble Pop",
+      "author": "pokmon63",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/bubble-pop",
+      "asset_id": "opengameart_by:bubble-pop:Plop.ogg",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "bubble-pop",
+        "files": [
+          "Plop.ogg"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "pokmon63 on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.1 s from its end, made 1.5 times louder",
+      "credit": "\"Bubble Pop\" by pokmon63 (https://opengameart.org/content/bubble-pop), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.0 s of silence cut from its start and 0.1 s from its end, made 1.5 times louder)",
+      "sound": "even, trim",
+      "made_from": "fd2103bfa8eae7aac53a06f58be6f47751b287e5b76c8a8fcaa6561e7c811a3f",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/heal.mp3": "df996303cf1916ea355bcb558185d590f1fcbc921ee37ec5f67390e783b5a41a"
+      }
+    },
+    "gloop/hero": {
+      "status": "placeholder",
+      "title": "Astronaut_FinnTheFrog-transformed",
+      "made": "",
+      "pack": "Ultimate Space Kit",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "source": "https://quaternius.com/packs/ultimatespacekit.html",
+      "asset_id": "quaternius/ultimate_space_pack:Astronaut_FinnTheFrog-transformed",
+      "origin": {
+        "repo": "https://github.com/trebeljahr/quaternius-showcase",
+        "commit": "e47a86cdc6a7c57ea8c8e515602953da2e24c50e"
+      },
+      "license_check": {
+        "checked": "https://quaternius.com/packs/ultimatespacekit.html",
+        "quote": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "clips": [
+        "Death",
+        "Duck",
+        "HitReact",
+        "Idle",
+        "Idle_Gun",
+        "Jump",
+        "Jump_Idle",
+        "Jump_Land",
+        "No",
+        "Punch",
+        "Run",
+        "Run_Gun",
+        "Run_Gun_Shoot",
+        "Walk",
+        "Walk_Gun",
+        "Wave",
+        "Weapon",
+        "Yes"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/hero.glb": "2218ecb9d38b43a4cecd5d886f13b830b28844a044bf4bb416df5378d83a4a0b"
+      }
+    },
+    "gloop/hero-melee": {
+      "status": "placeholder",
+      "title": "Cool Plunger",
+      "made": "",
+      "pack": "",
+      "author": "Polygonal Mind",
+      "license": "CC0-1.0",
+      "source": "https://poly.pizza/m/1IsXbHSvGp",
+      "asset_id": "polypizza:1IsXbHSvGp",
+      "origin": {},
+      "license_check": {
+        "checked": "https://poly.pizza/m/1IsXbHSvGp",
+        "quote": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/models/hero-melee.glb": "8267e2b55ec8b712ce5389d4bef7c972f1870b92f492e9bf2a3e625a653ce13d"
+      }
+    },
+    "gloop/hit": {
+      "status": "placeholder",
+      "title": "splat",
+      "made": "",
+      "pack": "",
+      "author": "gprosser",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/360942/",
+      "asset_id": "fsd50k:360942",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/360942.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "gprosser, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.3 s from its end, made 1.3 times quieter",
+      "sound": "even, trim",
+      "made_from": "a0ec3332ea51a9c1be1fdbf21b3cf30560275a46cb873de743bc0e11504f147d",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/hit.wav": "fd36fb595ae82c53a9d9f2c134e0abf7a5b8e4fc5bd13c54daefa8afa5481d12"
+      }
+    },
+    "gloop/hurt": {
+      "status": "placeholder",
+      "title": "Toy squeak",
+      "made": "",
+      "pack": "",
+      "author": "xtrgamr",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/257773/",
+      "asset_id": "fsd50k:257773",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/257773.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "xtrgamr, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.2 s from its end, made 1.5 times quieter",
+      "credit": "\"Toy squeak\" by xtrgamr (https://freesound.org/s/257773/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.1 s of silence cut from its start and 0.2 s from its end, made 1.5 times quieter)",
+      "sound": "even, trim",
+      "made_from": "daed561c7b0aeb582b1434f9c2e06032895b3bba440a034bfca1ebd95acae052",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "voice",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/voice/hurt.wav": "20314ce56eec1fb318adeaeac8e21b0ce15bdaf84b2e69f88227f9aa7de6de1c"
+      }
+    },
+    "gloop/icon-heal": {
+      "status": "placeholder",
+      "title": "medical-pack.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Sbed",
+      "author": "Sbed",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/sbed:medical-pack.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Sbed\" by Sbed (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "ada9d6fee344771798b2ea0a5744f2560fab7026b7ce83204f9da3536f63d376",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/ui/icon-heal.svg": "a2593e953199e534bbe8d151b27b0fad1c47b603cba3b6843cfeb0310dcae202"
+      }
+    },
+    "gloop/icon-melee": {
+      "status": "placeholder",
+      "title": "plunger.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Delapouite",
+      "author": "Delapouite",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/delapouite:plunger.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Delapouite\" by Delapouite (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "14c819a4401e46fe32def8b63590fc6a03e4c8af1bbb88df4203b82e1403d831",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/ui/icon-melee.svg": "9caddb38b82bbb1fc1c0e4aa54f19f201d98729b5be9eb9bed31ff33cc72b067"
+      }
+    },
+    "gloop/icon-ranged": {
+      "status": "placeholder",
+      "title": "ray-gun.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Lorc",
+      "author": "Lorc",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/lorc:ray-gun.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Lorc\" by Lorc (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "19f6dfc2e96ac399f799eb0aaded753bb7db28d9610ecadc2fc8262390baf6e3",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/ui/icon-ranged.svg": "47e42be8d8f920783b4cdc105a523b8f7f85afc980e6939ddcccacdbaae00c7e"
+      }
+    },
+    "gloop/melee": {
+      "status": "placeholder",
+      "title": "apricotjumpbounce-jump.ogg",
+      "made": "",
+      "pack": "Cartoony Jump and Bounce",
+      "author": "YoFrankie! (c) 2008, Blender Foundation",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/cartoony-jump-and-bounce",
+      "asset_id": "opengameart_by:cartoony-jump-and-bounce:apricotjumpbounce-jump.ogg",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "cartoony-jump-and-bounce",
+        "files": [
+          "apricotjumpbounce-jump.ogg"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "YoFrankie! (c) 2008, Blender Foundation on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "changed": "made 1.3 times quieter",
+      "credit": "\"Cartoony Jump and Bounce\" by YoFrankie! (c) 2008, Blender Foundation (https://opengameart.org/content/cartoony-jump-and-bounce), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 1.3 times quieter)",
+      "sound": "even, trim",
+      "made_from": "54cd873eeecc05717afa9f0ddbb22a012c2c8ca6355eb1fcd4b68e5a51f0352f",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/melee.mp3": "abed816805fad914a97248c9935e79a37ead8905c8752c462ec5d67d5fe481fc"
+      }
+    },
+    "gloop/music": {
+      "status": "placeholder",
+      "title": "AlexBouncyMaster.wav",
+      "made": "",
+      "pack": "Bouncy Hamster Dancing (Menu Music?)",
+      "author": "cynicmusic",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/bouncy-hamster-dancing-menu-music",
+      "asset_id": "opengameart:bouncy-hamster-dancing-menu-music:AlexBouncyMaster.wav",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-music-68",
+        "entry": "bouncy-hamster-dancing-menu-music",
+        "files": [
+          "AlexBouncyMaster.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-68/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "cynicmusic on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "turned into mp3",
+      "picture_format": "mp3",
+      "made_from": "621b3b04614bf38506cd100d379033045e68e3a6af588c53224355e662a38470",
+      "why": "Bouncy silly tune, the opposite mood of the desert",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/music.mp3": "96290d9959e1c9a9b572bd85061d363e7cd83dcb54a577101d5a46c1ef139c07"
+      }
+    },
+    "gloop/reload": {
+      "status": "placeholder",
+      "title": "gun_reload_lock_or_click_sound.mp3",
+      "made": "",
+      "pack": "Gun reload, lock or click sound",
+      "author": "pauliuw",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/gun-reload-lock-or-click-sound",
+      "asset_id": "opengameart:gun-reload-lock-or-click-sound:gun_reload_lock_or_click_sound.mp3",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-sound-effect-11",
+        "entry": "gun-reload-lock-or-click-sound",
+        "files": [
+          "gun_reload_lock_or_click_sound.mp3"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-11/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "pauliuw on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "made 3.2 times quieter",
+      "sound": "even, trim",
+      "made_from": "62dd1b958b010a089d441daf8646f8eb531232fc9419c7cdda2e2198c1064147",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/reload.mp3": "874792801f9346e7e16cfc8fabde6dca618f7ee83036353e901d2d8afe66117c"
+      }
+    },
+    "gloop/roar": {
+      "status": "placeholder",
+      "title": "CREATURE_SMALL_HIGH_PITCH_ROAR",
+      "made": "",
+      "pack": "",
+      "author": "StephenSaldanha",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/121893/",
+      "asset_id": "fsd50k:121893",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/121893.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "StephenSaldanha, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "made 1.3 times quieter",
+      "credit": "\"CREATURE_SMALL_HIGH_PITCH_ROAR\" by StephenSaldanha (https://freesound.org/s/121893/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 1.3 times quieter)",
+      "sound": "even, trim",
+      "made_from": "8ce636b52e97c09e1db064d57fd007a078b1df3a71125aaf3fbb27d6b0324afb",
+      "why": "Small high-pitched creature roar, funny for a red panda in a mech",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/roar.wav": "f5115271642d2dc5a217af6bf5e44eff1083860d8366010704737b11f8b514ba"
+      }
+    },
+    "gloop/shot": {
+      "status": "placeholder",
+      "title": "Laser Shot.wav",
+      "made": "",
+      "pack": "Laser Shot",
+      "author": "Mobeyee Sounds",
+      "license": "CC-BY-4.0",
+      "source": "https://opengameart.org/content/laser-shot-0",
+      "asset_id": "opengameart_by:laser-shot-0:Laser Shot.wav",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-4.0",
+        "commit": "5b74e8899cd8d5be752283f33d2f84bd655e68bb",
+        "entry": "laser-shot-0",
+        "files": [
+          "Laser Shot.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-4.0/tree/5b74e8899cd8d5be752283f33d2f84bd655e68bb",
+        "quote": "CC-BY 4.0",
+        "stated_by": "Mobeyee Sounds on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-4.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.3 s from its end, made 3.4 times louder",
+      "credit": "\"Laser Shot\" by Mobeyee Sounds (https://opengameart.org/content/laser-shot-0), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (0.1 s of silence cut from its start and 0.3 s from its end, made 3.4 times louder)",
+      "sound": "even, trim",
+      "made_from": "dd8564dfbba8ad69cb2e3ab96aece0da6d9465938becd1bbb32c49c690b2c377",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/shot.wav": "8a04c8df28b059b25cf3681c71d68afea3ad52b4c0f0485069a4ea70c53bb9a4"
+      }
+    },
+    "gloop/step-1": {
+      "status": "placeholder",
+      "title": "squeak3",
+      "made": "",
+      "pack": "",
+      "author": "NoiseCollector",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/125616/",
+      "asset_id": "fsd50k:125616",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/125616.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "NoiseCollector, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "made 2.6 times quieter",
+      "credit": "\"squeak3\" by NoiseCollector (https://freesound.org/s/125616/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 2.6 times quieter)",
+      "sound": "even, trim",
+      "made_from": "03e66518d1bef115a5c1ecba75d90f23b0e6b4cf6cd9d2b3142a0f570c82e0f9",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/step-1.wav": "709e93839c33dc682f7aa688729fa257dbde55f8309086991a50b917d9c777fd"
+      }
+    },
+    "gloop/step-2": {
+      "status": "placeholder",
+      "title": "squeak5",
+      "made": "",
+      "pack": "",
+      "author": "NoiseCollector",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/125618/",
+      "asset_id": "fsd50k:125618",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/125618.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "NoiseCollector, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "made 4.4 times quieter",
+      "credit": "\"squeak5\" by NoiseCollector (https://freesound.org/s/125618/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 4.4 times quieter)",
+      "sound": "even, trim",
+      "made_from": "6b8dcc3ce2607fd0ef789454ffab8f67b52473746f621040f5d925035520df85",
+      "why": "Toy-like, silly sounds for a cartoon colony",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/audio/step-2.wav": "09a4b98f82f924c294eef0672880602afc460eacf8b3597ae553375b48cd0b6f"
+      }
+    },
+    "gloop/ui-button": {
+      "status": "placeholder",
+      "title": "Toon button normal",
+      "made": "",
+      "pack": "procedural-ui-kits",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/procedural-ui-kits/#ui-toon-button-normal",
+      "asset_id": "openassets:procedural-ui-kits/ui-toon-button-normal",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/procedural-ui-kits/ui-toon-button-normal.png"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/ui/ui-button.png": "a6e477af8d0db71493d8c80d39e0f7431f80a80afb4e796e9baf2ddd1b1fc6a2"
+      }
+    },
+    "gloop/ui-panel": {
+      "status": "placeholder",
+      "title": "Toon panel",
+      "made": "",
+      "pack": "procedural-ui-kits",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/procedural-ui-kits/#ui-toon-panel",
+      "asset_id": "openassets:procedural-ui-kits/ui-toon-panel",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/procedural-ui-kits/ui-toon-panel.png"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "One low-poly space kit by one author for everything, so it all matches; plunger as a silly melee weapon",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/gloop/ui/ui-panel.png": "f0da8f04a8e005405124aff5a2b929f6931019bc3ae3fcfa633975136df62fa5"
+      }
+    },
+    "hollowmere/building-1": {
+      "status": "placeholder",
+      "title": "building_1_128x64_cloudy.png",
+      "made": "",
+      "pack": "isometric medieval buildings #2",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-buildings-2",
+      "asset_id": "opengameart:isometric-medieval-buildings-2:building_pack_03_sheets/building_1/building_1_128x64_cloudy.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-buildings-2",
+        "files": [
+          "building_pack_03_sheets/building_1/building_1_128x64_cloudy.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "768x768",
+        "pieces": "5"
+      },
+      "made_from": "d68a7a1f5fda5a8ea565cb1af7fea13dd7b93666ee37938196087902f5c76b17",
+      "why": "Snow-roofed half-timbered house at the 128x64 tile scale of the hero",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/building-1.png": "45f6ae10f18f55e3021aa2f3aae5a4c85dbcce7d65beda0b37eb958ae098f151"
+      }
+    },
+    "hollowmere/building-2": {
+      "status": "placeholder",
+      "title": "building_3_128x64_cloudy.png",
+      "made": "",
+      "pack": "isometric medieval buildings #2",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-buildings-2",
+      "asset_id": "opengameart:isometric-medieval-buildings-2:building_pack_03_sheets/building_3/building_3_128x64_cloudy.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-buildings-2",
+        "files": [
+          "building_pack_03_sheets/building_3/building_3_128x64_cloudy.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "512x512",
+        "pieces": "6"
+      },
+      "made_from": "2f422000563f8d21db8c0323979428de094ebfded1d5907af2cad0e7cb300e75",
+      "why": "Snow-roofed barn from the same pack as the house",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/building-2.png": "f78cebd476411927449901372de8bb7748b66d0ed7f0341b5c710d696afd2b3a"
+      }
+    },
+    "hollowmere/button": {
+      "status": "placeholder",
+      "title": "wood_click_mp.wav",
+      "made": "",
+      "pack": "Versilian Community Sample Library",
+      "author": "Versilian Studios",
+      "license": "CC0-1.0",
+      "source": "https://github.com/sgossner/VCSL",
+      "asset_id": "github/sgossner/VCSL:Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav",
+      "origin": {
+        "repo": "https://github.com/sgossner/VCSL",
+        "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/sgossner/VCSL/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE",
+        "quote": "Creative Commons Legal Code CC0 1.0 Universal CREATIVE COMMONS CORPORATION IS NOT A LAW FIR",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.2 s from its end, made 12.6 times louder",
+      "sound": "even, trim",
+      "made_from": "37f0de439112349d6be2d9ed74f26e36a731f45a13ea5757b11508e051f3836f",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/button.wav": "75eb570c712b320a39cfbb2849b03c6ed98f366fa9aeef4e76bc8b9a2eb41ea5"
+      }
+    },
+    "hollowmere/cover-1": {
+      "status": "placeholder",
+      "title": "medieval_props_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "128x128",
+        "pieces": "19"
+      },
+      "made_from": "5dbf3b3a72c0eb07dacd2d70f5521524018f8b8d67613d6c5f95f954d9e2d960",
+      "why": "Snow-covered barrels, crates and sacks from the houses' maker, same tile scale",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/cover-1.png": "76a410103158776cac62a99c607a399e465a7435caca9b6d93ed5884a292787e"
+      }
+    },
+    "hollowmere/cover-2": {
+      "status": "placeholder",
+      "title": "medieval_props_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "128x128",
+        "pieces": "37"
+      },
+      "made_from": "5dbf3b3a72c0eb07dacd2d70f5521524018f8b8d67613d6c5f95f954d9e2d960",
+      "why": "Snow-covered barrels, crates and sacks from the houses' maker, same tile scale",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/cover-2.png": "09444c45b3cbd02d09f9a54b15ee8035b7b6ac4461585abf5ef41c49e5c09960"
+      }
+    },
+    "hollowmere/cover-3": {
+      "status": "placeholder",
+      "title": "medieval_props_2x2_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_2x2_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_2x2_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "256x256",
+        "pieces": "2"
+      },
+      "made_from": "cc06a368fa1d8f54f66bd1583bbe373ae031020f1e3cf655119c075d2cc4aeaf",
+      "why": "Snowed-in cart and well, same pack",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/cover-3.png": "707fa4b35aefb60d9dfe47811f49c04ab41f027f8026022ee454484aabb0ad7a"
+      }
+    },
+    "hollowmere/deco-1": {
+      "status": "placeholder",
+      "title": "medieval_props_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "128x128",
+        "pieces": "2"
+      },
+      "made_from": "5dbf3b3a72c0eb07dacd2d70f5521524018f8b8d67613d6c5f95f954d9e2d960",
+      "why": "Snow-covered barrels, crates and sacks from the houses' maker, same tile scale",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/deco-1.png": "5d9e768bbfa26bf9076cbebb73dcff1f1dc6d5f066c088e17cf7b634f4e74007"
+      }
+    },
+    "hollowmere/deco-2": {
+      "status": "placeholder",
+      "title": "medieval_props_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "128x128",
+        "pieces": "14"
+      },
+      "made_from": "5dbf3b3a72c0eb07dacd2d70f5521524018f8b8d67613d6c5f95f954d9e2d960",
+      "why": "Snow-covered barrels, crates and sacks from the houses' maker, same tile scale",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/deco-2.png": "8a8c81687ba977abd7c1c5cda3a5b05d78d98089ad7546626a65c1a80ee90061"
+      }
+    },
+    "hollowmere/deco-3": {
+      "status": "placeholder",
+      "title": "medieval_props_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "128x128",
+        "pieces": "26"
+      },
+      "made_from": "5dbf3b3a72c0eb07dacd2d70f5521524018f8b8d67613d6c5f95f954d9e2d960",
+      "why": "Snow-covered barrels, crates and sacks from the houses' maker, same tile scale",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/deco-3.png": "6a7b067ec13bab70a982d14f04e53c2611d76fb6496a088bb1cd0e30815072ff"
+      }
+    },
+    "hollowmere/deco-4": {
+      "status": "placeholder",
+      "title": "medieval_props_2x2_128x64_cloudy_winter.png",
+      "made": "",
+      "pack": "isometric medieval props",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-medieval-props",
+      "asset_id": "opengameart:isometric-medieval-props:medieval_props_sheets/medieval_props_2x2_128x64_cloudy_winter.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-20",
+        "entry": "isometric-medieval-props",
+        "files": [
+          "medieval_props_sheets/medieval_props_2x2_128x64_cloudy_winter.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-20/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "256x256",
+        "pieces": "5"
+      },
+      "made_from": "cc06a368fa1d8f54f66bd1583bbe373ae031020f1e3cf655119c075d2cc4aeaf",
+      "why": "Snowed-in cart and well, same pack",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/deco-4.png": "78f905da2d8d4d8e22a3b58581c979ad5c39ca08d2826fe7329c90354b5dfef8"
+      }
+    },
+    "hollowmere/die": {
+      "status": "placeholder",
+      "title": "Rattling Bones",
+      "made": "",
+      "pack": "",
+      "author": "spookymodem",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/202102/",
+      "asset_id": "fsd50k:202102",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/202102.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "spookymodem, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.2 s of silence cut from its start and 0.1 s from its end, made 2.7 times louder",
+      "sound": "even, trim",
+      "made_from": "eea414d708ba173d1ee1d13b086106fa326e2e22333ef3117c7c6c0529604860",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/die.wav": "664f368d7503a541298efe71964728b0509bdbcfddfbb5e555344b9bd9791d03"
+      }
+    },
+    "hollowmere/enemy-big": {
+      "status": "placeholder",
+      "title": "minotaur_alpha.png",
+      "made": "",
+      "pack": "Minotaur",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/minotaur",
+      "asset_id": "opengameart_by:minotaur:minotaur_alpha.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "minotaur",
+        "files": [
+          "minotaur_alpha.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Minotaur\" by Clint Bellanger (https://opengameart.org/content/minotaur), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/enemy-big.png": "13318e5c89d4b42aa7b83296222f5771aac42b2826ef1aefacd792f37c7bf668"
+      }
+    },
+    "hollowmere/enemy-gunner": {
+      "status": "placeholder",
+      "title": "skeleton_0.png",
+      "made": "",
+      "pack": "Skeleton Warrior",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/skeleton-warrior-0",
+      "asset_id": "opengameart_by:skeleton-warrior-0:skeleton_0.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "skeleton-warrior-0",
+        "files": [
+          "skeleton_0.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Skeleton Warrior\" by Clint Bellanger (https://opengameart.org/content/skeleton-warrior-0), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/enemy-gunner.png": "6c1fd9a6a514d3319d89edcd6205d212ace3676b42c575e513b2085b16c52f86"
+      }
+    },
+    "hollowmere/enemy-melee": {
+      "status": "placeholder",
+      "title": "goblin.png",
+      "made": "",
+      "pack": "Goblin",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/goblin",
+      "asset_id": "opengameart_by:goblin:goblin.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "goblin",
+        "files": [
+          "goblin.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Goblin\" by Clint Bellanger (https://opengameart.org/content/goblin), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/enemy-melee.png": "49d213df0ea9447c1a60c7b356a4e5903c4a436619e79f0cff63ca7d859dbaa9"
+      }
+    },
+    "hollowmere/font": {
+      "status": "placeholder",
+      "title": "OSerif-Regular.otf",
+      "made": "",
+      "pack": "GGBotNet Fonts",
+      "author": "GGBotNet",
+      "license": "CC0-1.0",
+      "source": "https://github.com/ggbotnet/fonts-cc0",
+      "asset_id": "github/ggbotnet/fonts-cc0:OSerif/OpenType (.otf)/OSerif-Regular.otf",
+      "origin": {
+        "repo": "https://github.com/ggbotnet/fonts-cc0",
+        "commit": "670059749032c2310422b2287c24307b23656080"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/ggbotnet/fonts-cc0/670059749032c2310422b2287c24307b23656080/LICENSE",
+        "quote": "Creative Commons Legal Code CC0 1.0 Universal CREATIVE COMMONS CORPORATION IS NOT A LAW FIR",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "Parchment in an iron frame with roman capitals for the cursed village",
+      "kind": "font",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/fonts/font.otf": "8b6f696930ac2aa59ae9f0b59533fcbf5d369608663abc53884948a0220dfe6a"
+      }
+    },
+    "hollowmere/fx-arrow": {
+      "status": "placeholder",
+      "title": "arrow_0.png",
+      "made": "",
+      "pack": "arrow",
+      "author": "mart",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/arrow-1",
+      "asset_id": "opengameart:arrow-1:arrow_0.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-27",
+        "entry": "arrow-1",
+        "files": [
+          "arrow_0.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-27/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "mart on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Dark blood, soft flakes and an arrow in flight",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/fx-arrow.png": "180f9584c69ee63e7ba0c92548ae51d7cd2da1d87dfb5109e9ac19bde1ead119"
+      }
+    },
+    "hollowmere/fx-hit": {
+      "status": "placeholder",
+      "title": "Blood Hit Splash",
+      "made": "",
+      "pack": "",
+      "author": "para",
+      "license": "CC0-1.0",
+      "source": "https://spritefetch.com/assets/asset_w3zvzphu9qqk/v/1/",
+      "asset_id": "spritefetch:asset_w3zvzphu9qqk",
+      "origin": {
+        "file": "https://api.spritefetch.dev/files/asset_w3zvzphu9qqk/v/1/blood-hit-splash.png"
+      },
+      "license_check": {
+        "checked": "https://api.spritefetch.dev/v1/assets/asset_w3zvzphu9qqk/latest",
+        "quote": "CC0-1.0",
+        "stated_by": "Spritefetch, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "why": "Dark blood, soft flakes and an arrow in flight",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/effects/fx-hit.png": "0947f82ef68ef7d338291961f66ff89710bdbea439d12ec4430dd707f4f8b434"
+      }
+    },
+    "hollowmere/fx-snow": {
+      "status": "placeholder",
+      "title": "Mask particle glow",
+      "made": "",
+      "pack": "shader-utility-textures",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/shader-utility-textures/#mask-particle-glow",
+      "asset_id": "openassets:shader-utility-textures/mask-particle-glow",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/shader-utility-textures/mask-particle-glow.png"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "Dark blood, soft flakes and an arrow in flight",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/effects/fx-snow.png": "b67de1f29e07f661874ca04b5c1920bcf40633f2a543c36922648dc42247ea2e"
+      }
+    },
+    "hollowmere/ground": {
+      "status": "placeholder",
+      "title": "snow01.png",
+      "made": "",
+      "pack": "Seamless Snow Texture",
+      "author": "GGBotNet",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/seamless-snow-texture-0",
+      "asset_id": "opengameart:seamless-snow-texture-0:snow01.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-texture-11",
+        "entry": "seamless-snow-texture-0",
+        "files": [
+          "snow01.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-11/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "GGBotNet on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "texture",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/textures/ground.png": "3990cf1db0bb49709069a7010c4aa71be4989303db26282064989cd5df4b3205"
+      }
+    },
+    "hollowmere/heal": {
+      "status": "placeholder",
+      "title": "Drink Sip and Swallow",
+      "made": "",
+      "pack": "",
+      "author": "OwlStorm",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/320139/",
+      "asset_id": "fsd50k:320139",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/320139.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "OwlStorm, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.2 s from its end, made 3.2 times louder",
+      "sound": "even, trim",
+      "made_from": "3e6b419be48ed771c126abaeeb52c2e3b11f77b5091ce18a84e942b2d073e1bd",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/heal.wav": "a43d8845c71489025dbfafbef707ac740d73d064015992135aa1eacd1b955c02"
+      }
+    },
+    "hollowmere/hero": {
+      "status": "placeholder",
+      "title": "leather_armor.png",
+      "made": "",
+      "pack": "Isometric Hero and Heroine",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/isometric-hero-and-heroine",
+      "asset_id": "opengameart_by:isometric-hero-and-heroine:isometric_hero.zip/isometric_hero/leather_armor.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "isometric-hero-and-heroine",
+        "files": [
+          "isometric_hero.zip/isometric_hero/leather_armor.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Isometric Hero and Heroine\" by Clint Bellanger (https://opengameart.org/content/isometric-hero-and-heroine), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/hero.png": "21469b322fe972ca29284fa3dcb6b0cc557713931c5aa6cad0bff3d6b6e037a5"
+      }
+    },
+    "hollowmere/hero-head": {
+      "status": "placeholder",
+      "title": "male_head2.png",
+      "made": "",
+      "pack": "Isometric Hero and Heroine",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/isometric-hero-and-heroine",
+      "asset_id": "opengameart_by:isometric-hero-and-heroine:isometric_hero.zip/isometric_hero/male_head2.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "isometric-hero-and-heroine",
+        "files": [
+          "isometric_hero.zip/isometric_hero/male_head2.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Isometric Hero and Heroine\" by Clint Bellanger (https://opengameart.org/content/isometric-hero-and-heroine), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/hero-head.png": "8cf44e02ac572af123ce1019a989161d4a3815b485fadcf0527bcb82aff6d56d"
+      }
+    },
+    "hollowmere/hero-melee": {
+      "status": "placeholder",
+      "title": "longsword.png",
+      "made": "",
+      "pack": "Isometric Hero and Heroine",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/isometric-hero-and-heroine",
+      "asset_id": "opengameart_by:isometric-hero-and-heroine:isometric_hero.zip/isometric_hero/longsword.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "isometric-hero-and-heroine",
+        "files": [
+          "isometric_hero.zip/isometric_hero/longsword.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Isometric Hero and Heroine\" by Clint Bellanger (https://opengameart.org/content/isometric-hero-and-heroine), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/hero-melee.png": "35ab0fcd21f484efe07c0869239c10ae9713fb25997a3db80fcd66e811bd5aa6"
+      }
+    },
+    "hollowmere/hero-ranged": {
+      "status": "placeholder",
+      "title": "longbow.png",
+      "made": "",
+      "pack": "Isometric Hero and Heroine",
+      "author": "Clint Bellanger",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/isometric-hero-and-heroine",
+      "asset_id": "opengameart_by:isometric-hero-and-heroine:isometric_hero.zip/isometric_hero/longbow.png",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "isometric-hero-and-heroine",
+        "files": [
+          "isometric_hero.zip/isometric_hero/longbow.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "Clint Bellanger on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Isometric Hero and Heroine\" by Clint Bellanger (https://opengameart.org/content/isometric-hero-and-heroine), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Clint Bellanger's isometric set: hero layers and monsters rendered at the same angle, size and light, 8 directions",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/hero-ranged.png": "fc9cf2547ac8580c20a3817602aa3f594c6363a5afbcda332dd71853fd322ddf"
+      }
+    },
+    "hollowmere/hit": {
+      "status": "placeholder",
+      "title": "ArrowHit03",
+      "made": "",
+      "pack": "",
+      "author": "Yap_Audio_Production",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/218462/",
+      "asset_id": "fsd50k:218462",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/eval/218462.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/eval_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "Yap_Audio_Production, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.2 s of silence cut from its start and 0.5 s from its end, made 1.3 times louder",
+      "credit": "\"ArrowHit03\" by Yap_Audio_Production (https://freesound.org/s/218462/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.2 s of silence cut from its start and 0.5 s from its end, made 1.3 times louder)",
+      "sound": "even, trim",
+      "made_from": "542149a9a7dc665f0645ba05bbdc9aab48e2900592d43778f81a37a80fc3bd88",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/hit.wav": "ad9a5188f3581e173ed3807a867180dab421d23e505634201532d374b990089c"
+      }
+    },
+    "hollowmere/hurt": {
+      "status": "placeholder",
+      "title": "gruntsound.wav",
+      "made": "",
+      "pack": "Grunt",
+      "author": "n3b",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/grunt",
+      "asset_id": "opengameart_by:grunt:gruntsound.wav",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "grunt",
+        "files": [
+          "gruntsound.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "n3b on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "changed": "0.5 s of silence cut from its start and 0.4 s from its end, made 1.2 times louder",
+      "credit": "\"Grunt\" by n3b (https://opengameart.org/content/grunt), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.5 s of silence cut from its start and 0.4 s from its end, made 1.2 times louder)",
+      "sound": "even, trim",
+      "made_from": "182e684a00678f33836ad8558b77fdc2d357424e147b1e8411dc243f13a3d50b",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "voice",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/voice/hurt.wav": "981a2babf359b9454320eb67536b71ff5d85acf65132c2410b88000f27289c20"
+      }
+    },
+    "hollowmere/icon-heal": {
+      "status": "placeholder",
+      "title": "round-bottom-flask.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Lorc",
+      "author": "Lorc",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/lorc:round-bottom-flask.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Lorc\" by Lorc (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "2c09120e0ae353640a185ee9d2bc563020d361d6174cc8a1e080ade53d1affe4",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/ui/icon-heal.svg": "1fb131d7f714964ca0eff35e4b69713c89229a48bb8a73555263131079096a27"
+      }
+    },
+    "hollowmere/icon-melee": {
+      "status": "placeholder",
+      "title": "ancient-sword.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Delapouite",
+      "author": "Delapouite",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/delapouite:ancient-sword.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Delapouite\" by Delapouite (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "34286fd07382cec567b0c4d007f034d348e0aba751bcbd13bf41934801406328",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/ui/icon-melee.svg": "1e26c8085e64dc690e7f225bd9d5824520b658a201444c21ebdcd0772f2e91e8"
+      }
+    },
+    "hollowmere/icon-ranged": {
+      "status": "placeholder",
+      "title": "bow-arrow.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Delapouite",
+      "author": "Delapouite",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/delapouite:bow-arrow.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Delapouite\" by Delapouite (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "693dd055e7faa462872ca8d44a603c96c298056df1836b494bfeefda128de5a4",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/ui/icon-ranged.svg": "660bd72c3c324902ef3f2b73ba9e92e3a4eefb7277ae6fec75b81d689b2e64e8"
+      }
+    },
+    "hollowmere/melee": {
+      "status": "placeholder",
+      "title": "Combat sword slash heavy",
+      "made": "",
+      "pack": "procedural-game-sounds",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/procedural-game-sounds/#sfx-combat-sword-slash-heavy",
+      "asset_id": "openassets:procedural-game-sounds/sfx-combat-sword-slash-heavy",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/procedural-game-sounds/sfx-combat-sword-slash-heavy.wav"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.1 s from its end, made 1.5 times quieter",
+      "sound": "even, trim",
+      "made_from": "2edb2da98556207ff08192df0e9abeafb4378942e8a91985777941e6114a0252",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/melee.wav": "5b6557413cc4b2b25554bfa4cdd86c7b23bc296b5600fa5fa973bcc5eaf6dd6b"
+      }
+    },
+    "hollowmere/music": {
+      "status": "placeholder",
+      "title": "Cold Sanctuary MP3.mp3",
+      "made": "",
+      "pack": "\"Cold Sanctuary\" (RPG Orchestral Essentials) - Dungeon Music",
+      "author": "InspectorJ",
+      "license": "CC-BY-3.0",
+      "source": "https://opengameart.org/content/cold-sanctuary-rpg-orchestral-essentials-dungeon-music",
+      "asset_id": "opengameart_by:cold-sanctuary-rpg-orchestral-essentials-dungeon-music:Cold Sanctuary MP3.zip/Cold Sanctuary MP3.mp3",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0",
+        "commit": "c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "entry": "cold-sanctuary-rpg-orchestral-essentials-dungeon-music",
+        "files": [
+          "Cold Sanctuary MP3.zip/Cold Sanctuary MP3.mp3"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-3.0/tree/c2d0d429f69d3f4574956ff5c13a852f58d805b7",
+        "quote": "CC-BY 3.0",
+        "stated_by": "InspectorJ on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-3.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"\"Cold Sanctuary\" (RPG Orchestral Essentials) - Dungeon Music\" by InspectorJ (https://opengameart.org/content/cold-sanctuary-rpg-orchestral-essentials-dungeon-music), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/",
+      "why": "Slow cold orchestral piece for the snowed-in village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/music.mp3": "d0147808b54ee4c28baff6ddabc9de27687dae11477d099c2ba75e47dcde8eca"
+      }
+    },
+    "hollowmere/reload": {
+      "status": "placeholder",
+      "title": "bow01",
+      "made": "",
+      "pack": "",
+      "author": "Erdie",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/65733/",
+      "asset_id": "fsd50k:65733",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/eval/65733.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/eval_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "Erdie, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.2 s from its end, made 1.4 times quieter",
+      "credit": "\"bow01\" by Erdie (https://freesound.org/s/65733/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.0 s of silence cut from its start and 0.2 s from its end, made 1.4 times quieter)",
+      "sound": "even, trim",
+      "made_from": "7762d6bcf7458fb658715c2c308bc703dd2ba760e121818d2ddef643e5616bf6",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/reload.wav": "2a89cab6cdfdd190cde0c5ebe480887cae48f013442f31d34849f7a71a3cf793"
+      }
+    },
+    "hollowmere/roar": {
+      "status": "placeholder",
+      "title": "growl2",
+      "made": "",
+      "pack": "",
+      "author": "Amatvejuk721",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/173473/",
+      "asset_id": "fsd50k:173473",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/173473.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "Amatvejuk721, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.2 s of silence cut from its start and 0.2 s from its end, made 1.9 times quieter",
+      "credit": "\"growl2\" by Amatvejuk721 (https://freesound.org/s/173473/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (0.2 s of silence cut from its start and 0.2 s from its end, made 1.9 times quieter)",
+      "sound": "even, trim",
+      "made_from": "317c87f40b7c6a6d9c3cd257302c1f2821aea1ced82aace05dacd8dd395df821",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/roar.wav": "f22f00dac4c6d8d7d2d30c3a809267eccc09c35d6cf4e4fbe32b456695e4a490"
+      }
+    },
+    "hollowmere/shot": {
+      "status": "placeholder",
+      "title": "Arrow Loose",
+      "made": "",
+      "pack": "",
+      "author": "saturdaysoundguy",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/394185/",
+      "asset_id": "fsd50k:394185",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/eval/394185.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/eval_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "saturdaysoundguy, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.1 s from its end, made 1.4 times louder",
+      "sound": "even, trim",
+      "made_from": "328035dc484ffc362c652d1634aae81847b20f5e812b5b459ef5d257ada66aa4",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/shot.wav": "d20c5d20f11db5943f34f9d5118bf94a102e357d37bfd9686a18d78e12ae7269"
+      }
+    },
+    "hollowmere/step-1": {
+      "status": "placeholder",
+      "title": "snow_5",
+      "made": "",
+      "pack": "",
+      "author": "iujhu",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/269847/",
+      "asset_id": "fsd50k:269847",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/269847.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "iujhu, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "made 2.2 times louder",
+      "credit": "\"snow_5\" by iujhu (https://freesound.org/s/269847/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 2.2 times louder)",
+      "sound": "even, trim",
+      "made_from": "4234e9402db2bb5de725c09a7df47afade7ac0efa61af41ad70ce8c4160175ae",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/step-1.wav": "a56b7f7b59703d1b306b84e1c7ca433d43297228d2860429f3994803fd0c52fc"
+      }
+    },
+    "hollowmere/step-2": {
+      "status": "placeholder",
+      "title": "snow_6",
+      "made": "",
+      "pack": "",
+      "author": "iujhu",
+      "license": "CC-BY-3.0",
+      "source": "https://freesound.org/s/269855/",
+      "asset_id": "fsd50k:269855",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/269855.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/licenses/by/3.0/",
+        "stated_by": "iujhu, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "made 2.3 times louder",
+      "credit": "\"snow_6\" by iujhu (https://freesound.org/s/269855/), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (made 2.3 times louder)",
+      "sound": "even, trim",
+      "made_from": "c1bb32ab00b005e9058ea0c1ec77ea639e09d380af567b66b71a7480c59ae5fd",
+      "why": "Bow, blade, snow and bones for a frozen medieval village",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/audio/step-2.wav": "61f0106ab478810c3f5bb11662e628bdf75c4906e9577928851b5a6b69ed1cf8"
+      }
+    },
+    "hollowmere/tree-1": {
+      "status": "placeholder",
+      "title": "trees_01.png",
+      "made": "",
+      "pack": "isometric trees",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-trees-1",
+      "asset_id": "opengameart:isometric-trees-1:trees_01.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-15",
+        "entry": "isometric-trees-1",
+        "files": [
+          "trees_01.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-15/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "384x768",
+        "pieces": "93"
+      },
+      "made_from": "1795801acfc2080768ead0fa55e00498a8dbadde85120c07918306ddb6c5ba8e",
+      "why": "Bare dead trees for winter, same maker as the houses",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/tree-1.png": "87a26382dbc3fab5e7ec74bf87713f90c049aece2bbd5fab983f652b935c351e"
+      }
+    },
+    "hollowmere/tree-2": {
+      "status": "placeholder",
+      "title": "trees_01.png",
+      "made": "",
+      "pack": "isometric trees",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-trees-1",
+      "asset_id": "opengameart:isometric-trees-1:trees_01.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-15",
+        "entry": "isometric-trees-1",
+        "files": [
+          "trees_01.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-15/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "384x768",
+        "pieces": "95"
+      },
+      "made_from": "1795801acfc2080768ead0fa55e00498a8dbadde85120c07918306ddb6c5ba8e",
+      "why": "Bare dead trees for winter, same maker as the houses",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/tree-2.png": "134146bf63fe56d35edca93c7163dd261ad2d1214aa35243c76b06e609aa8617"
+      }
+    },
+    "hollowmere/tree-3": {
+      "status": "placeholder",
+      "title": "trees_01.png",
+      "made": "",
+      "pack": "isometric trees",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-trees-1",
+      "asset_id": "opengameart:isometric-trees-1:trees_01.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-15",
+        "entry": "isometric-trees-1",
+        "files": [
+          "trees_01.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-15/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "384x768",
+        "pieces": "99"
+      },
+      "made_from": "1795801acfc2080768ead0fa55e00498a8dbadde85120c07918306ddb6c5ba8e",
+      "why": "Bare dead trees for winter, same maker as the houses",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/tree-3.png": "1d76a19e0d353b5214f333e8361645c2ed38ab6bcaf56222f14e8f3a69b67c1d"
+      }
+    },
+    "hollowmere/tree-4": {
+      "status": "placeholder",
+      "title": "trees_01.png",
+      "made": "",
+      "pack": "isometric trees",
+      "author": "rubberduck",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/isometric-trees-1",
+      "asset_id": "opengameart:isometric-trees-1:trees_01.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-15",
+        "entry": "isometric-trees-1",
+        "files": [
+          "trees_01.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-15/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "rubberduck on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "one piece cut out of the sheet",
+      "cut": {
+        "cut": "384x768",
+        "pieces": "92"
+      },
+      "made_from": "1795801acfc2080768ead0fa55e00498a8dbadde85120c07918306ddb6c5ba8e",
+      "why": "Bare dead trees for winter, same maker as the houses",
+      "kind": "sprite",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/sprites/tree-4.png": "4e366f113f12bec06285c19f433a9232f3ed9d15ed5b6906f1a57b6f488335ce"
+      }
+    },
+    "hollowmere/ui-button": {
+      "status": "placeholder",
+      "title": "Grim button normal",
+      "made": "",
+      "pack": "procedural-ui-kits",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/procedural-ui-kits/#ui-grim-button-normal",
+      "asset_id": "openassets:procedural-ui-kits/ui-grim-button-normal",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/procedural-ui-kits/ui-grim-button-normal.png"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "Parchment in an iron frame with roman capitals for the cursed village",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/ui/ui-button.png": "03ef3ddacfc11bb702d01fa7e116fbaa5c30c455bf7be13fcf96d09a96b83402"
+      }
+    },
+    "hollowmere/ui-panel": {
+      "status": "placeholder",
+      "title": "window_journal.png",
+      "made": "",
+      "pack": "RPG UI",
+      "author": "System G6",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/rpg-ui-1",
+      "asset_id": "opengameart:rpg-ui-1:rpg_ui_0/rpg_ui/elements/window_journal.png",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-2d-art-8",
+        "entry": "rpg-ui-1",
+        "files": [
+          "rpg_ui_0/rpg_ui/elements/window_journal.png"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-2d-art-8/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "System G6 on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Parchment in an iron frame with roman capitals for the cursed village",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/hollowmere/ui/ui-panel.png": "eeea669e9e66fb82ace49faca0d8e02be31839e4ee00aaf43289f24e59809474"
+      }
+    },
+    "saltpan/building-1": {
+      "status": "placeholder",
+      "title": "Old Western Saloon",
+      "made": "",
+      "pack": "",
+      "author": "Nam Nguyen",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/d818b00feafb44449e820eb3473c914c",
+      "asset_id": "sketchfab:d818b00feafb44449e820eb3473c914c",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/d818b00feafb44449e820eb3473c914c",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Old Western Saloon\" by Nam Nguyen (https://sketchfab.com/3d-models/d818b00feafb44449e820eb3473c914c), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "ff80e733ab997b47e5e85791f0bca3153505ffb50698cb0ff3d8a79f7e93e9d2",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/building-1.glb": "f257fac06c5a1c19cf0b5784892699b00429c20556d0ab47e25f3b2e48ab8298"
+      }
+    },
+    "saltpan/building-2": {
+      "status": "placeholder",
+      "title": "Double rusty russian garage",
+      "made": "",
+      "pack": "",
+      "author": "randombug, glb by CodePawl",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/d062c8bd476c4fb6b92a78ceb2509291",
+      "asset_id": "objaverse:double-rusty-russian-garage-d062c8bd",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+        "commit": "dd84352975324ec64e95bcfacdfde6ee423faa60",
+        "file": "engine/double-rusty-russian-garage-d062c8bd/double-rusty-russian-garage-d062c8bd.glb"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/dd84352975324ec64e95bcfacdfde6ee423faa60/LICENSES.md",
+        "quote": "| CC-BY-4.0 | [randombug](https://sketchfab.com/randombug) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |",
+        "stated_by": "codepawl's copy on Hugging Face, which names randombug",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Double rusty russian garage\" by randombug, glb by CodePawl (https://sketchfab.com/3d-models/d062c8bd476c4fb6b92a78ceb2509291), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "ebb8985287feb91025cc66fbe536608d3b89f84af1c8aa7f4ab73eda3d856ecf",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/building-2.glb": "fdc942790c9768575113de4bdd022ad85344e90e27abf7f7923c9a83b1390ff2"
+      }
+    },
+    "saltpan/button": {
+      "status": "placeholder",
+      "title": "Metal Click.wav",
+      "made": "",
+      "pack": "Metal Click",
+      "author": "Mobeyee Sounds",
+      "license": "CC-BY-4.0",
+      "source": "https://opengameart.org/content/metal-click",
+      "asset_id": "opengameart_by:metal-click:Metal Click.wav",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-4.0",
+        "commit": "5b74e8899cd8d5be752283f33d2f84bd655e68bb",
+        "entry": "metal-click",
+        "files": [
+          "Metal Click.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC-BY-4.0/tree/5b74e8899cd8d5be752283f33d2f84bd655e68bb",
+        "quote": "CC-BY 4.0",
+        "stated_by": "Mobeyee Sounds on OpenGameArt, as the nyuuzyou/OpenGameArt-CC-BY-4.0 copy recorded it",
+        "date": "2026-12-25"
+      },
+      "credit": "\"Metal Click\" by Mobeyee Sounds (https://opengameart.org/content/metal-click), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/",
+      "sound": "even, trim",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/button.wav": "c1f84fe35e3cbbe37b4eb9bb9465f599b6bbb367be5eb078586981f98c79e2b0"
+      }
+    },
+    "saltpan/cover-1": {
+      "status": "placeholder",
+      "title": "Barrels Rusty",
+      "made": "",
+      "pack": "",
+      "author": "DMS",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/d016bf4c112a48899db901f63ae33d6e",
+      "asset_id": "sketchfab:d016bf4c112a48899db901f63ae33d6e",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/d016bf4c112a48899db901f63ae33d6e",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller, its materials of an old kind turned into today's",
+      "credit": "\"Barrels Rusty\" by DMS (https://sketchfab.com/3d-models/d016bf4c112a48899db901f63ae33d6e), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller, its materials of an old kind turned into today's)",
+      "max_px": 1024,
+      "made_from": "28461b58fe39c30d1633cf66879ee1f59f663e65214dc79842d45271490898b4",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/cover-1.glb": "1788d454bb4a9ba9766a8affb12fde8d1fac3116174bd8431b83184447d86fee"
+      }
+    },
+    "saltpan/cover-2": {
+      "status": "placeholder",
+      "title": "Sandbags",
+      "made": "",
+      "pack": "",
+      "author": "usedm",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/b917a79cdc884eee9d44018c38b4df5e",
+      "asset_id": "sketchfab:b917a79cdc884eee9d44018c38b4df5e",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/b917a79cdc884eee9d44018c38b4df5e",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Sandbags\" by usedm (https://sketchfab.com/3d-models/b917a79cdc884eee9d44018c38b4df5e), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "c9b40665b7cf0b6e9a754bea0429c227aaf09e029e39b5a556a436878506d116",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "clips": [
+        "Take 001"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/cover-2.glb": "27368a4e3e68b0ec05e1a96d5606d553b8b05086098454baa602bf0f1d8079ca"
+      }
+    },
+    "saltpan/cover-3": {
+      "status": "placeholder",
+      "title": "Wrecked Car",
+      "made": "",
+      "pack": "",
+      "author": "Azakha",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/bbee8a44206f4fae8f672f3f93297bd5",
+      "asset_id": "sketchfab:bbee8a44206f4fae8f672f3f93297bd5",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/bbee8a44206f4fae8f672f3f93297bd5",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Wrecked Car\" by Azakha (https://sketchfab.com/3d-models/bbee8a44206f4fae8f672f3f93297bd5), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "c3b024ebdc8b47e8353523af4b8eac19a07d8df125015bd28577d0799c718758",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/cover-3.glb": "9511263291da6e6e09af2ca9a086aa2e06245b48698403e239877994f1eab7e9"
+      }
+    },
+    "saltpan/deco-1": {
+      "status": "placeholder",
+      "title": "Dead Quiver Trunk",
+      "made": "",
+      "pack": "",
+      "author": "James Ray Cock, Dario Barresi, Rico Cilliers",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/dead_quiver_trunk",
+      "asset_id": "polyhaven:dead_quiver_trunk",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 1024,
+      "made_from": "b6b18d7cc0e56fcfd06af95ecfc2cdeba3c65f40e445c60eaab3eab571d15bf9",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "resolution": "1k",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/deco-1.glb": "3dee5b40cb5e8e72dd70755209830ba917c0f2783e6d3a887a6ab6b59d46c545"
+      }
+    },
+    "saltpan/deco-2": {
+      "status": "placeholder",
+      "title": "Old Tyre",
+      "made": "",
+      "pack": "",
+      "author": "MP",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/old_tyre",
+      "asset_id": "polyhaven:old_tyre",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 1024,
+      "made_from": "4c018fe4372121dcb2e151c82b13829f3647181513c7a24b581cceeba931811c",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "resolution": "1k",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/deco-2.glb": "c389217d855d68fb7d4cddb2952492aa9a4dde2530b9539c5c73087d5b8e2495"
+      }
+    },
+    "saltpan/deco-3": {
+      "status": "placeholder",
+      "title": "Dry Branches Medium 01",
+      "made": "",
+      "pack": "",
+      "author": "Rico Cilliers",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/dry_branches_medium_01",
+      "asset_id": "polyhaven:dry_branches_medium_01",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 1024,
+      "made_from": "45108982a935d10ff4e641dd5e6fd5b74ccae4736d92f561b1e19b7bcfe41381",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "resolution": "1k",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/deco-3.glb": "b97d49317522b3ca0ecbdbe7ecc028117cfe7b719db5a25a31e42cf3da34cf2e"
+      }
+    },
+    "saltpan/die": {
+      "status": "placeholder",
+      "title": "Male_Death_03",
+      "made": "",
+      "pack": "",
+      "author": "Artmasterrich",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/345450/",
+      "asset_id": "fsd50k:345450",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/345450.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "Artmasterrich, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.1 s from its end, made 1.2 times louder",
+      "sound": "even, trim",
+      "made_from": "986f830b62e55d448a602e15b90c81f873a3fb6a7b5e59dd96bc5b857351fe68",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/die.wav": "969ea7723ecaedbe663a3cfb9d45f868f414e0c01b97cfaff0efef94154e066e"
+      }
+    },
+    "saltpan/enemy-big": {
+      "status": "placeholder",
+      "title": "Mutant",
+      "made": "",
+      "pack": "",
+      "author": "Deko",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/849ce817170d42f7adc9c5d8a4b983b4",
+      "asset_id": "sketchfab:849ce817170d42f7adc9c5d8a4b983b4",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/849ce817170d42f7adc9c5d8a4b983b4",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "animations added from AnimationLibrary_Godot_Standard, pictures made smaller",
+      "credit": "\"Mutant\" by Deko (https://sketchfab.com/3d-models/849ce817170d42f7adc9c5d8a4b983b4), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (animations added from AnimationLibrary_Godot_Standard, pictures made smaller)",
+      "moves": {
+        "title": "AnimationLibrary_Godot_Standard",
+        "made": "",
+        "pack": "Universal Animation Library",
+        "author": "quaternius",
+        "license": "CC0-1.0",
+        "source": "https://opengameart.org/content/universal-animation-library",
+        "asset_id": "opengameart:universal-animation-library:universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard",
+        "origin": {
+          "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+          "entry": "universal-animation-library",
+          "files": [
+            "universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb"
+          ]
+        },
+        "license_check": {
+          "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-quaternius-3d-art-2/HEAD/README.md",
+          "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+          "stated_by": "quaternius on OpenGameArt, as read by the mirror",
+          "date": "2026-12-25"
+        },
+        "changed": "fitted to Mutant",
+        "clips": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Punch_Cross",
+          "Punch_Jab",
+          "Hit_Chest",
+          "Death01"
+        ],
+        "asked": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Punch_Cross",
+          "Punch_Jab",
+          "Hit_Chest",
+          "Death01"
+        ]
+      },
+      "max_px": 1024,
+      "made_from": "16a1aef835259ff892decefbb8123ba0cbecb9997bef5818c2fa4f9bb9e01d85",
+      "why": "Hulking headless brute, the big one; own design, not a copy of a known game's mutant",
+      "clips": [
+        "Take 001",
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Punch_Cross",
+        "Punch_Jab",
+        "Hit_Chest",
+        "Death01"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/enemy-big.glb": "4bcc2827c523df195c15337893bdd96fe1e1c493b2c5d3a01fd1774ab4e96a29"
+      }
+    },
+    "saltpan/enemy-gun": {
+      "status": "placeholder",
+      "title": "Revolver",
+      "made": "",
+      "pack": "",
+      "author": "Falxxx",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/c0cfcfef86e144d2aad8477d56e7d668",
+      "asset_id": "sketchfab:c0cfcfef86e144d2aad8477d56e7d668",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/c0cfcfef86e144d2aad8477d56e7d668",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Revolver\" by Falxxx (https://sketchfab.com/3d-models/c0cfcfef86e144d2aad8477d56e7d668), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "30653390c0d28daf020c1ef6ccca937a647bcd72ef3a421e41244d40395dae9d",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/enemy-gun.glb": "f64fede08947d5f17ba3557b213bd1c8eadfdf855722f01fcab5b5dcad5bfe54"
+      }
+    },
+    "saltpan/enemy-gunner": {
+      "status": "placeholder",
+      "title": "Low poly Cowboy Mercenary",
+      "made": "",
+      "pack": "",
+      "author": "bigrad1",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/cb56d05815164554be9d5dfecf780d22",
+      "asset_id": "sketchfab:cb56d05815164554be9d5dfecf780d22",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/cb56d05815164554be9d5dfecf780d22",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "animations added from AnimationLibrary_Godot_Standard, pictures made smaller",
+      "credit": "\"Low poly Cowboy Mercenary\" by bigrad1 (https://sketchfab.com/3d-models/cb56d05815164554be9d5dfecf780d22), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (animations added from AnimationLibrary_Godot_Standard, pictures made smaller)",
+      "moves": {
+        "title": "AnimationLibrary_Godot_Standard",
+        "made": "",
+        "pack": "Universal Animation Library",
+        "author": "quaternius",
+        "license": "CC0-1.0",
+        "source": "https://opengameart.org/content/universal-animation-library",
+        "asset_id": "opengameart:universal-animation-library:universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard",
+        "origin": {
+          "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+          "entry": "universal-animation-library",
+          "files": [
+            "universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb"
+          ]
+        },
+        "license_check": {
+          "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-quaternius-3d-art-2/HEAD/README.md",
+          "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+          "stated_by": "quaternius on OpenGameArt, as read by the mirror",
+          "date": "2026-12-25"
+        },
+        "changed": "fitted to Low poly Cowboy Mercenary",
+        "clips": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Pistol_Idle_Loop",
+          "Pistol_Shoot",
+          "Pistol_Reload",
+          "Hit_Chest",
+          "Death01"
+        ],
+        "asked": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Pistol_Idle_Loop",
+          "Pistol_Shoot",
+          "Pistol_Reload",
+          "Hit_Chest",
+          "Death01"
+        ]
+      },
+      "max_px": 1024,
+      "made_from": "fb2f941a6524756ffb97e9e864a389f53568339e7d71244f05d7193db90612ac",
+      "why": "Masked mercenary in a black coat, same western-wasteland world as the hero",
+      "clips": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Pistol_Idle_Loop",
+        "Pistol_Shoot",
+        "Pistol_Reload",
+        "Hit_Chest",
+        "Death01"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/enemy-gunner.glb": "e5af60fe0cd5443686ee82a45bb74409d38c2d9428a3c25128fe254058e205e6"
+      }
+    },
+    "saltpan/enemy-melee": {
+      "status": "placeholder",
+      "title": "Zombie",
+      "made": "",
+      "pack": "",
+      "author": "pxltiger, glb by CodePawl",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/73ef58af341e46afba1da53366ed79cf",
+      "asset_id": "objaverse:zombie-73ef58af",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+        "commit": "dd84352975324ec64e95bcfacdfde6ee423faa60",
+        "file": "engine/zombie-73ef58af/zombie-73ef58af.glb"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/dd84352975324ec64e95bcfacdfde6ee423faa60/LICENSES.md",
+        "quote": "| CC-BY-4.0 | [pxltiger](https://sketchfab.com/pxltiger) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |",
+        "stated_by": "codepawl's copy on Hugging Face, which names pxltiger",
+        "date": "2026-12-25"
+      },
+      "changed": "some of its animations left out, pictures made smaller",
+      "credit": "\"Zombie\" by pxltiger, glb by CodePawl (https://sketchfab.com/3d-models/73ef58af341e46afba1da53366ed79cf), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (some of its animations left out, pictures made smaller)",
+      "kept_clips": [
+        "Idle",
+        "Walk_InPlace",
+        "Run_InPlace",
+        "Attack",
+        "FallingBack"
+      ],
+      "max_px": 1024,
+      "made_from": "6f1b1c117ef163133b080559ed80ef1f2be16ae850671a4b1cde483db76c139a",
+      "why": "Sun-dried husk with its own idle, walk, attack and fall clips",
+      "clips": [
+        "Idle",
+        "Walk_InPlace",
+        "Run_InPlace",
+        "Attack",
+        "FallingBack"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/enemy-melee.glb": "f07c137198feca9d61c60af832df4d62b3e204400fe261a051c4776a8225d437"
+      }
+    },
+    "saltpan/font": {
+      "status": "placeholder",
+      "title": "PARPG.otf",
+      "made": "",
+      "pack": "Old typewriter font",
+      "author": "Q_x",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/old-typewriter-font",
+      "asset_id": "opengameart:old-typewriter-font:PARPG-old typewriter font/PARPG-old typewriter font/PARPG.otf",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-document",
+        "entry": "old-typewriter-font",
+        "files": [
+          "PARPG-old typewriter font/PARPG-old typewriter font/PARPG.otf"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-document/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "Q_x on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Worn typewriter face, readable small",
+      "kind": "font",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/fonts/font.otf": "ecb04e60c0149a9bf93425919e65539a4d65afeea323887147014e995eb3f303"
+      }
+    },
+    "saltpan/fx-dust": {
+      "status": "placeholder",
+      "title": "Mask particle smoke puff",
+      "made": "",
+      "pack": "shader-utility-textures",
+      "author": "Ant Games",
+      "license": "CC0-1.0",
+      "source": "https://openvfx.ai/assets/shader-utility-textures/#mask-particle-smoke-puff",
+      "asset_id": "openassets:shader-utility-textures/mask-particle-smoke-puff",
+      "origin": {
+        "file": "https://openvfx.ai/assets/files/shader-utility-textures/mask-particle-smoke-puff.png"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/open-era/OpenAssets/main/NOTICE.txt",
+        "quote": "Ant Games assets: CC0 1.0 Universal (public domain) https://openvfx.ai/assets/lic",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "why": "Realistic muzzle flash, blood spray and blowing dust",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/effects/fx-dust.png": "6ce5f6f69e31be8e61fd351b56e3f63038ab01c574bbdc6943dc5ede467d8838"
+      }
+    },
+    "saltpan/fx-hit": {
+      "status": "placeholder",
+      "title": "Blood Hit Splash",
+      "made": "",
+      "pack": "",
+      "author": "para",
+      "license": "CC0-1.0",
+      "source": "https://spritefetch.com/assets/asset_w3zvzphu9qqk/v/1/",
+      "asset_id": "spritefetch:asset_w3zvzphu9qqk",
+      "origin": {
+        "file": "https://api.spritefetch.dev/files/asset_w3zvzphu9qqk/v/1/blood-hit-splash.png"
+      },
+      "license_check": {
+        "checked": "https://api.spritefetch.dev/v1/assets/asset_w3zvzphu9qqk/latest",
+        "quote": "CC0-1.0",
+        "stated_by": "Spritefetch, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "why": "Realistic muzzle flash, blood spray and blowing dust",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/effects/fx-hit.png": "0947f82ef68ef7d338291961f66ff89710bdbea439d12ec4430dd707f4f8b434"
+      }
+    },
+    "saltpan/fx-shot": {
+      "status": "placeholder",
+      "title": "weapon_flash.jpg",
+      "made": "",
+      "pack": "Golgotha Effects Textures: weapon_flash.jpg",
+      "author": "bart",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/golgotha-effects-textures-weaponflashjpg",
+      "asset_id": "opengameart:golgotha-effects-textures-weaponflashjpg:weapon_flash.jpg",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-texture-30",
+        "entry": "golgotha-effects-textures-weaponflashjpg",
+        "files": [
+          "weapon_flash.jpg"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-texture-30/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "bart on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Realistic muzzle flash, blood spray and blowing dust",
+      "kind": "effect",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/effects/fx-shot.jpg": "5d8c9880e642639062e374823f8b491a3f9641f4013a1e8c3d0a159a906ca069"
+      }
+    },
+    "saltpan/ground": {
+      "status": "placeholder",
+      "title": "Mud Cracked Dry 03",
+      "made": "",
+      "pack": "",
+      "author": "Dario Barresi, Dimitrios Savva",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/mud_cracked_dry_03",
+      "asset_id": "polyhaven:mud_cracked_dry_03",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "turned into jpg",
+      "picture_format": "jpg",
+      "made_from": "00b75dbf0657a3165737e9897897e132191f3be9d81b9ce9ce757af3d99e5bc8",
+      "why": "Cracked dry mud for the salt pan; rusted sheet and tread plate for the bar",
+      "resolution": "1k",
+      "kind": "texture",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/textures/ground/color.jpg": "b49e3d76bbb142c30ce938327f42ffdfd465429dd694fb5c2b731de08d7f6310",
+        "public/assets/options/saltpan/textures/ground/normal.jpg": "f9fc5aa9b9e9c5d67cc77f9f6e95bdddcc6abe97400300603721f1dff4171e69",
+        "public/assets/options/saltpan/textures/ground/roughness.jpg": "1974f1d5eab7f00fafa8dad778ceb60829d87d47c92c12cdff75e272ee651362",
+        "public/assets/options/saltpan/textures/ground/ao.jpg": "45f3733f24c1f43a6a2ed195f3d422687d84a5a58032d34e11be15da7d94b899",
+        "public/assets/options/saltpan/textures/ground/height.jpg": "3f87ebedfbece4b04253b2e4f4ecec08fe06e8fdff8dff6456d14b2f201609ce"
+      }
+    },
+    "saltpan/heal": {
+      "status": "placeholder",
+      "title": "RippingCloth7",
+      "made": "",
+      "pack": "",
+      "author": "FrogPrince79",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/172627/",
+      "asset_id": "fsd50k:172627",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/172627.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "FrogPrince79, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.2 s of silence cut from its start and 0.2 s from its end, made 2.5 times quieter",
+      "sound": "even, trim",
+      "made_from": "da7fde9d7fc1b7e69596dbc4251db0dcd6d55c1bad3c9c51ad9328a6ec21f443",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/heal.wav": "3039c2460c23cdb11225cf9bb3348a47ea4236693a6c87c95617ba90fe94a92c"
+      }
+    },
+    "saltpan/hero": {
+      "status": "placeholder",
+      "title": "Gunslinger",
+      "made": "",
+      "pack": "",
+      "author": "archiebattley",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/95336de7a15145238c151388ee84d22b",
+      "asset_id": "sketchfab:95336de7a15145238c151388ee84d22b",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/95336de7a15145238c151388ee84d22b",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "animations added from AnimationLibrary_Godot_Standard, pictures made smaller",
+      "credit": "\"Gunslinger\" by archiebattley (https://sketchfab.com/3d-models/95336de7a15145238c151388ee84d22b), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (animations added from AnimationLibrary_Godot_Standard, pictures made smaller)",
+      "moves": {
+        "title": "AnimationLibrary_Godot_Standard",
+        "made": "",
+        "pack": "Universal Animation Library",
+        "author": "quaternius",
+        "license": "CC0-1.0",
+        "source": "https://opengameart.org/content/universal-animation-library",
+        "asset_id": "opengameart:universal-animation-library:universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard",
+        "origin": {
+          "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+          "entry": "universal-animation-library",
+          "files": [
+            "universal_animation_librarystandard/Animation Library[Standard]/Godot/AnimationLibrary_Godot_Standard.glb"
+          ]
+        },
+        "license_check": {
+          "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-quaternius-3d-art-2/HEAD/README.md",
+          "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+          "stated_by": "quaternius on OpenGameArt, as read by the mirror",
+          "date": "2026-12-25"
+        },
+        "changed": "fitted to Gunslinger",
+        "clips": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Pistol_Idle_Loop",
+          "Pistol_Shoot",
+          "Pistol_Reload",
+          "Sword_Idle",
+          "Sword_Attack",
+          "Hit_Chest",
+          "Death01",
+          "Interact"
+        ],
+        "asked": [
+          "Idle_Loop",
+          "Walk_Loop",
+          "Jog_Fwd_Loop",
+          "Pistol_Idle_Loop",
+          "Pistol_Shoot",
+          "Pistol_Reload",
+          "Sword_Idle",
+          "Sword_Attack",
+          "Hit_Chest",
+          "Death01",
+          "Interact"
+        ]
+      },
+      "max_px": 1024,
+      "made_from": "2945e2ee33ae81be90228529781ee765540269629bd4172fb3253f6473a49ef1",
+      "why": "Realistic textured gunslinger in dusty clothes: a desert wanderer that is not a vault dweller",
+      "clips": [
+        "Armature|mixamo.com|Layer0",
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Pistol_Idle_Loop",
+        "Pistol_Shoot",
+        "Pistol_Reload",
+        "Sword_Idle",
+        "Sword_Attack",
+        "Hit_Chest",
+        "Death01",
+        "Interact"
+      ],
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/hero.glb": "a278607235422320d1a927e2953cede41248e460be488ebc76637a8e4b0236df"
+      }
+    },
+    "saltpan/hero-melee": {
+      "status": "placeholder",
+      "title": "Machete",
+      "made": "",
+      "pack": "",
+      "author": "Ulan Cabanilla",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/machete",
+      "asset_id": "polyhaven:machete",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "max_px": 1024,
+      "made_from": "3f687d92b1dca21f2ed318ba0d7b2453694e1f697ec8731c7b22ee036eb16cf0",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "resolution": "1k",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/hero-melee.glb": "07c2e75ab6c0f86bd3f2ebd380354a98484dee24f9396003e6476c6f7c82f5fb"
+      }
+    },
+    "saltpan/hero-ranged": {
+      "status": "placeholder",
+      "title": "Revolver",
+      "made": "",
+      "pack": "",
+      "author": "Nicolas Gerard",
+      "license": "CC-BY-4.0",
+      "source": "https://sketchfab.com/3d-models/130b638be70948dcb7cc18ce5a78bf97",
+      "asset_id": "sketchfab:130b638be70948dcb7cc18ce5a78bf97",
+      "origin": {},
+      "license_check": {
+        "checked": "https://api.sketchfab.com/v3/models/130b638be70948dcb7cc18ce5a78bf97",
+        "quote": "http://creativecommons.org/licenses/by/4.0/",
+        "stated_by": "Sketchfab, in the asset's record",
+        "date": "2026-12-25"
+      },
+      "changed": "pictures made smaller",
+      "credit": "\"Revolver\" by Nicolas Gerard (https://sketchfab.com/3d-models/130b638be70948dcb7cc18ce5a78bf97), CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (pictures made smaller)",
+      "max_px": 1024,
+      "made_from": "35921d820ab1af1e8c82f720792562b5e7df40cd580b820c28707b50f10c1a75",
+      "why": "Photo-textured, worn props that fit a dead desert town",
+      "kind": "model",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/models/hero-ranged.glb": "7bd2cf97ac0b7ce798dcb2925adca1de3eebe9604a74308a0f4c93b9b08e0969"
+      }
+    },
+    "saltpan/hit": {
+      "status": "placeholder",
+      "title": "Kung Fu punch 3",
+      "made": "",
+      "pack": "",
+      "author": "peridactyloptrix",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/209490/",
+      "asset_id": "fsd50k:209490",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/209490.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "peridactyloptrix, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.2 s of silence cut from its start and 0.6 s from its end",
+      "sound": "even, trim",
+      "made_from": "499b8d29a05d6e90052e6cf399abcc8aca2fbe7bcbc61bb42e6d6d99740893ae",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/hit.wav": "55f2ccb29344d89e79c0057f5988fdb93e55938b057d5816291620959a32da3d"
+      }
+    },
+    "saltpan/hurt": {
+      "status": "placeholder",
+      "title": "man scream",
+      "made": "",
+      "pack": "",
+      "author": "insanity54",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/203594/",
+      "asset_id": "fsd50k:203594",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/eval/203594.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/eval_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "insanity54, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.1 s from its end",
+      "sound": "even, trim",
+      "made_from": "de35213b4923975e4859d2f950a57f7c9957ca7b8d0ec0d6a8542762ed8f6740",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "voice",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/voice/hurt.wav": "8f57822de78f40389b5d05f37ab2ff0717b4dbf1de0e83ff31c63c5b3bbbb613"
+      }
+    },
+    "saltpan/icon-heal": {
+      "status": "placeholder",
+      "title": "bandage-roll.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Lorc",
+      "author": "Lorc",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/lorc:bandage-roll.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Lorc\" by Lorc (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "5fb3cc9f82093dad90fec35e4aa733ccd4ae07521ba857a78ce75ee7fb55a665",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/ui/icon-heal.svg": "4cbf1333d73849d0e5ff91db9e0858079558731cf9c1a2673207b7d384935665"
+      }
+    },
+    "saltpan/icon-melee": {
+      "status": "placeholder",
+      "title": "machete.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Lorc",
+      "author": "Lorc",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/lorc:machete.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Lorc\" by Lorc (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "2365599217085876a5d70e93a8160b30243d2a536b72d13782e4078518aa3547",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/ui/icon-melee.svg": "fc7a9ae8cd383005bc552398c5960567d7983dfa1ba5d79b400b617b943035b2"
+      }
+    },
+    "saltpan/icon-ranged": {
+      "status": "placeholder",
+      "title": "revolver.svg",
+      "made": "",
+      "pack": "game-icons.net icons by Delapouite",
+      "author": "Delapouite",
+      "license": "CC-BY-3.0",
+      "source": "https://game-icons.net",
+      "asset_id": "gameicons/delapouite:revolver.svg",
+      "origin": {
+        "repo": "https://github.com/game-icons/icons",
+        "commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4"
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/game-icons/icons/82d948812bfe3f269ef8f731dcdb07b08160edc4/license.txt",
+        "quote": "Icons provided under the Creative Commons 3.0 BY",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "the square behind it taken out",
+      "credit": "\"game-icons.net icons by Delapouite\" by Delapouite (https://game-icons.net), CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ (the square behind it taken out)",
+      "picture_format": "clear",
+      "made_from": "2bf6481fdba8b6739e4d0fb9f4256b50f93b3df7bec15086c91c985ca6968038",
+      "why": "Plain one-color icons, tinted by the look",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/ui/icon-ranged.svg": "0111be226ed58bda268ff7e6d2ba2b5f420688f9e2df1eecac684f398d91bb11"
+      }
+    },
+    "saltpan/melee": {
+      "status": "placeholder",
+      "title": "4_Knife_Slash_D",
+      "made": "",
+      "pack": "",
+      "author": "lmbubec",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/118795/",
+      "asset_id": "fsd50k:118795",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/eval/118795.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/eval_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "lmbubec, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.2 s from its end, made 3.4 times louder",
+      "sound": "even, trim",
+      "made_from": "8f170c0d6c53a64f0bb9d90f5dc751da8b560cab8ed70ba7c830b7366227551a",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/melee.wav": "c2838665828050bd31d41b56a3ba529a360abbcef29c33d02b5be8b174fbb204"
+      }
+    },
+    "saltpan/music": {
+      "status": "placeholder",
+      "title": "post-apocalyptic_afternoon_bpm85.mp3",
+      "made": "",
+      "pack": "Post-Apocalyptic Morning, Afternoon and Night",
+      "author": "MintoDog",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/post-apocalyptic-morning-afternoon-and-night",
+      "asset_id": "opengameart:post-apocalyptic-morning-afternoon-and-night:post-apocalyptic_afternoon_bpm85.mp3",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-music-7",
+        "entry": "post-apocalyptic-morning-afternoon-and-night",
+        "files": [
+          "post-apocalyptic_afternoon_bpm85.mp3"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-music-7/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "MintoDog on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "why": "Calm, warm, made for a post-apocalyptic daytime",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/music.mp3": "eff7d744518ec4fce1c73d890f53da2fac6eb1e82629894ddd6dbd07c258c223"
+      }
+    },
+    "saltpan/reload": {
+      "status": "placeholder",
+      "title": "assaultriflereload1_0.wav",
+      "made": "",
+      "pack": "Gun reload sounds",
+      "author": "SpringySpringo",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/gun-reload-sounds",
+      "asset_id": "opengameart:gun-reload-sounds:assaultriflereload1_0.wav",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-sound-effect-9",
+        "entry": "gun-reload-sounds",
+        "files": [
+          "assaultriflereload1_0.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-9/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "SpringySpringo on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 0.0 s from its end",
+      "sound": "even, trim",
+      "made_from": "136fa11f6b5db6d0bad123fb4bf7dde567d15f0c93e623e10fbf215f49583f12",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/reload.wav": "b303ae16a124f6d2674354a146ce61090369084c57bd78e4af4aee782bfa3178"
+      }
+    },
+    "saltpan/roar": {
+      "status": "placeholder",
+      "title": "monster_roar.wav",
+      "made": "",
+      "pack": "CC0 Deep Monster Roar",
+      "author": "trazzz123",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/cc0-deep-monster-roar",
+      "asset_id": "opengameart:cc0-deep-monster-roar:monster_roar.wav",
+      "origin": {
+        "mirror": "https://github.com/zuujis-cc0/opengameart-sound-effect-9",
+        "entry": "cc0-deep-monster-roar",
+        "files": [
+          "monster_roar.wav"
+        ]
+      },
+      "license_check": {
+        "checked": "https://raw.githubusercontent.com/zuujis-cc0/opengameart-sound-effect-9/HEAD/README.md",
+        "quote": "dedicated to the public domain under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).** Use",
+        "stated_by": "trazzz123 on OpenGameArt, as read by the mirror",
+        "date": "2026-12-25"
+      },
+      "changed": "0.1 s of silence cut from its start and 1.1 s from its end, made 1.7 times quieter",
+      "sound": "even, trim",
+      "made_from": "911f6cdf6d96c94611773fbd8db6dfc59693e76bd81300618dd63eb2975a7fbe",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/roar.wav": "f24678e3a14d12c8279fe548bd346066d67dc122f4b10266d17b3f78ff6f0de3"
+      }
+    },
+    "saltpan/shot": {
+      "status": "placeholder",
+      "title": "Single Pistol Gunshot 2",
+      "made": "",
+      "pack": "",
+      "author": "morganpurkis",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/371440/",
+      "asset_id": "fsd50k:371440",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/371440.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "morganpurkis, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.5 s from its end, made 2.9 times quieter",
+      "sound": "even, trim",
+      "made_from": "27c7c7af9d0b9ed4843989c469bc0cb91147de4f18d283287f43cf4bde98cae1",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/shot.wav": "1523fbcf9a2ee169ae1bcafd160250be1a25b9312dfc4d2adc324cfe241616b7"
+      }
+    },
+    "saltpan/step-1": {
+      "status": "placeholder",
+      "title": "dirt/gravel footstep 2",
+      "made": "",
+      "pack": "",
+      "author": "Yoyodaman234",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/166510/",
+      "asset_id": "fsd50k:166510",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/166510.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "Yoyodaman234, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.2 s from its end",
+      "sound": "even, trim",
+      "made_from": "0ff2e0ec3a6fba783dfc71678feeac3657d46bc84dd829dd545f4a086fd24f2c",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/step-1.wav": "047dc1339fb258fdf55d3a96d5c6e3170d211db3e894703353d27b8e63ca5f7d"
+      }
+    },
+    "saltpan/step-2": {
+      "status": "placeholder",
+      "title": "dirt/gravel footstep 3",
+      "made": "",
+      "pack": "",
+      "author": "Yoyodaman234",
+      "license": "CC0-1.0",
+      "source": "https://freesound.org/s/223154/",
+      "asset_id": "fsd50k:223154",
+      "origin": {
+        "dataset": "https://huggingface.co/datasets/Fhrozen/FSD50k",
+        "commit": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+        "file": "clips/dev/223154.wav"
+      },
+      "license_check": {
+        "checked": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/ccf1acaff12f3f4a4c10052dddafbb6d22152c9b/metadata/dev_clips_info_FSD50K.json",
+        "quote": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "stated_by": "Yoyodaman234, when uploading it to Freesound",
+        "date": "2026-12-25"
+      },
+      "changed": "0.0 s of silence cut from its start and 0.3 s from its end",
+      "sound": "even, trim",
+      "made_from": "ffab2553b43fc4f58731b66caf21831663fe94211670553adf991bd449044d99",
+      "why": "Dry recorded sounds for a realistic desert gunfight",
+      "kind": "audio",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/audio/step-2.wav": "f74851ae821c4ff786d1b6e27f4b60789ea4ea6ade591c6b2ee9ca6079461cd9"
+      }
+    },
+    "saltpan/ui-button": {
+      "status": "placeholder",
+      "title": "Metal Plate",
+      "made": "",
+      "pack": "",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/metal_plate",
+      "asset_id": "polyhaven:metal_plate",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "turned into jpg",
+      "picture_format": "jpg",
+      "made_from": "84e432d0495e471860fb411fdab3ca5fbe44ae38b674cd6ecd2797bb995ceae6",
+      "why": "Cracked dry mud for the salt pan; rusted sheet and tread plate for the bar",
+      "resolution": "1k",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/ui/ui-button/color.jpg": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+        "public/assets/options/saltpan/ui/ui-button/normal.jpg": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+        "public/assets/options/saltpan/ui/ui-button/roughness.jpg": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1",
+        "public/assets/options/saltpan/ui/ui-button/ao.jpg": "715f90d663af5366ff7839369161b6ad42786aed5f3fc1409ba20fa635aaeacd",
+        "public/assets/options/saltpan/ui/ui-button/height.jpg": "8f5fc87e847016525f46f607044604e3bae1b69eb7d6ac801f739a1ebcb78f80",
+        "public/assets/options/saltpan/ui/ui-button/metalness.jpg": "ad13cd09b12dd7b14efd3796f17d9be969644497620d9351cb7cafb450979b19"
+      }
+    },
+    "saltpan/ui-panel": {
+      "status": "placeholder",
+      "title": "Rusty Metal 02",
+      "made": "",
+      "pack": "",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/rusty_metal_02",
+      "asset_id": "polyhaven:rusty_metal_02",
+      "origin": {},
+      "license_check": {
+        "checked": "https://polyhaven.com/license",
+        "quote": "ll their work to Poly Haven. Our assets are all licensed as CC0 , which is effectively Public Domain even in jurisdictions",
+        "stated_by": "",
+        "date": "2026-12-25"
+      },
+      "changed": "turned into jpg",
+      "picture_format": "jpg",
+      "made_from": "e8ec576a27479015472bf146f283598dfbfbaf641660e8bd0aae74cb3b41267b",
+      "why": "Cracked dry mud for the salt pan; rusted sheet and tread plate for the bar",
+      "resolution": "1k",
+      "kind": "ui",
+      "added": "2026-12-25",
+      "files": {
+        "public/assets/options/saltpan/ui/ui-panel/color.jpg": "adaf094391518b6afe787a123942110aa88ef521c844f970b124420f5ed5d3d9",
+        "public/assets/options/saltpan/ui/ui-panel/normal.jpg": "995197a62cac6fbb000e6e6591a3330a3b77ef069c4ac58f505b586b9bdbd97b",
+        "public/assets/options/saltpan/ui/ui-panel/roughness.jpg": "178deb5896232f0498555676e55a3be1d6d197e2211d8d17cb8386a868bfd54a",
+        "public/assets/options/saltpan/ui/ui-panel/ao.jpg": "706691cbf624dd4591f1b66435efea48023f9bb04dd685110219cb4fe864d0f0",
+        "public/assets/options/saltpan/ui/ui-panel/height.jpg": "1e3ea9b808de5c194d2858777936e5e54163468ad4c8510787a3daac12956ed9"
+      }
+    }
+  },
+  "options": {
+    "saltpan": {
+      "look": "realistic",
+      "view": "3d",
+      "notes": "Realistic 3D, sun-scorched desert crossing after the collapse. Grim, dusty, tense. Tan, rust, bleached sky."
+    },
+    "gloop": {
+      "look": "lowpoly",
+      "view": "3d",
+      "notes": "Low-poly toy 3D, animal astronauts on a candy-colored alien colony. Silly, bright, bouncy. Purple ground, teal and orange plants."
+    },
+    "hollowmere": {
+      "look": "painted",
+      "view": "isometric",
+      "notes": "Pre-rendered 2D isometric sprites, 128x64 tiles, drawn without smoothing. Snowed-in cursed medieval village at night. Cold, gothic, sad."
+    }
+  },
+  "path_lists": {
+    "public/assets/options/saltpan/asset-paths.json": "2d596c8d7990542673f2de36162c09c31b37001e179620fa17e01e6cbff7fba0",
+    "public/assets/options/gloop/asset-paths.json": "1c876be5a24f73fc297c9606677315de0f6868a3fb4185e1c1b0f186c6d90cc2",
+    "public/assets/options/hollowmere/asset-paths.json": "7ca3f02550a8af7c486e56263a7bb71cd9a5de6f7f7226676d13660c8a6938a7"
+  }
+}

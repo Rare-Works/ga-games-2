@@ -1,0 +1,377 @@
+{
+ "bg1-1-sky": [
+  "backgrounds/bg1-1-sky.webp"
+ ],
+ "bg1-2-rocks": [
+  "backgrounds/bg1-2-rocks.webp"
+ ],
+ "bg1-3-clouds": [
+  "backgrounds/bg1-3-clouds.webp"
+ ],
+ "bg1-4-trees": [
+  "backgrounds/bg1-4-trees.webp"
+ ],
+ "bg1-5-cake": [
+  "backgrounds/bg1-5-cake.webp"
+ ],
+ "bg2-1-sky": [
+  "backgrounds/bg2-1-sky.webp"
+ ],
+ "bg2-2-stars": [
+  "backgrounds/bg2-2-stars.webp"
+ ],
+ "bg2-3-stars": [
+  "backgrounds/bg2-3-stars.webp"
+ ],
+ "bg2-4-castle": [
+  "backgrounds/bg2-4-castle.webp"
+ ],
+ "bg2-5-path": [
+  "backgrounds/bg2-5-path.webp"
+ ],
+ "bg2-6-clouds": [
+  "backgrounds/bg2-6-clouds.webp"
+ ],
+ "bg2-7-clouds": [
+  "backgrounds/bg2-7-clouds.webp"
+ ],
+ "bg2-8-clouds": [
+  "backgrounds/bg2-8-clouds.webp"
+ ],
+ "boss": [
+  "sprites/boss.webp"
+ ],
+ "checkpoint": [
+  "sprites/checkpoint.webp"
+ ],
+ "crumble": [
+  "sprites/crumble.webp"
+ ],
+ "dust-land": [
+  "effects/dust-land.webp"
+ ],
+ "flyer": [
+  "sprites/flyer.webp"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "gem": [
+  "sprites/gem.webp"
+ ],
+ "goal": [
+  "sprites/goal.webp"
+ ],
+ "ground-1": [
+  "backgrounds/ground-1.webp"
+ ],
+ "ground-2": [
+  "backgrounds/ground-2.webp"
+ ],
+ "heart": [
+  "ui/heart.webp"
+ ],
+ "hero-air-000": [
+  "sprites/hero-air-000.webp"
+ ],
+ "hero-air-001": [
+  "sprites/hero-air-001.webp"
+ ],
+ "hero-air-002": [
+  "sprites/hero-air-002.webp"
+ ],
+ "hero-air-003": [
+  "sprites/hero-air-003.webp"
+ ],
+ "hero-air-004": [
+  "sprites/hero-air-004.webp"
+ ],
+ "hero-air-005": [
+  "sprites/hero-air-005.webp"
+ ],
+ "hero-fall-000": [
+  "sprites/hero-fall-000.webp"
+ ],
+ "hero-fall-001": [
+  "sprites/hero-fall-001.webp"
+ ],
+ "hero-fall-002": [
+  "sprites/hero-fall-002.webp"
+ ],
+ "hero-fall-003": [
+  "sprites/hero-fall-003.webp"
+ ],
+ "hero-fall-004": [
+  "sprites/hero-fall-004.webp"
+ ],
+ "hero-fall-005": [
+  "sprites/hero-fall-005.webp"
+ ],
+ "hero-hurt-000": [
+  "sprites/hero-hurt-000.webp"
+ ],
+ "hero-hurt-001": [
+  "sprites/hero-hurt-001.webp"
+ ],
+ "hero-hurt-002": [
+  "sprites/hero-hurt-002.webp"
+ ],
+ "hero-hurt-003": [
+  "sprites/hero-hurt-003.webp"
+ ],
+ "hero-hurt-004": [
+  "sprites/hero-hurt-004.webp"
+ ],
+ "hero-hurt-005": [
+  "sprites/hero-hurt-005.webp"
+ ],
+ "hero-hurt-006": [
+  "sprites/hero-hurt-006.webp"
+ ],
+ "hero-hurt-007": [
+  "sprites/hero-hurt-007.webp"
+ ],
+ "hero-hurt-008": [
+  "sprites/hero-hurt-008.webp"
+ ],
+ "hero-hurt-009": [
+  "sprites/hero-hurt-009.webp"
+ ],
+ "hero-hurt-010": [
+  "sprites/hero-hurt-010.webp"
+ ],
+ "hero-hurt-011": [
+  "sprites/hero-hurt-011.webp"
+ ],
+ "hero-idle-000": [
+  "sprites/hero-idle-000.webp"
+ ],
+ "hero-idle-001": [
+  "sprites/hero-idle-001.webp"
+ ],
+ "hero-idle-002": [
+  "sprites/hero-idle-002.webp"
+ ],
+ "hero-idle-003": [
+  "sprites/hero-idle-003.webp"
+ ],
+ "hero-idle-004": [
+  "sprites/hero-idle-004.webp"
+ ],
+ "hero-idle-005": [
+  "sprites/hero-idle-005.webp"
+ ],
+ "hero-idle-006": [
+  "sprites/hero-idle-006.webp"
+ ],
+ "hero-idle-007": [
+  "sprites/hero-idle-007.webp"
+ ],
+ "hero-idle-008": [
+  "sprites/hero-idle-008.webp"
+ ],
+ "hero-idle-009": [
+  "sprites/hero-idle-009.webp"
+ ],
+ "hero-idle-010": [
+  "sprites/hero-idle-010.webp"
+ ],
+ "hero-idle-011": [
+  "sprites/hero-idle-011.webp"
+ ],
+ "hero-idle-012": [
+  "sprites/hero-idle-012.webp"
+ ],
+ "hero-idle-013": [
+  "sprites/hero-idle-013.webp"
+ ],
+ "hero-idle-014": [
+  "sprites/hero-idle-014.webp"
+ ],
+ "hero-idle-015": [
+  "sprites/hero-idle-015.webp"
+ ],
+ "hero-idle-016": [
+  "sprites/hero-idle-016.webp"
+ ],
+ "hero-idle-017": [
+  "sprites/hero-idle-017.webp"
+ ],
+ "hero-jump-000": [
+  "sprites/hero-jump-000.webp"
+ ],
+ "hero-jump-001": [
+  "sprites/hero-jump-001.webp"
+ ],
+ "hero-jump-002": [
+  "sprites/hero-jump-002.webp"
+ ],
+ "hero-jump-003": [
+  "sprites/hero-jump-003.webp"
+ ],
+ "hero-jump-004": [
+  "sprites/hero-jump-004.webp"
+ ],
+ "hero-jump-005": [
+  "sprites/hero-jump-005.webp"
+ ],
+ "hero-run-000": [
+  "sprites/hero-run-000.webp"
+ ],
+ "hero-run-001": [
+  "sprites/hero-run-001.webp"
+ ],
+ "hero-run-002": [
+  "sprites/hero-run-002.webp"
+ ],
+ "hero-run-003": [
+  "sprites/hero-run-003.webp"
+ ],
+ "hero-run-004": [
+  "sprites/hero-run-004.webp"
+ ],
+ "hero-run-005": [
+  "sprites/hero-run-005.webp"
+ ],
+ "hero-run-006": [
+  "sprites/hero-run-006.webp"
+ ],
+ "hero-run-007": [
+  "sprites/hero-run-007.webp"
+ ],
+ "hero-run-008": [
+  "sprites/hero-run-008.webp"
+ ],
+ "hero-run-009": [
+  "sprites/hero-run-009.webp"
+ ],
+ "hero-run-010": [
+  "sprites/hero-run-010.webp"
+ ],
+ "hero-run-011": [
+  "sprites/hero-run-011.webp"
+ ],
+ "ladder": [
+  "sprites/ladder.webp"
+ ],
+ "music-1": [
+  "audio/music-1.mp3"
+ ],
+ "music-2": [
+  "audio/music-2.mp3"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "platform": [
+  "sprites/platform.webp"
+ ],
+ "poof": [
+  "effects/poof.webp"
+ ],
+ "power-jump": [
+  "sprites/power-jump.webp"
+ ],
+ "power-shield": [
+  "sprites/power-shield.webp"
+ ],
+ "prop-bush": [
+  "sprites/prop-bush.webp"
+ ],
+ "prop-castle": [
+  "sprites/prop-castle.webp"
+ ],
+ "prop-cotton": [
+  "sprites/prop-cotton.webp"
+ ],
+ "prop-fence": [
+  "sprites/prop-fence.webp"
+ ],
+ "prop-house": [
+  "sprites/prop-house.webp"
+ ],
+ "prop-lamp": [
+  "sprites/prop-lamp.webp"
+ ],
+ "prop-lolly": [
+  "sprites/prop-lolly.webp"
+ ],
+ "prop-pine": [
+  "sprites/prop-pine.webp"
+ ],
+ "prop-shroom": [
+  "sprites/prop-shroom.webp"
+ ],
+ "secret": [
+  "sprites/secret.webp"
+ ],
+ "sfx-boss-die": [
+  "audio/sfx-boss-die.wav"
+ ],
+ "sfx-boss-hit": [
+  "audio/sfx-boss-hit.wav"
+ ],
+ "sfx-checkpoint": [
+  "audio/sfx-checkpoint.wav"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.wav"
+ ],
+ "sfx-crumble": [
+  "audio/sfx-crumble.wav"
+ ],
+ "sfx-djump": [
+  "audio/sfx-djump.wav"
+ ],
+ "sfx-goal": [
+  "audio/sfx-goal.wav"
+ ],
+ "sfx-hurt": [
+  "audio/sfx-hurt.wav"
+ ],
+ "sfx-jump": [
+  "audio/sfx-jump.wav"
+ ],
+ "sfx-land": [
+  "audio/sfx-land.wav"
+ ],
+ "sfx-power": [
+  "audio/sfx-power.wav"
+ ],
+ "sfx-shoot": [
+  "audio/sfx-shoot.wav"
+ ],
+ "sfx-slam": [
+  "audio/sfx-slam.wav"
+ ],
+ "sfx-spring": [
+  "audio/sfx-spring.wav"
+ ],
+ "sfx-stomp": [
+  "audio/sfx-stomp.wav"
+ ],
+ "shooter": [
+  "sprites/shooter.webp"
+ ],
+ "shot": [
+  "sprites/shot.webp"
+ ],
+ "sign": [
+  "sprites/sign.webp"
+ ],
+ "spikes": [
+  "sprites/spikes.webp"
+ ],
+ "spring": [
+  "sprites/spring.webp"
+ ],
+ "star": [
+  "ui/star.webp"
+ ],
+ "thin": [
+  "sprites/thin.webp"
+ ],
+ "walker": [
+  "sprites/walker.webp"
+ ]
+}

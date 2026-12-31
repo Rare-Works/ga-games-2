@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><script>{const l=new URLSearchParams(location.search).get('look');if(["manor","station","ward"].includes(l))try{localStorage.setItem("last-lamp-look",l)}catch{}}</script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Lamp</title>
+<link rel="icon" href="assets/options/manor/ui/sym-1.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="place"></div>
+  <div id="looks" role="group" aria-label="Look"></div>
+  <div id="state"><div id="health"></div><div id="rounds"></div></div>
+  <div id="prompt"></div>
+  <div id="struggle"><span>Shake it off</span><i><b></b></i><span>tap E or Space</span></div>
+</div>
+<div id="panel" hidden></div>
+<div id="cover"><p></p></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

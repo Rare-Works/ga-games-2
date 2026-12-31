@@ -1,0 +1,314 @@
+{
+ "apple": [
+  "models/apple.glb"
+ ],
+ "bolt": [
+  "models/bolt.glb"
+ ],
+ "btn-green": [
+  "ui/btn-green.png"
+ ],
+ "cactus": [
+  "models/cactus.glb"
+ ],
+ "cage": [
+  "models/cage.glb"
+ ],
+ "card-blue": [
+  "ui/card-blue.png"
+ ],
+ "card-grey": [
+  "ui/card-grey.png"
+ ],
+ "card-yellow": [
+  "ui/card-yellow.png"
+ ],
+ "dino-ankylosaurus": [
+  "models/dino-ankylosaurus.glb"
+ ],
+ "dino-carnotaurus": [
+  "models/dino-carnotaurus.glb"
+ ],
+ "dino-oviraptor": [
+  "models/dino-oviraptor.glb"
+ ],
+ "dino-pachycephalosaurus": [
+  "models/dino-pachycephalosaurus.glb"
+ ],
+ "dino-plesiosaurus": [
+  "models/dino-plesiosaurus.glb"
+ ],
+ "dino-pterodactylus": [
+  "models/dino-pterodactylus.glb"
+ ],
+ "dino-spinosaurus": [
+  "models/dino-spinosaurus.glb"
+ ],
+ "dino-stegosaurus": [
+  "models/dino-stegosaurus.glb"
+ ],
+ "dino-trex": [
+  "models/dino-trex.glb"
+ ],
+ "dino-triceratops": [
+  "models/dino-triceratops.glb"
+ ],
+ "dish": [
+  "models/dish.glb"
+ ],
+ "egg": [
+  "models/egg.glb"
+ ],
+ "flower": [
+  "models/flower.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fx-bam": [
+  "effects/fx-bam.webp"
+ ],
+ "fx-bonk": [
+  "effects/fx-bonk.webp"
+ ],
+ "fx-confetti": [
+  "effects/fx-confetti.webp"
+ ],
+ "fx-dizzy": [
+  "effects/fx-dizzy.webp"
+ ],
+ "fx-hearts": [
+  "effects/fx-hearts.webp"
+ ],
+ "fx-music": [
+  "effects/fx-music.webp"
+ ],
+ "fx-poof": [
+  "effects/fx-poof.webp"
+ ],
+ "fx-pow": [
+  "effects/fx-pow.webp"
+ ],
+ "fx-sleep": [
+  "effects/fx-sleep.webp"
+ ],
+ "gear": [
+  "models/gear.glb"
+ ],
+ "generator": [
+  "models/generator.glb"
+ ],
+ "ground-base": [
+  "textures/ground-base.jpg"
+ ],
+ "ground-desert": [
+  "textures/ground-desert.jpg"
+ ],
+ "ground-ice": [
+  "textures/ground-ice.jpg"
+ ],
+ "ground-jungle": [
+  "textures/ground-jungle.jpg"
+ ],
+ "ground-meadow": [
+  "textures/ground-meadow.jpg"
+ ],
+ "heart3d": [
+  "models/heart3d.glb"
+ ],
+ "icon-again": [
+  "ui/icon-again.png"
+ ],
+ "icon-back": [
+  "ui/icon-back.png"
+ ],
+ "icon-home": [
+  "ui/icon-home.png"
+ ],
+ "icon-info": [
+  "ui/icon-info.png"
+ ],
+ "icon-lock": [
+  "ui/icon-lock.png"
+ ],
+ "icon-next": [
+  "ui/icon-next.png"
+ ],
+ "icon-pause": [
+  "ui/icon-pause.png"
+ ],
+ "icon-play": [
+  "ui/icon-play.png"
+ ],
+ "icon-sound-off": [
+  "ui/icon-sound-off.png"
+ ],
+ "icon-sound-on": [
+  "ui/icon-sound-on.png"
+ ],
+ "jingle-final": [
+  "audio/jingle-final.mp3"
+ ],
+ "jingle-nap": [
+  "audio/jingle-nap.mp3"
+ ],
+ "jingle-win": [
+  "audio/jingle-win.mp3"
+ ],
+ "mushrooms": [
+  "models/mushrooms.glb"
+ ],
+ "music-boss": [
+  "audio/music-boss.mp3"
+ ],
+ "music-play": [
+  "audio/music-play.mp3"
+ ],
+ "music-title": [
+  "audio/music-title.mp3"
+ ],
+ "palm-a": [
+  "models/palm-a.glb"
+ ],
+ "palm-b": [
+  "models/palm-b.glb"
+ ],
+ "roar-big": [
+  "audio/roar-big.mp3"
+ ],
+ "roar-horn": [
+  "audio/roar-horn.mp3"
+ ],
+ "roar-trumpet": [
+  "audio/roar-trumpet.mp3"
+ ],
+ "robot-boss": [
+  "models/robot-boss.glb"
+ ],
+ "robot-cat": [
+  "models/robot-cat.glb"
+ ],
+ "robot-tintoy": [
+  "models/robot-tintoy.glb"
+ ],
+ "robot-tread": [
+  "models/robot-tread.glb"
+ ],
+ "robot-weld": [
+  "models/robot-weld.glb"
+ ],
+ "rock-a": [
+  "models/rock-a.glb"
+ ],
+ "rock-b": [
+  "models/rock-b.glb"
+ ],
+ "rocket-top": [
+  "models/rocket-top.glb"
+ ],
+ "round-blue": [
+  "ui/round-blue.png"
+ ],
+ "round-grey": [
+  "ui/round-grey.png"
+ ],
+ "round-red": [
+  "ui/round-red.png"
+ ],
+ "round-yellow": [
+  "ui/round-yellow.png"
+ ],
+ "sea-lava": [
+  "textures/sea-lava.jpg"
+ ],
+ "sea-water": [
+  "textures/sea-water.jpg"
+ ],
+ "sfx-boing": [
+  "audio/sfx-boing.mp3"
+ ],
+ "sfx-bolt": [
+  "audio/sfx-bolt.mp3"
+ ],
+ "sfx-bonk-1": [
+  "audio/sfx-bonk-1.mp3"
+ ],
+ "sfx-bonk-2": [
+  "audio/sfx-bonk-2.mp3"
+ ],
+ "sfx-button": [
+  "audio/sfx-button.mp3"
+ ],
+ "sfx-confetti": [
+  "audio/sfx-confetti.mp3"
+ ],
+ "sfx-egg": [
+  "audio/sfx-egg.mp3"
+ ],
+ "sfx-munch": [
+  "audio/sfx-munch.mp3"
+ ],
+ "sfx-ouch": [
+  "audio/sfx-ouch.mp3"
+ ],
+ "sfx-poof": [
+  "audio/sfx-poof.mp3"
+ ],
+ "sfx-pop": [
+  "audio/sfx-pop.mp3"
+ ],
+ "sfx-ready": [
+  "audio/sfx-ready.mp3"
+ ],
+ "sfx-robot-happy": [
+  "audio/sfx-robot-happy.mp3"
+ ],
+ "sfx-robot-off": [
+  "audio/sfx-robot-off.mp3"
+ ],
+ "sfx-robot-see": [
+  "audio/sfx-robot-see.mp3"
+ ],
+ "sfx-robot-throw": [
+  "audio/sfx-robot-throw.mp3"
+ ],
+ "sfx-star": [
+  "audio/sfx-star.mp3"
+ ],
+ "sfx-stomp": [
+  "audio/sfx-stomp.mp3"
+ ],
+ "sfx-swing": [
+  "audio/sfx-swing.mp3"
+ ],
+ "sfx-yay": [
+  "audio/sfx-yay.mp3"
+ ],
+ "snowman": [
+  "models/snowman.glb"
+ ],
+ "star-empty": [
+  "ui/star-empty.png"
+ ],
+ "star-full": [
+  "ui/star-full.png"
+ ],
+ "tank": [
+  "models/tank.glb"
+ ],
+ "tree-high": [
+  "models/tree-high.glb"
+ ],
+ "tree-low": [
+  "models/tree-low.glb"
+ ],
+ "tree-snow": [
+  "models/tree-snow.glb"
+ ],
+ "volcano": [
+  "models/volcano.glb"
+ ],
+ "watermelon": [
+  "models/watermelon.glb"
+ ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Town</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/" } }</script>
+</head>
+<body data-look="spirit">
+<div id="stage"><canvas id="c-spirit"></canvas><canvas id="c-village"></canvas><canvas id="c-colony"></canvas><canvas id="over"></canvas></div>
+
+<header id="top">
+  <div id="name" class="panel"><b id="town"></b><span id="rank"></span></div>
+  <div id="res" class="panel"></div>
+  <div id="time" class="panel"><div id="clock"><i id="dial"></i><span id="day"></span></div>
+    <button data-speed="0" title="Pause (Space)" aria-label="Pause"><svg viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></button><button data-speed="1" title="Normal speed (1)" aria-label="Normal speed"><svg viewBox="0 0 16 16"><path d="M4 2l9 6-9 6z"/></svg></button><button data-speed="3" title="Fast (2)" aria-label="Fast"><svg viewBox="0 0 16 16"><path d="M1 2l7 6-7 6zM8 2l7 6-7 6z"/></svg></button><button data-speed="8" title="Very fast (3)" aria-label="Very fast"><svg viewBox="0 0 16 16"><path d="M0 3l5 5-5 5zM5 3l5 5-5 5zM10 3l5 5-5 5z"/></svg></button></div>
+</header>
+
+<aside id="side">
+  <section id="goals" class="panel"><h2>Your goal</h2><ul id="goallist"></ul><p id="hint"></p></section>
+  <section id="pick" class="panel" hidden></section>
+</aside>
+<div id="menu" class="panel"><button id="looks" title="Switch the look (L)">Look</button><button id="bmusic" title="Music on or off">Music</button><button id="bfx" title="Sounds on or off (M)">Sounds</button><button id="bhelp" title="Help and credits (H)">Help</button></div>
+
+<div id="toasts" aria-live="polite"></div>
+<footer id="bottom"><div id="card" class="panel" hidden></div><nav id="palette" class="panel"></nav></footer>
+
+<div id="cover"><div class="panel sheet" id="sheet"></div></div>
+<div id="tip" class="panel" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

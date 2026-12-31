@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Oops, Kitty!</title>
+<link rel="icon" href="public/assets/ui/ic-paw.svg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./three/build/three.module.js", "three/addons/": "./three/examples/jsm/", "meshoptimizer/simplifier": "./meshoptimizer/meshopt_simplifier.js" } }</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="stick" hidden><b></b></div>
+
+<div id="hud" hidden>
+  <div id="hearts" role="img"></div>
+  <div id="score"><i class="icon" data-icon="paw"></i><div class="track"><div id="bar"></div></div><span id="count"></span></div>
+  <div class="corner">
+    <button class="round sound"><i class="icon on" data-icon="sound"></i><i class="icon mute" data-icon="mute"></i></button>
+    <button class="round" id="pause" aria-label="Pause"><i class="icon" data-icon="pause"></i></button>
+  </div>
+  <button id="act" aria-label="Jump or paw"><i class="icon up" data-icon="up"></i><i class="icon hit" data-icon="paw"></i></button>
+</div>
+
+<section class="screen" id="loading">
+  <div class="card"><h2 id="load-text">Waking up the cat...</h2><div class="track big"><div id="load-bar"></div></div></div>
+</section>
+
+<section class="screen" id="home" hidden>
+  <div class="side">
+    <h1>Oops,<br>Kitty!</h1>
+    <p>Knock it all down!</p>
+    <div id="levels">
+      <button class="main"><b>1</b><span class="stars"></span></button>
+      <button><b>2</b><span class="stars"></span></button>
+      <button><b>3</b><span class="stars"></span></button>
+    </div>
+    <div class="row small">
+      <button class="round sound"><i class="icon on" data-icon="sound"></i><i class="icon mute" data-icon="mute"></i></button>
+      <button class="plain" id="credits-open">Credits</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen dim" id="paused" hidden>
+  <div class="card">
+    <h2>Pause</h2>
+    <div class="how">
+      <div><span class="keys"><kbd><i class="icon" data-icon="up"></i></kbd><kbd><i class="icon" data-icon="up"></i></kbd><kbd><i class="icon" data-icon="up"></i></kbd><kbd><i class="icon" data-icon="up"></i></kbd></span>Run</div>
+      <div><span class="keys"><kbd class="space">Space</kbd></span>Jump and paw</div>
+    </div>
+    <div class="row">
+      <button class="big main" id="resume"><i class="icon" data-icon="play"></i>Play</button>
+      <button class="big again"><i class="icon" data-icon="again"></i>Again</button>
+      <button class="big home"><i class="icon" data-icon="home"></i>Home</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen low" id="win" hidden>
+  <div class="card">
+    <h2 id="win-title">You did it!</h2>
+    <div id="win-stars" class="stars"></div>
+    <div class="row">
+      <button class="big main" id="next"><i class="icon" data-icon="play"></i>Next</button>
+      <button class="big main again"><i class="icon" data-icon="again"></i>Again</button>
+      <button class="big home"><i class="icon" data-icon="home"></i>Home</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen low" id="lose" hidden>
+  <div class="card">
+    <h2>Nap time!</h2>
+    <p>So many cuddles. Ready for more?</p>
+    <div class="row">
+      <button class="big main again"><i class="icon" data-icon="again"></i>Try again</button>
+      <button class="big home"><i class="icon" data-icon="home"></i>Home</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen dim" id="credits" hidden>
+  <div class="card text">
+    <h2>Credits</h2>
+    <p>Cat, grandma, furniture and things: Grab3D (CC0)</p>
+    <p>Floor: Free Game 3D Assets (CC0). Letters: Free Cheese by GGBotNet (CC0)</p>
+    <p>Music and chimes: Ant Games (CC0). Sounds: tuberatanka, Kerzoven, kikuchiyo, Artmasterrich, 0f9ran, Reitanna, kingsrow, Simone Piervergili (CC0)</p>
+    <p>Icons: "Font Awesome 5 Solid" by Dave Gandy, github.com/FortAwesome/Font-Awesome, CC BY 4.0: creativecommons.org/licenses/by/4.0. Colors changed.</p>
+    <div class="row"><button class="big main" id="credits-close"><i class="icon" data-icon="home"></i>Back</button></div>
+  </div>
+</section>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+@font-face { font-family: look-saltpan; src: url(public/assets/options/saltpan/fonts/font.otf); }
+@font-face { font-family: look-gloop; src: url(public/assets/options/gloop/fonts/font.otf); }
+@font-face { font-family: look-hollowmere; src: url(public/assets/options/hollowmere/fonts/font.otf); }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; }
+body { display: grid; grid-template-rows: minmax(0, 1fr) auto; background: #000; font: 16px/1.3 var(--font); color: var(--text); user-select: none; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+button:disabled { cursor: default; opacity: .45; }
+button:focus-visible { outline: 2px solid var(--hot); outline-offset: 2px; }
+#stage { position: relative; min-height: 0; overflow: hidden; }
+#scene, #scene canvas, #top { position: absolute; inset: 0; width: 100%; height: 100%; }
+#top { touch-action: none; }
+header { position: absolute; inset: 0 0 auto; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: flex-end; padding: 10px 14px; pointer-events: none; z-index: 3; }
+header nav { display: flex; gap: 6px; pointer-events: auto; }
+#place { margin-right: auto; text-shadow: 0 2px 4px #000a; } #place b { display: block; font-size: 24px; line-height: 1.25; font-weight: 400; white-space: nowrap; } #place span { font-size: 14px; }
+header button { background: var(--chip); padding: 6px 10px; font-size: clamp(12px, 1.25vw, 14px); border-radius: var(--round); }
+header button:hover, #looks button[aria-pressed=true] { background: var(--hot); color: var(--hotText); }
+#turn { position: absolute; left: 50%; bottom: 12px; translate: -50% 0; font-size: 20px; padding: 4px 16px; background: var(--chip); border-radius: var(--round); pointer-events: none; } #turn:empty { display: none; } #turn:not(.mine) { color: var(--foe); }
+#wait { position: absolute; left: 50%; top: 45%; translate: -50%; padding: 10px 22px; background: #000c; color: #fff; font-size: 20px; }
+
+#bar { display: grid; gap: 12px; align-items: stretch; height: 176px; padding: 14px 18px; position: relative; }
+#log { grid-area: log; overflow-y: auto; padding: 8px 12px; font-size: 15px; user-select: text; background: var(--well); color: var(--logText); border-radius: var(--round); scrollbar-width: thin; } #log p + p { margin-top: 3px; } #log small { opacity: .75; } #log b { font-weight: 400; color: var(--logHot); } #log .foe { color: var(--foe); } #log .me { color: var(--mine); }
+#state { grid-area: state; display: flex; flex-direction: column; justify-content: center; gap: 8px; } #state span { font-size: 14px; } #hp { float: right; font-weight: 400; font-size: 18px; line-height: 1; }
+.hp i { display: block; height: 14px; margin-top: 4px; background: var(--well); border-radius: var(--round); overflow: hidden; } #hpFill { display: block; height: 100%; background: var(--hp); transition: width .3s; } #hpFill.low { background: var(--foe); }
+#ap { display: flex; gap: 4px; margin-top: 4px; } #ap i { flex: 1; height: 13px; background: var(--well); border-radius: var(--lamp); } #ap i.on { background: var(--ap); box-shadow: var(--apGlow, none); } #cond { font-size: 14px; min-height: 18px; }
+#weapon { grid-area: weapon; display: flex; align-items: center; gap: 12px; padding: 10px 14px; text-align: left; } #weapon img { width: 72px; height: 72px; filter: var(--icon); } #weapon span { flex: 1; min-width: 0; } #weapon b, #weapon small, #weapon em { display: block; font-weight: 400; font-style: normal; } #weapon b { font-size: 18px; line-height: 1.1; } #weapon small { font-size: 13px; line-height: 1.15; margin: 4px 0; } #weapon em { font-size: 16px; color: var(--costText, var(--hot)); }
+#acts { grid-area: acts; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } #acts button { font-size: clamp(13px, 1.28vw, 17px); min-width: 0; padding-inline: 2px; display: flex; align-items: center; justify-content: center; gap: clamp(3px, .5vw, 8px); white-space: nowrap; } #acts img { width: clamp(20px, 2vw, 28px); height: clamp(20px, 2vw, 28px); filter: var(--icon); }
+
+#card, #aim { position: absolute; inset: 0; margin: auto; height: fit-content; max-height: calc(100% - 16px); overflow: auto; scrollbar-width: thin; padding: 24px 32px; z-index: 2; }
+#card { width: min(600px, calc(100% - 24px)); top: 50px; max-height: calc(100% - 66px); line-height: 1.25; } #card h1 { font-size: 42px; line-height: 1; font-weight: 400; margin-bottom: 10px; } #card h2, #aim h2 { font-size: 26px; font-weight: 400; margin-bottom: 8px; } #card p { margin: 8px 0; } #card ul { padding-left: 20px; } #card li { margin: 4px 0; } .hint { font-size: 14px; } .row { margin-top: 14px; } .row button, #aimClose { padding: 10px 26px; font-size: 19px; }
+.credits { height: min(240px, 26vh); overflow: auto; background: var(--well); color: var(--logText); padding: 8px 14px; font: 14px/1.35 system-ui, sans-serif; user-select: text; } .credits p { margin: 0 0 7px !important; overflow-wrap: anywhere; } .credits a { color: inherit; }
+#aim { width: min(560px, calc(100% - 24px)); text-align: center; padding: 16px 22px; } #aim .body { display: grid; grid-template-columns: 1fr minmax(0, 170px) 1fr; gap: 10px; align-items: center; } #aim .body img { width: 100%; max-height: 210px; object-fit: contain; } .side { display: grid; gap: 7px; } .side button { display: flex; justify-content: space-between; padding: 8px 12px; background: var(--well); color: var(--logText); border-radius: var(--round); } .side button:hover:not(:disabled) { background: var(--hot); color: var(--hotText); } .side b { font-weight: 400; } #aim p { margin: 8px 0; }
+
+/* Saltpan: a dented steel plate, left to right: log, body, gun, switches */
+[data-look=saltpan] { --font: look-saltpan, monospace; --text: #f3dfbd; --hot: #ffb648; --hotText: #2a1608; --foe: #ff8a5c; --mine: #ffd68a; --chip: #1c120cd9; --round: 2px; --lamp: 7px; --well: #140d08e0; --logText: #e8cf9f; --logHot: #ffd27a; --hp: #b9542c; --ap: #ffc04a; --apGlow: 0 0 7px #ff9d2e; --icon: sepia(1) saturate(1.6) brightness(.95); }
+[data-look=saltpan] #bar { grid-template: "log state weapon acts" minmax(0, 1fr) / minmax(180px, 1.5fr) minmax(150px, .8fr) minmax(230px, 1fr) minmax(210px, .9fr); }
+[data-look=saltpan] :is(#bar, #card, #aim) { background: linear-gradient(#0007, #0009), url(public/assets/options/saltpan/ui/ui-panel/color.jpg) 0 0/420px; border: 3px solid #4d3423; box-shadow: inset 0 0 0 2px #0008, inset 0 2px 0 4px #ffcf9026, 0 0 24px #000a; }
+[data-look=saltpan] #bar { border-width: 4px 0 0; }
+[data-look=saltpan] :is(#weapon, #acts button, .row button, #aimClose) { background: linear-gradient(#0003, #0007), url(public/assets/options/saltpan/ui/ui-button/color.jpg) center/260px; border: 2px solid; border-color: #c9b08a88 #2a1a10 #1b100a #b0967088; text-shadow: 0 1px 2px #000; }
+[data-look=saltpan] :is(#weapon, #acts button, .row button, #aimClose):is(:hover:not(:disabled), [aria-pressed=true]) { border-color: #ffb648; color: #ffd68a; }
+
+/* Gloop: a fat rounded toy console, weapon in the middle, log on the right */
+[data-look=gloop] { --font: look-gloop, system-ui; --text: #fff; --hot: #ffe14d; --hotText: #3a1a66; --foe: #ff7fb8; --mine: #7dffd0; --chip: #3a1a66e0; --round: 14px; --lamp: 5px; --well: #2b1254; --logText: #fff; --logHot: #ffe14d; --hp: #ff5fa2; --ap: #17b98c; --icon: brightness(0) invert(.2) sepia(1) hue-rotate(240deg) saturate(2); --costText: #b01e68; --btnText: #3a1a4a; }
+[data-look=gloop] #bar { grid-template: "state weapon acts log" minmax(0, 1fr) / minmax(150px, .8fr) minmax(230px, 1fr) minmax(220px, .9fr) minmax(180px, 1.5fr); background: #6a3cb8; padding: 0 6px; }
+[data-look=gloop] :is(#bar, #card, #aim) { color: #3a1a4a; border: 24px solid transparent; border-image: url(public/assets/options/gloop/ui/ui-panel.png) 40 fill / 32px; }
+[data-look=gloop] :is(#card, #aim) { padding: 6px 14px; }
+[data-look=gloop] #bar { height: 190px; }
+[data-look=gloop] :is(#weapon, #acts button, .row button, #aimClose) { border: 16px solid transparent; border-image: url(public/assets/options/gloop/ui/ui-button.png) 26 fill / 20px; padding: 0 6px; color: var(--btnText); }
+[data-look=gloop] :is(#weapon, #acts button, .row button, #aimClose):is(:hover:not(:disabled), [aria-pressed=true]) { filter: brightness(1.12) saturate(1.5) hue-rotate(-25deg); }
+
+/* Hollowmere: iron-bound parchment, fighter in the middle */
+[data-look=hollowmere] { --btnText: #dfe5ee; --costText: #a8bfe2; --font: look-hollowmere, serif; --text: #dfe5ee; --hot: #a8bfe2; --hotText: #141a28; --foe: #8f1f1a; --mine: #1f3f6e; --chip: #121826e0; --round: 0; --lamp: 0; --well: #0002; --logText: #241a10; --logHot: #000; --hp: #8f2a24; --ap: #33558c; --icon: none; }
+[data-look=hollowmere] #turn:not(.mine) { color: #f0988e; }
+[data-look=hollowmere] #bar { grid-template: "log weapon state acts" minmax(0, 1fr) / minmax(180px, 1.5fr) minmax(230px, 1fr) minmax(150px, .8fr) minmax(210px, .9fr); }
+[data-look=hollowmere] :is(#bar, #card, #aim) { color: #241a10; background: none; border: 26px solid transparent; border-image: url(public/assets/options/hollowmere/ui/ui-panel.png) 60 fill / 34px; }
+[data-look=hollowmere] #bar { height: 190px; padding: 0 4px; background: #11151f; } [data-look=hollowmere] :is(#card, #aim) { padding: 8px 16px; }
+[data-look=hollowmere] :is(#ap i:not(.on), .hp i) { box-shadow: inset 0 0 0 1px #241a1088; }
+[data-look=hollowmere] :is(#weapon, #acts button, .row button, #aimClose) { border: 14px solid transparent; border-image: url(public/assets/options/hollowmere/ui/ui-button.png) 24 fill / 20px; padding: 0 6px; color: var(--btnText); }
+[data-look=hollowmere] :is(#weapon, #acts button, .row button, #aimClose):is(:hover:not(:disabled), [aria-pressed=true]) { filter: brightness(1.35); }
+
+@media (max-width: 900px) { #bar { height: 300px !important; grid-template: "log log" 1fr "state weapon" 92px "acts acts" 58px / 1fr 1.3fr !important; } #acts { grid-template-columns: repeat(4, 1fr); gap: 4px; } #acts button { font-size: 13px; } #acts img { display: none; } #weapon img { width: 48px; height: 48px; } #cond { display: none; } #place b { font-size: 20px; } header button { font-size: 12px; padding: 5px 8px; } }
+[data-look=saltpan] #scene::after { content: ''; position: absolute; inset: 0; background: radial-gradient(120% 110% at 50% 45%, #0000 45%, #3a1605a8); pointer-events: none; }
+[data-look=saltpan] #tools button { padding: 5px 8px; font-size: 12px; }
+#aimBtn[aria-pressed=true] { outline: 3px solid var(--press, var(--hot)); outline-offset: -4px; }
+[data-look=gloop] { --press: #e0287e; }
+[data-look=gloop] #aimBtn { outline-offset: -2px; }
+[data-look=saltpan] #card { font-size: 15px; } [data-look=saltpan] #card h1 { font-size: 36px; }
+@media (max-width: 1250px) { [data-look=saltpan] #looks button { padding: 5px 8px; font-size: 12px; } [data-look=saltpan] #place b { font-size: 19px; } [data-look=saltpan] header { gap: 6px 8px; } }
+#log, #card, #aim, .credits { scrollbar-color: color-mix(in srgb, currentColor 55%, transparent) transparent; }
+.side button { gap: 10px; white-space: nowrap; } [data-look=saltpan] .side button { font-size: 14px; }

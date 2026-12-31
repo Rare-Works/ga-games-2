@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../guest.js"></script><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Monster Scoops</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./built/index-BlXCiNuN.js"></script>
+  <link rel="stylesheet" crossorigin href="./built/index-C-bAWkL3.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div data-screen="loading" class="cover"><h1 class="logo">Monster<br>Scoops</h1><div class="bar"><i id="bar"></i></div></div>
+
+<div data-screen="start">
+  <h1 class="logo">Monster<br>Scoops</h1>
+  <div class="foot">
+    <button class="big go" data-go="play"><b id="playword">Play</b><small id="dayword"></small></button>
+    <div class="row">
+      <button class="tile" id="free"><img data-pic="free" alt=""><span>Free play</span></button>
+      <button class="tile" data-go="shopping"><img data-pic="coin" alt=""><span>Shop</span></button>
+      <button class="tile" data-go="book"><img data-pic="book" alt=""><span>Secrets</span></button>
+    </div>
+  </div>
+  <button class="corner left" data-mute>Sound on</button>
+  <button class="corner right" data-go="credits">Thanks to</button>
+</div>
+
+<div data-screen="play" id="play">
+  <div id="guests"></div>
+  <div class="hud"><div class="meter" id="meter"><img data-pic="heart" alt="Hearts"><div class="track"><i id="fill"></i><em id="flag"></em></div><b id="count"></b></div><div class="purse"><img data-pic="coin" alt="Coins"><b id="coins"></b></div></div>
+  <button id="stop" data-go="pause" aria-label="Pause"><i></i><i></i></button>
+  <div id="toast" aria-live="polite"></div>
+  <div id="panel"><div id="side"><button id="pet" data-act="pet" aria-label="Slurp eats it"><span>Slurp</span></button><button id="hold" data-act="undo" aria-label="Take the top one off"></button></div><div id="tubs"><div id="backrow"></div><div id="frontrow"></div></div></div>
+  <button id="drop" aria-label="Drop the scoop"><span>Drop!</span></button>
+</div>
+
+<div data-screen="pause" class="cover"><div class="card"><h2>Break time</h2><button class="big go" data-go="play">Go on</button><div class="row"><button class="mid" data-mute>Sound on</button><button class="mid" data-go="start">Home</button></div></div></div>
+
+<div data-screen="win"><div class="card low"><h2 id="winword">Yummy day!</h2><div class="stars" id="stars"></div><p id="winline"></p><button class="big go" id="next">Next</button><div class="row"><button class="mid" data-go="again" id="redo">Same day again</button><button class="mid" data-go="start">Home</button></div></div></div>
+
+<div data-screen="lose"><div class="card low"><h2>So close!</h2><p id="loseline">The monsters want more ice cream. They'll be back!</p><button class="big go" data-go="again">Try again</button><div class="row"><button class="mid" data-go="start">Home</button></div></div></div>
+
+<div data-screen="pick" class="cover"><div class="card wide"><h2>Pick a new flavour!</h2><div class="cards" id="picks"></div><p>What will it do? Give it to a monster and see.</p></div></div>
+
+<div data-screen="shopping" class="cover"><div class="card wide"><h2>Shop <span class="purse"><img data-pic="coin" alt="Coins"><b id="money"></b></span></h2><div class="cards scroll" id="goods"></div><button class="big go" data-go="play" id="open">Open up!</button><button class="corner right" data-go="start">Home</button></div></div>
+
+<div data-screen="book" class="cover"><div class="card wide"><h2>Monster secrets</h2><div class="scroll"><h3>What each flavour does</h3><div class="cards small" id="powers"></div><h3>What each monster loves most</h3><div class="cards small" id="loves"></div></div><button class="big go" data-go="start">Back</button></div></div>
+
+<div data-screen="credits" class="cover"><div class="card wide"><h2>Thanks to</h2><p>These people made the art and sounds.</p><div id="credits" class="scroll"></div><div class="row"><button class="mid go" data-go="start">Back</button><button class="mid" id="wipe">Start over from day 1</button></div></div></div>
+</body>
+</html>

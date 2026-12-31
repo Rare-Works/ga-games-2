@@ -1,0 +1,174 @@
+{
+ "amb-day": [
+  "audio/amb-day.mp3"
+ ],
+ "amb-night": [
+  "audio/amb-night.mp3"
+ ],
+ "animal-a": [
+  "sprites/animal-a.webp"
+ ],
+ "animal-b": [
+  "sprites/animal-b.webp"
+ ],
+ "animal-c": [
+  "sprites/animal-c.webp"
+ ],
+ "bld-house": [
+  "sprites/bld-house.webp"
+ ],
+ "bld-hut": [
+  "sprites/bld-hut.webp"
+ ],
+ "bld-landmark": [
+  "sprites/bld-landmark.webp"
+ ],
+ "bld-manor": [
+  "sprites/bld-manor.webp"
+ ],
+ "bld-market": [
+  "sprites/bld-market.webp"
+ ],
+ "bld-mill": [
+  "sprites/bld-mill.webp"
+ ],
+ "bld-quarry": [
+  "sprites/bld-quarry.webp"
+ ],
+ "bld-shrine": [
+  "sprites/bld-shrine.webp"
+ ],
+ "bld-tavern": [
+  "sprites/bld-tavern.webp"
+ ],
+ "bld-well": [
+  "sprites/bld-well.webp"
+ ],
+ "decor-bench": [
+  "sprites/decor-bench.webp"
+ ],
+ "decor-flowers": [
+  "sprites/decor-flowers.webp"
+ ],
+ "decor-gate": [
+  "sprites/decor-gate.webp"
+ ],
+ "decor-lamp": [
+  "sprites/decor-lamp.webp"
+ ],
+ "decor-pond": [
+  "sprites/decor-pond.webp"
+ ],
+ "farm-crop": [
+  "sprites/farm-crop.webp"
+ ],
+ "farm-scarecrow": [
+  "sprites/farm-scarecrow.webp"
+ ],
+ "folk-a": [
+  "sprites/folk-a.webp"
+ ],
+ "folk-b": [
+  "sprites/folk-b.webp"
+ ],
+ "folk-c": [
+  "sprites/folk-c.webp"
+ ],
+ "folk-d": [
+  "sprites/folk-d.webp"
+ ],
+ "folk-e": [
+  "sprites/folk-e.webp"
+ ],
+ "fx-glow": [
+  "effects/fx-glow.webp"
+ ],
+ "fx-petal": [
+  "effects/fx-petal/sprite.png",
+  "effects/fx-petal/sprite.plist"
+ ],
+ "fx-smoke": [
+  "effects/fx-smoke.webp"
+ ],
+ "ground-grass": [
+  "textures/ground-grass.webp"
+ ],
+ "ground-road": [
+  "textures/ground-road.webp"
+ ],
+ "ground-soil": [
+  "textures/ground-soil.webp"
+ ],
+ "ground-water": [
+  "textures/ground-water.webp"
+ ],
+ "icon-food": [
+  "ui/icon-food.webp"
+ ],
+ "icon-gold": [
+  "ui/icon-gold.webp"
+ ],
+ "icon-happy": [
+  "ui/icon-happy.webp"
+ ],
+ "icon-stone": [
+  "ui/icon-stone.webp"
+ ],
+ "lumber-pile": [
+  "sprites/lumber-pile.webp"
+ ],
+ "lumber-saw": [
+  "sprites/lumber-saw.webp"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "rock-a": [
+  "sprites/rock-a.webp"
+ ],
+ "rock-b": [
+  "sprites/rock-b.webp"
+ ],
+ "rock-c": [
+  "sprites/rock-c.webp"
+ ],
+ "sfx-build": [
+  "audio/sfx-build.mp3"
+ ],
+ "sfx-click": [
+  "audio/sfx-click.mp3"
+ ],
+ "sfx-coin": [
+  "audio/sfx-coin.mp3"
+ ],
+ "sfx-error": [
+  "audio/sfx-error.mp3"
+ ],
+ "sfx-place": [
+  "audio/sfx-place.mp3"
+ ],
+ "sfx-remove": [
+  "audio/sfx-remove.mp3"
+ ],
+ "sfx-unlock": [
+  "audio/sfx-unlock.mp3"
+ ],
+ "sfx-win": [
+  "audio/sfx-win.mp3"
+ ],
+ "tree-a": [
+  "sprites/tree-a.webp"
+ ],
+ "tree-b": [
+  "sprites/tree-b.webp"
+ ],
+ "tree-c": [
+  "sprites/tree-c.webp"
+ ],
+ "ui-font": [
+  "fonts/ui-font.otf"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.webp"
+ ]
+}

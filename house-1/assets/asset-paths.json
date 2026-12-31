@@ -1,0 +1,122 @@
+{
+ "f-chunky": [
+  "fonts/f-chunky.otf"
+ ],
+ "f-crayon": [
+  "fonts/f-crayon.otf"
+ ],
+ "f-serif": [
+  "fonts/f-serif.otf"
+ ],
+ "f-text": [
+  "fonts/f-text.otf"
+ ],
+ "f-text-bold": [
+  "fonts/f-text-bold.otf"
+ ],
+ "i-book": [
+  "ui/i-book.svg"
+ ],
+ "i-box": [
+  "ui/i-box.svg"
+ ],
+ "i-coin": [
+  "ui/i-coin.svg"
+ ],
+ "i-hammer": [
+  "ui/i-hammer.svg"
+ ],
+ "i-heart": [
+  "ui/i-heart.svg"
+ ],
+ "i-home": [
+  "ui/i-home.svg"
+ ],
+ "i-moon": [
+  "ui/i-moon.svg"
+ ],
+ "i-music": [
+  "ui/i-music.svg"
+ ],
+ "i-person": [
+  "ui/i-person.svg"
+ ],
+ "i-speaker": [
+  "ui/i-speaker.svg"
+ ],
+ "i-star": [
+  "ui/i-star.svg"
+ ],
+ "i-star-empty": [
+  "ui/i-star-empty.svg"
+ ],
+ "i-sun": [
+  "ui/i-sun.svg"
+ ],
+ "i-turn": [
+  "ui/i-turn.svg"
+ ],
+ "s-buy": [
+  "audio/s-buy.mp3"
+ ],
+ "s-click": [
+  "audio/s-click.mp3"
+ ],
+ "s-coin": [
+  "audio/s-coin.mp3"
+ ],
+ "s-crickets": [
+  "audio/s-crickets.mp3"
+ ],
+ "s-door-close": [
+  "audio/s-door-close.mp3"
+ ],
+ "s-door-open": [
+  "audio/s-door-open.mp3"
+ ],
+ "s-lamp": [
+  "audio/s-lamp.mp3"
+ ],
+ "s-no": [
+  "audio/s-no.mp3"
+ ],
+ "s-pick": [
+  "audio/s-pick.mp3"
+ ],
+ "s-pluck": [
+  "audio/s-pluck.mp3"
+ ],
+ "s-put": [
+  "audio/s-put.mp3"
+ ],
+ "s-putsoft": [
+  "audio/s-putsoft.mp3"
+ ],
+ "s-rustle": [
+  "audio/s-rustle.mp3"
+ ],
+ "s-star": [
+  "audio/s-star.mp3"
+ ],
+ "s-step-grass-1": [
+  "audio/s-step-grass-1.ogg"
+ ],
+ "s-step-grass-2": [
+  "audio/s-step-grass-2.ogg"
+ ],
+ "s-step-stone-1": [
+  "audio/s-step-stone-1.mp3"
+ ],
+ "s-step-stone-2": [
+  "audio/s-step-stone-2.mp3"
+ ],
+ "s-step-wood": [
+  "audio/s-step-wood.mp3"
+ ],
+ "s-talk": [
+  "audio/s-talk.mp3"
+ ],
+ "s-turn": [
+  "audio/s-turn.mp3"
+ ]
+}

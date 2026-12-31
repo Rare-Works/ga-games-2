@@ -1,0 +1,107 @@
+{
+ "building-1": [
+  "models/building-1.glb"
+ ],
+ "building-2": [
+  "models/building-2.glb"
+ ],
+ "button": [
+  "audio/button.wav"
+ ],
+ "cover-1": [
+  "models/cover-1.glb"
+ ],
+ "cover-2": [
+  "models/cover-2.glb"
+ ],
+ "cover-3": [
+  "models/cover-3.glb"
+ ],
+ "deco-1": [
+  "models/deco-1.glb"
+ ],
+ "deco-2": [
+  "models/deco-2.glb"
+ ],
+ "deco-3": [
+  "models/deco-3.glb"
+ ],
+ "deco-4": [
+  "models/deco-4.glb"
+ ],
+ "die": [
+  "audio/die.wav"
+ ],
+ "enemy-big": [
+  "models/enemy-big.glb"
+ ],
+ "enemy-gunner": [
+  "models/enemy-gunner.glb"
+ ],
+ "enemy-melee": [
+  "models/enemy-melee.glb"
+ ],
+ "font": [
+  "fonts/font.otf"
+ ],
+ "fx-hit": [
+  "effects/fx-hit.png"
+ ],
+ "fx-shot": [
+  "effects/fx-shot.png"
+ ],
+ "ground": [
+  "textures/ground.jpg"
+ ],
+ "heal": [
+  "audio/heal.mp3"
+ ],
+ "hero": [
+  "models/hero.glb"
+ ],
+ "hero-melee": [
+  "models/hero-melee.glb"
+ ],
+ "hit": [
+  "audio/hit.wav"
+ ],
+ "hurt": [
+  "voice/hurt.wav"
+ ],
+ "icon-heal": [
+  "ui/icon-heal.svg"
+ ],
+ "icon-melee": [
+  "ui/icon-melee.svg"
+ ],
+ "icon-ranged": [
+  "ui/icon-ranged.svg"
+ ],
+ "melee": [
+  "audio/melee.mp3"
+ ],
+ "music": [
+  "audio/music.mp3"
+ ],
+ "reload": [
+  "audio/reload.mp3"
+ ],
+ "roar": [
+  "audio/roar.wav"
+ ],
+ "shot": [
+  "audio/shot.wav"
+ ],
+ "step-1": [
+  "audio/step-1.wav"
+ ],
+ "step-2": [
+  "audio/step-2.wav"
+ ],
+ "ui-button": [
+  "ui/ui-button.png"
+ ],
+ "ui-panel": [
+  "ui/ui-panel.png"
+ ]
+}
